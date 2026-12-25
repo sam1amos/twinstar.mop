@@ -568,14 +568,21 @@ DetailsTimeLineDB = {
 			},
 		}, -- [9]
 		{
-			[8599] = {
+			[17470] = {
 				{
-					11.47799999999916, -- [1]
+					9.235999999997148, -- [1]
 					"Timmy the Cruel", -- [2]
-					8599, -- [3]
+					17470, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Timmy the Cruel", -- [5]
+					"Arkalla", -- [5]
 				}, -- [1]
+				{
+					16.77999999999884, -- [1]
+					"Timmy the Cruel", -- [2]
+					17470, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [2]
 			},
 			[12626] = {
 				{
@@ -621,6 +628,15 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [7]
 			},
+			[8599] = {
+				{
+					11.47799999999916, -- [1]
+					"Timmy the Cruel", -- [2]
+					8599, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Timmy the Cruel", -- [5]
+				}, -- [1]
+			},
 			[17236] = {
 				{
 					22.25199999999677, -- [1]
@@ -629,22 +645,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Thuzadin Acolyte", -- [5]
 				}, -- [1]
-			},
-			[17470] = {
-				{
-					9.235999999997148, -- [1]
-					"Timmy the Cruel", -- [2]
-					17470, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [1]
-				{
-					16.77999999999884, -- [1]
-					"Timmy the Cruel", -- [2]
-					17470, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [2]
 			},
 		}, -- [10]
 		{
@@ -7881,6 +7881,20 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [6]
 			},
+			[22910] = {
+				{
+					9.804000000000087, -- [1]
+					"Illyanna Ravenoak", -- [2]
+					22910, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					33.58499999999913, -- [1]
+					"Illyanna Ravenoak", -- [2]
+					22910, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+			},
 			[17156] = {
 				{
 					4.200000000000728, -- [1]
@@ -9448,20 +9462,6 @@ DetailsTimeLineDB = {
 					11968, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [256]
-			},
-			[22910] = {
-				{
-					9.804000000000087, -- [1]
-					"Illyanna Ravenoak", -- [2]
-					22910, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					33.58499999999913, -- [1]
-					"Illyanna Ravenoak", -- [2]
-					22910, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
 			},
 		}, -- [19]
 		{
@@ -15363,58 +15363,6 @@ DetailsTimeLineDB = {
 					"Arkalla", -- [5]
 				}, -- [8]
 			},
-			[9874] = {
-				{
-					7.139999999999418, -- [1]
-					"Stone Keeper", -- [2]
-					9874, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					17.09299999999712, -- [1]
-					"Stone Keeper", -- [2]
-					9874, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-				{
-					29.1359999999986, -- [1]
-					"Stone Keeper", -- [2]
-					9874, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [3]
-				{
-					40.05699999999706, -- [1]
-					"Stone Keeper", -- [2]
-					9874, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [4]
-			},
-			[5568] = {
-				{
-					3.931999999997061, -- [1]
-					"Stone Keeper", -- [2]
-					5568, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					11.19399999999951, -- [1]
-					"Stone Keeper", -- [2]
-					5568, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-				{
-					25.62899999999718, -- [1]
-					"Stone Keeper", -- [2]
-					5568, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [3]
-				{
-					35.5560000000005, -- [1]
-					"Stone Keeper", -- [2]
-					5568, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [4]
-			},
 			[132464] = {
 				{
 					4.343999999997322, -- [1]
@@ -15472,6 +15420,58 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [8]
+			},
+			[9874] = {
+				{
+					7.139999999999418, -- [1]
+					"Stone Keeper", -- [2]
+					9874, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					17.09299999999712, -- [1]
+					"Stone Keeper", -- [2]
+					9874, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+				{
+					29.1359999999986, -- [1]
+					"Stone Keeper", -- [2]
+					9874, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [3]
+				{
+					40.05699999999706, -- [1]
+					"Stone Keeper", -- [2]
+					9874, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [4]
+			},
+			[5568] = {
+				{
+					3.931999999997061, -- [1]
+					"Stone Keeper", -- [2]
+					5568, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					11.19399999999951, -- [1]
+					"Stone Keeper", -- [2]
+					5568, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+				{
+					25.62899999999718, -- [1]
+					"Stone Keeper", -- [2]
+					5568, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [3]
+				{
+					35.5560000000005, -- [1]
+					"Stone Keeper", -- [2]
+					5568, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [4]
 			},
 		}, -- [27]
 		{
@@ -15596,15 +15596,6 @@ DetailsTimeLineDB = {
 					"Arkalla", -- [5]
 				}, -- [2]
 			},
-			[3636] = {
-				{
-					6.44800000000032, -- [1]
-					"Jadespine Basilisk", -- [2]
-					3636, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [1]
-			},
 			[9906] = {
 				{
 					0.5659999999988941, -- [1]
@@ -15664,6 +15655,15 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [5]
+			},
+			[3636] = {
+				{
+					6.44800000000032, -- [1]
+					"Jadespine Basilisk", -- [2]
+					3636, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [1]
 			},
 		}, -- [28]
 		{
@@ -22173,6 +22173,36 @@ DetailsTimeLineDB = {
 			},
 		}, -- [57]
 		{
+			[13341] = {
+				{
+					9.943999999999505, -- [1]
+					"Enraged Fire Elemental", -- [2]
+					13341, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [1]
+				{
+					20.71599999999944, -- [1]
+					"Enraged Fire Elemental", -- [2]
+					13341, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [2]
+				{
+					31.49399999999969, -- [1]
+					"Enraged Fire Elemental", -- [2]
+					13341, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [3]
+				{
+					41.72099999999955, -- [1]
+					"Enraged Fire Elemental", -- [2]
+					13341, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkalla", -- [5]
+				}, -- [4]
+			},
 			[12466] = {
 				{
 					7.967999999999847, -- [1]
@@ -22209,29 +22239,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [5]
-			},
-			[86765] = {
-				{
-					13.16699999999946, -- [1]
-					"Slag Fury", -- [2]
-					86765, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [1]
-				{
-					28.13400000000002, -- [1]
-					"Slag Fury", -- [2]
-					86765, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [2]
-				{
-					42.69599999999991, -- [1]
-					"Slag Fury", -- [2]
-					86765, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [3]
 			},
 			[38391] = {
 				{
@@ -22373,35 +22380,28 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
 			},
-			[13341] = {
+			[86765] = {
 				{
-					9.943999999999505, -- [1]
-					"Enraged Fire Elemental", -- [2]
-					13341, -- [3]
+					13.16699999999946, -- [1]
+					"Slag Fury", -- [2]
+					86765, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [1]
 				{
-					20.71599999999944, -- [1]
-					"Enraged Fire Elemental", -- [2]
-					13341, -- [3]
+					28.13400000000002, -- [1]
+					"Slag Fury", -- [2]
+					86765, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [2]
 				{
-					31.49399999999969, -- [1]
-					"Enraged Fire Elemental", -- [2]
-					13341, -- [3]
+					42.69599999999991, -- [1]
+					"Slag Fury", -- [2]
+					86765, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkalla", -- [5]
 				}, -- [3]
-				{
-					41.72099999999955, -- [1]
-					"Enraged Fire Elemental", -- [2]
-					13341, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkalla", -- [5]
-				}, -- [4]
 			},
 		}, -- [58]
 		{

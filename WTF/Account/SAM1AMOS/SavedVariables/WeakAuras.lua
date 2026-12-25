@@ -3,22 +3,22 @@ WeakAurasSaved = {
 	["dynamicIconCache"] = {
 	},
 	["editor_tab_spaces"] = 4,
-	["displays"] = {
-	},
+	["editor_font_size"] = 12,
 	["lastLoaded"] = {
 	},
-	["editor_font_size"] = 12,
+	["displays"] = {
+	},
 	["lastArchiveClear"] = 1797893961,
 	["minimap"] = {
 		["hide"] = false,
 	},
-	["lastUpgrade"] = 1797893962,
+	["historyCutoff"] = 730,
 	["dbVersion"] = 90,
 	["migrationCutoff"] = 730,
-	["features"] = {
-	},
-	["login_squelch_time"] = 10,
-	["historyCutoff"] = 730,
 	["registered"] = {
 	},
+	["features"] = {
+	},
+	["lastUpgrade"] = 1797893962,
+	["login_squelch_time"] = 10,
 }

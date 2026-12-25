@@ -18,6 +18,17 @@ DecursiveDB = {
 				[32] = -16,
 			},
 		},
+		["PRIEST"] = {
+			["CureOrder"] = {
+				-11, -- [1]
+				-15, -- [2]
+				nil, -- [3]
+				-12, -- [4]
+				[8] = -13,
+				[16] = -14,
+				[32] = -16,
+			},
+		},
 	},
 	["profileKeys"] = {
 		["Arkalla - Perses"] = "Default",

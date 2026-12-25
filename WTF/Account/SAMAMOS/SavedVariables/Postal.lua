@@ -3,7 +3,7 @@ Postal3DB = {
 	["global"] = {
 		["BlackBook"] = {
 			["alts"] = {
-				"Arkalla|Perses|Horde|1|PALADIN", -- [1]
+				"Arkalla|Perses|Horde|1|PRIEST", -- [1]
 			},
 		},
 	},

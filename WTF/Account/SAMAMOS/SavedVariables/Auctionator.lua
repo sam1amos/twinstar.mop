@@ -2,13 +2,13 @@
 AUCTIONATOR_SAVEDVARS = {
 	["_50000"] = 500,
 	["_2000"] = 100,
+	["_5000000"] = 10000,
+	["LOG_DE_DATA_X"] = true,
+	["_1000000"] = 2500,
 	["_10000"] = 200,
 	["_500"] = 5,
-	["_1000000"] = 2500,
-	["_200000"] = 1000,
 	["STARTING_DISCOUNT"] = 5,
-	["LOG_DE_DATA_X"] = true,
-	["_5000000"] = 10000,
+	["_200000"] = 1000,
 }
 AUCTIONATOR_PRICING_HISTORY = {
 	["Sungrass"] = {
@@ -12705,14 +12705,13 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 100000,
 			["mr"] = 100000,
 		},
-		["Green Cabbage"] = {
-			["mr"] = 3400,
-			["L5883"] = 3400,
-			["H5883"] = 3600,
-		},
 		["Coldrock Breastplate of the Owl"] = {
 			["H5883"] = 250000,
 			["mr"] = 250000,
+		},
+		["Lunar Leggings of the Falcon"] = {
+			["H5883"] = 296330,
+			["mr"] = 296330,
 		},
 		["Crusader's Gauntlets of Intellect"] = {
 			["H5883"] = 15000,
@@ -12902,26 +12901,26 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 3250000,
 			["mr"] = 3250000,
 		},
-		["Rough Bronze Cuirass"] = {
-			["H5883"] = 9800,
-			["mr"] = 9800,
-		},
 		["Demon Hide Spaulders"] = {
 			["H5883"] = 756463,
 			["mr"] = 756463,
-		},
-		["Nightshade Helmet of the Whale"] = {
-			["H5883"] = 67269,
-			["mr"] = 67269,
-		},
-		["Glyph of Totemic Recall"] = {
-			["H5883"] = 556000,
-			["mr"] = 556000,
 		},
 		["Glyph of Counterspell"] = {
 			["mr"] = 777000,
 			["L5883"] = 777000,
 			["H5883"] = 1005000,
+		},
+		["Rough Bronze Cuirass"] = {
+			["H5883"] = 9800,
+			["mr"] = 9800,
+		},
+		["Glyph of Totemic Recall"] = {
+			["H5883"] = 556000,
+			["mr"] = 556000,
+		},
+		["Nightshade Helmet of the Whale"] = {
+			["H5883"] = 67269,
+			["mr"] = 67269,
 		},
 		["Silk Cloth"] = {
 			["mr"] = 3700,
@@ -12941,18 +12940,18 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["L5883"] = 9900,
 			["H5883"] = 11400,
 		},
-		["Volatile Blasting Trigger"] = {
-			["H5883"] = 56500,
-			["mr"] = 56500,
+		["Knothide Leather Scraps"] = {
+			["mr"] = 2326,
+			["L5883"] = 2326,
+			["H5883"] = 2800,
 		},
 		["Design: Nimble Jasper"] = {
 			["H5883"] = 65000,
 			["mr"] = 65000,
 		},
-		["Knothide Leather Scraps"] = {
-			["mr"] = 2326,
-			["L5883"] = 2326,
-			["H5883"] = 2800,
+		["Volatile Blasting Trigger"] = {
+			["H5883"] = 56500,
+			["mr"] = 56500,
 		},
 		["Vengeance Chestpiece of the Whale"] = {
 			["H5883"] = 200000,
@@ -12966,9 +12965,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 800000,
 			["mr"] = 800000,
 		},
-		["Knight's War Hammer of Agility"] = {
-			["H5883"] = 83623,
-			["mr"] = 83623,
+		["Thick Draenic Gloves"] = {
+			["H5883"] = 50000,
+			["mr"] = 50000,
 		},
 		["Three of Elementals"] = {
 			["H5883"] = 20000,
@@ -12978,9 +12977,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 550000,
 			["mr"] = 550000,
 		},
-		["Thick Draenic Gloves"] = {
-			["H5883"] = 50000,
-			["mr"] = 50000,
+		["Knight's War Hammer of Agility"] = {
+			["H5883"] = 83623,
+			["mr"] = 83623,
 		},
 		["Baradin Wristwraps of the Seer"] = {
 			["H5883"] = 349000,
@@ -12999,9 +12998,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["L5883"] = 973000,
 			["H5883"] = 979000,
 		},
-		["Templar Legplates of the Boar"] = {
-			["H5883"] = 74709,
-			["mr"] = 74709,
+		["Hefty Battlehammer of the Gorilla"] = {
+			["H5883"] = 49800,
+			["mr"] = 49800,
 		},
 		["Mistmantle Sandals of the Seer"] = {
 			["H5883"] = 800000,
@@ -13016,9 +13015,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 50000,
 			["mr"] = 50000,
 		},
-		["Hefty Battlehammer of the Gorilla"] = {
-			["H5883"] = 49800,
-			["mr"] = 49800,
+		["Templar Legplates of the Boar"] = {
+			["H5883"] = 74709,
+			["mr"] = 74709,
 		},
 		["Forlorn Primal Diamond"] = {
 			["H5883"] = 5000000,
@@ -13079,14 +13078,14 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 206000,
 			["mr"] = 206000,
 		},
-		["Windwool Pants of the Panther"] = {
-			["H5883"] = 500000,
-			["mr"] = 500000,
-		},
 		["Tiger Meat"] = {
 			["mr"] = 1495,
 			["L5883"] = 1495,
 			["H5883"] = 1695,
+		},
+		["Regal Wizard Hat of Stamina"] = {
+			["H5883"] = 10000,
+			["mr"] = 10000,
 		},
 		["Bonechewer Spikegloves of Fire Protection"] = {
 			["H5883"] = 60000,
@@ -13097,34 +13096,34 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["L5883"] = 7590000,
 			["H5883"] = 7690000,
 		},
-		["Regal Wizard Hat of Stamina"] = {
-			["H5883"] = 10000,
-			["mr"] = 10000,
+		["Tangy Clam Meat"] = {
+			["H5883"] = 9000,
+			["mr"] = 9000,
 		},
 		["Emerald Vambraces of the Gorilla"] = {
 			["H5883"] = 67100,
 			["mr"] = 67100,
 		},
-		["Tangy Clam Meat"] = {
-			["H5883"] = 9000,
-			["mr"] = 9000,
+		["Reckless Tiger Opal"] = {
+			["H5883"] = 490000,
+			["mr"] = 490000,
 		},
-		["Polished Dagger of the Bandit"] = {
-			["H5883"] = 700000,
-			["mr"] = 700000,
+		["Frenzied Striker"] = {
+			["H5883"] = 223999,
+			["mr"] = 223999,
 		},
 		["Cadet Leggings of Intellect"] = {
 			["H5883"] = 49200,
 			["mr"] = 49200,
 		},
+		["Polished Dagger of the Bandit"] = {
+			["H5883"] = 700000,
+			["mr"] = 700000,
+		},
 		["Elementium Ore"] = {
 			["mr"] = 19800,
 			["L5883"] = 19800,
 			["H5883"] = 20200,
-		},
-		["Reckless Tiger Opal"] = {
-			["H5883"] = 490000,
-			["mr"] = 490000,
 		},
 		["Dense Stone"] = {
 			["mr"] = 244,
@@ -13139,10 +13138,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 1000,
 			["mr"] = 1000,
 		},
-		["Greater Mana Potion"] = {
-			["mr"] = 278,
-			["L5883"] = 278,
-			["H5883"] = 281,
+		["Windwool Pants of the Panther"] = {
+			["H5883"] = 500000,
+			["mr"] = 500000,
 		},
 		["Contender's Dragonscale Belt"] = {
 			["mr"] = 3500000,
@@ -13590,9 +13588,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 1999999,
 			["mr"] = 1999999,
 		},
-		["Recipe: Cooked Glossy Mightfish"] = {
-			["H5883"] = 150000,
-			["mr"] = 150000,
+		["Engraved Cape of the Monkey"] = {
+			["H5883"] = 240000,
+			["mr"] = 240000,
 		},
 		["Cured Thick Hide"] = {
 			["H5883"] = 201835,
@@ -13602,9 +13600,10 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 180000,
 			["mr"] = 180000,
 		},
-		["Engraved Cape of the Monkey"] = {
-			["H5883"] = 240000,
-			["mr"] = 240000,
+		["Mad Hozen Elixir"] = {
+			["mr"] = 181000,
+			["L5883"] = 181000,
+			["H5883"] = 182000,
 		},
 		["Green Dye"] = {
 			["H5883"] = 18400,
@@ -13790,18 +13789,18 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 2999900,
 			["mr"] = 2999900,
 		},
-		["Seasoned Wolf Kabob"] = {
-			["H5883"] = 4485,
-			["mr"] = 4485,
-		},
-		["Plans: Shadow Crescent Axe"] = {
-			["H5883"] = 49800,
-			["mr"] = 49800,
+		["Manual: Strong Anti-Venom"] = {
+			["H5883"] = 10000,
+			["mr"] = 10000,
 		},
 		["Formula: Enchant Weapon - Winter's Might"] = {
 			["mr"] = 89499,
 			["L5883"] = 89499,
 			["H5883"] = 89999,
+		},
+		["Plans: Shadow Crescent Axe"] = {
+			["H5883"] = 49800,
+			["mr"] = 49800,
 		},
 		["Growing Shoulderpads of the Flameblaze"] = {
 			["H5883"] = 500000,
@@ -13816,14 +13815,14 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["L5883"] = 395000,
 			["H5883"] = 427000,
 		},
+		["Glyph of Water Elemental"] = {
+			["H5883"] = 1647500,
+			["mr"] = 1647500,
+		},
 		["Fishsticker Crossbow"] = {
 			["mr"] = 3699998,
 			["L5883"] = 3699998,
 			["H5883"] = 3757500,
-		},
-		["Glyph of Water Elemental"] = {
-			["H5883"] = 1647500,
-			["mr"] = 1647500,
 		},
 		["Bolt of Mageweave"] = {
 			["H5883"] = 49500,
@@ -13950,25 +13949,26 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["L5883"] = 895000,
 			["H5883"] = 895499,
 		},
+		["Adder's Tongue"] = {
+			["H5883"] = 10800,
+			["mr"] = 10800,
+		},
 		["Glyph of Chaining"] = {
 			["H5883"] = 1997500,
 			["mr"] = 1997500,
 		},
-		["Brightwood Robe of the Beast"] = {
-			["H5883"] = 500000,
-			["mr"] = 500000,
-		},
-		["Brown Linen Pants"] = {
-			["H5883"] = 2100,
-			["mr"] = 2100,
+		["Sniper Rifle of the Monkey"] = {
+			["H5883"] = 30000,
+			["mr"] = 30000,
 		},
 		["Glyph of the Alabaster Shield"] = {
 			["H5883"] = 1440000,
 			["mr"] = 1440000,
 		},
-		["Adder's Tongue"] = {
-			["H5883"] = 10800,
-			["mr"] = 10800,
+		["Thorium Tube"] = {
+			["mr"] = 8100,
+			["L5883"] = 8100,
+			["H5883"] = 8400,
 		},
 		["Schematic: Accurate Scope"] = {
 			["H5883"] = 249000,
@@ -13982,14 +13982,13 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 849500,
 			["mr"] = 849500,
 		},
-		["Thorium Tube"] = {
-			["mr"] = 8100,
-			["L5883"] = 8100,
-			["H5883"] = 8400,
+		["Brightwood Robe of the Beast"] = {
+			["H5883"] = 500000,
+			["mr"] = 500000,
 		},
-		["Sniper Rifle of the Monkey"] = {
-			["H5883"] = 30000,
-			["mr"] = 30000,
+		["Brown Linen Pants"] = {
+			["H5883"] = 2100,
+			["mr"] = 2100,
 		},
 		["Shamanic Amulet of the Marksman"] = {
 			["H5883"] = 500000,
@@ -14550,18 +14549,18 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 44508,
 			["mr"] = 44508,
 		},
-		["Small Barnacled Clam"] = {
-			["H5883"] = 665,
-			["mr"] = 665,
+		["Perfect Veiled Roguestone"] = {
+			["mr"] = 1737500,
+			["L5883"] = 1737500,
+			["H5883"] = 1940000,
 		},
 		["Fel Iron Chain Bracers"] = {
 			["H5883"] = 69500,
 			["mr"] = 69500,
 		},
-		["Perfect Veiled Roguestone"] = {
-			["mr"] = 1737500,
-			["L5883"] = 1737500,
-			["H5883"] = 1940000,
+		["Hood of the Crying Rogue"] = {
+			["H5883"] = 1500000,
+			["mr"] = 1500000,
 		},
 		["Brewer's Handwraps of the Wavecrest"] = {
 			["H5883"] = 550000,
@@ -14575,10 +14574,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 200000,
 			["mr"] = 200000,
 		},
-		["Design: Keen Hessonite"] = {
-			["mr"] = 280000,
-			["L5883"] = 280000,
-			["H5883"] = 296000,
+		["Small Barnacled Clam"] = {
+			["H5883"] = 665,
+			["mr"] = 665,
 		},
 		["Jaggal Pearl"] = {
 			["H5883"] = 18400,
@@ -15407,18 +15405,18 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 50000,
 			["mr"] = 50000,
 		},
-		["Raptor Hide"] = {
-			["H5883"] = 980,
-			["mr"] = 980,
+		["Cold-Iron Scepter of the Owl"] = {
+			["H5883"] = 149999,
+			["mr"] = 149999,
 		},
 		["Glyph of Enraged Speed"] = {
 			["mr"] = 2500000,
 			["L5883"] = 2500000,
 			["H5883"] = 2980000,
 		},
-		["Windwool Shoulders of the Shark"] = {
-			["H5883"] = 500000,
-			["mr"] = 500000,
+		["Raptor Hide"] = {
+			["H5883"] = 980,
+			["mr"] = 980,
 		},
 		["Shadow Silk"] = {
 			["mr"] = 1125,
@@ -15535,9 +15533,9 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 100183,
 			["mr"] = 100183,
 		},
-		["Cold-Iron Scepter of the Owl"] = {
-			["H5883"] = 149999,
-			["mr"] = 149999,
+		["Windwool Shoulders of the Shark"] = {
+			["H5883"] = 500000,
+			["mr"] = 500000,
 		},
 		["Glyph of Deadly Momentum"] = {
 			["mr"] = 1995000,
@@ -16116,9 +16114,10 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 2220000,
 			["mr"] = 2220000,
 		},
-		["Hood of the Crying Rogue"] = {
-			["H5883"] = 1500000,
-			["mr"] = 1500000,
+		["Design: Keen Hessonite"] = {
+			["mr"] = 280000,
+			["L5883"] = 280000,
+			["H5883"] = 296000,
 		},
 		["Steelspark Staff of the Eagle"] = {
 			["H5883"] = 850000,
@@ -16594,14 +16593,14 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 199999,
 			["mr"] = 199999,
 		},
-		["Manual: Strong Anti-Venom"] = {
-			["H5883"] = 10000,
-			["mr"] = 10000,
-		},
 		["Dark Iron Residue"] = {
 			["mr"] = 159,
 			["L5883"] = 159,
 			["H5883"] = 244,
+		},
+		["Seasoned Wolf Kabob"] = {
+			["H5883"] = 4485,
+			["mr"] = 4485,
 		},
 		["Savory Deviate Delight"] = {
 			["mr"] = 29600,
@@ -16677,22 +16676,21 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 1310000,
 			["mr"] = 1310000,
 		},
-		["Mad Hozen Elixir"] = {
-			["mr"] = 181000,
-			["L5883"] = 181000,
-			["H5883"] = 182000,
+		["Recipe: Cooked Glossy Mightfish"] = {
+			["H5883"] = 150000,
+			["mr"] = 150000,
 		},
 		["Geomancer's Spaulders of the Owl"] = {
 			["H5883"] = 50000,
 			["mr"] = 50000,
 		},
-		["Shadow Council Cowl of Stamina"] = {
-			["H5883"] = 250000,
-			["mr"] = 250000,
-		},
 		["Arcane Boots"] = {
 			["H5883"] = 38400,
 			["mr"] = 38400,
+		},
+		["Shadow Council Cowl of Stamina"] = {
+			["H5883"] = 250000,
+			["mr"] = 250000,
 		},
 		["Spiritchaser Staff of the Whale"] = {
 			["H5883"] = 137100,
@@ -16969,6 +16967,11 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 1250000,
 			["mr"] = 1250000,
 		},
+		["Greater Mana Potion"] = {
+			["mr"] = 278,
+			["L5883"] = 278,
+			["H5883"] = 281,
+		},
 		["Glyph of Vampiric Embrace"] = {
 			["H5883"] = 298000,
 			["mr"] = 298000,
@@ -16976,10 +16979,6 @@ AUCTIONATOR_PRICE_DATABASE = {
 		["High Councillor's Gloves of the Whale"] = {
 			["H5883"] = 40000,
 			["mr"] = 40000,
-		},
-		["Frenzied Striker"] = {
-			["H5883"] = 223999,
-			["mr"] = 223999,
 		},
 		["Talhide Shoulderguards of the Wolf"] = {
 			["H5883"] = 200000,
@@ -17222,9 +17221,10 @@ AUCTIONATOR_PRICE_DATABASE = {
 			["H5883"] = 50000,
 			["mr"] = 50000,
 		},
-		["Lunar Leggings of the Falcon"] = {
-			["H5883"] = 296330,
-			["mr"] = 296330,
+		["Green Cabbage"] = {
+			["mr"] = 3400,
+			["L5883"] = 3400,
+			["H5883"] = 3600,
 		},
 		["Golden Skeleton Key"] = {
 			["H5883"] = 11000,

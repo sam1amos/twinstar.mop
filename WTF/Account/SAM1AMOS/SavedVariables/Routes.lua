@@ -244,8 +244,8 @@ RoutesDB = {
 					},
 					["selection"] = {
 						["Copper Vein"] = "Copper Vein",
-						["Silver Vein"] = "Silver Vein",
 						["Tin Vein"] = "Tin Vein",
+						["Silver Vein"] = "Silver Vein",
 					},
 					["length"] = 20840.64854811457,
 					["db_type"] = {

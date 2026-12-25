@@ -1,9 +1,28 @@
-VER 3 0000000000000002 "Decursive" "INV_MISC_QUESTIONMARK"
+VER 3 0000000000000044 "Cancel" "ABILITY_CREATURE_CURSED_05"
+/cancelaura Divine Shield
+END
+VER 3 0000000000000003 "Decursive" "INV_MISC_QUESTIONMARK"
 /script DecursiveRootTable.Dcr:Println('No spell available')
 END
-VER 3 0000000000000001 "FishingBuddy" "INV_Fishingpole_02"
+VER 3 0000000000000045 "End of Dungeon" "ACHIEVEMENT_GUILDPERK_FASTTRACK_RANK2"
+/i Thanks guys. GL
+END
+VER 3 0000000000000046 "FishingBuddy" "INV_Fishingpole_02"
 #showtooltip Fishing
 /fb fishing start
 /stopcasting
 /cast Fishing
+END
+VER 3 0000000000000002 "Follow" "Ability_Kick"
+/follow
+END
+VER 3 0000000000000042 "Invite" "SPELL_HOLY_SEALOFSALVATION"
+/inv Arkalla
+END
+VER 3 0000000000000043 "Mount" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:shift]Summon Thalassian Warhorse;Summon Thalassian Charger
+END
+VER 3 0000000000000001 "Target" "Ability_Hunter_SniperShot"
+/tar Arkalla
 END

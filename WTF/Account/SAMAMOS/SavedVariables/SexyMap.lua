@@ -142,7 +142,7 @@ SexyMap2DB = {
 			["rightClickToConfig"] = false,
 		},
 	},
-	["Arkalla-Perses"] = "global",
 	["presets"] = {
 	},
+	["Arkalla-Perses"] = "global",
 }

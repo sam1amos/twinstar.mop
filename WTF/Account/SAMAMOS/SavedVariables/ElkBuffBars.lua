@@ -60,9 +60,14 @@ ElkBuffBarsDB = {
 							1, -- [3]
 						},
 						["timelessfull"] = false,
-						["spark"] = false,
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
 						["barright"] = false,
-						["textTLfontsize"] = 14,
+						["spark"] = false,
 						["bartexture"] = "Otravi",
 						["iconcountfontsize"] = 14,
 						["iconcountcolor"] = {
@@ -81,12 +86,7 @@ ElkBuffBarsDB = {
 							1, -- [3]
 							0.3, -- [4]
 						},
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
+						["textTLfontsize"] = 14,
 						["barcolor"] = {
 							0.3, -- [1]
 							0.5, -- [2]
@@ -154,9 +154,14 @@ ElkBuffBarsDB = {
 							1, -- [3]
 						},
 						["timelessfull"] = false,
-						["spark"] = false,
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
 						["barright"] = false,
-						["textTLfontsize"] = 14,
+						["spark"] = false,
 						["bartexture"] = "Otravi",
 						["iconcountfontsize"] = 14,
 						["iconcountcolor"] = {
@@ -175,12 +180,7 @@ ElkBuffBarsDB = {
 							0, -- [3]
 							0.3, -- [4]
 						},
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
+						["textTLfontsize"] = 14,
 						["barcolor"] = {
 							1, -- [1]
 							0, -- [2]
@@ -248,9 +248,14 @@ ElkBuffBarsDB = {
 							1, -- [3]
 						},
 						["timelessfull"] = false,
-						["spark"] = false,
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
 						["barright"] = false,
-						["textTLfontsize"] = 14,
+						["spark"] = false,
 						["bartexture"] = "Otravi",
 						["iconcountfontsize"] = 14,
 						["iconcountcolor"] = {
@@ -269,12 +274,7 @@ ElkBuffBarsDB = {
 							0.5, -- [3]
 							0.3, -- [4]
 						},
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
+						["textTLfontsize"] = 14,
 						["barcolor"] = {
 							0.5, -- [1]
 							0, -- [2]

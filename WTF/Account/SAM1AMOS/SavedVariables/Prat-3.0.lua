@@ -22,9 +22,9 @@ Prat3DB = {
 				["Default"] = {
 					["colors"] = {
 						["crbb1"] = {
-							["b"] = 0.7529412508010864,
-							["g"] = 0.7529412508010864,
 							["r"] = 1,
+							["g"] = 0.7529412508010864,
+							["b"] = 0.7529412508010864,
 						},
 					},
 				},
@@ -52,7 +52,7 @@ Prat3DB = {
 		},
 		["Prat_Alias"] = {
 		},
-		["Prat_UrlCopy"] = {
+		["Prat_ChannelNames"] = {
 		},
 		["Prat_Sounds"] = {
 		},
@@ -70,13 +70,13 @@ Prat3DB = {
 				},
 			},
 		},
-		["Prat_Timestamps"] = {
+		["Prat_ChatLog"] = {
 		},
 		["Prat_PopupMessage"] = {
 		},
 		["Prat_CopyChat"] = {
 		},
-		["Prat_ChatLog"] = {
+		["Prat_Timestamps"] = {
 		},
 		["Prat_Search"] = {
 		},
@@ -85,14 +85,14 @@ Prat3DB = {
 				["Default"] = {
 					["showBnet"] = false,
 					["showButtons"] = false,
-					["showMenu"] = false,
 					["showminimize"] = false,
+					["showMenu"] = false,
 				},
 			},
 		},
 		["Prat_ServerNames"] = {
 		},
-		["Prat_ChannelNames"] = {
+		["Prat_UrlCopy"] = {
 		},
 	},
 	["profileKeys"] = {
@@ -101,13 +101,13 @@ Prat3DB = {
 	["profiles"] = {
 		["Default"] = {
 			["modules"] = {
-				["ChatLog"] = 2,
+				["Alias"] = 2,
 				["AltNames"] = 2,
 				["Sounds"] = 2,
 				["Paragraph"] = 2,
 				["KeyBindings"] = 2,
 				["PopupMessage"] = 2,
-				["Alias"] = 2,
+				["ChatLog"] = 2,
 			},
 		},
 	},

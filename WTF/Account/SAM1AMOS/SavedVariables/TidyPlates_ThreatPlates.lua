@@ -2,6 +2,7 @@
 ThreatPlatesDB = {
 	["char"] = {
 		["Arkannalla - Perses"] = {
+			["welcome"] = true,
 			["specInfo"] = {
 				{
 					["name"] = "Unknown",
@@ -12,17 +13,16 @@ ThreatPlatesDB = {
 					["role"] = "DAMAGER",
 				}, -- [2]
 			},
-			["welcome"] = true,
 			["spec"] = {
 				["primary"] = false,
 			},
 		},
 	},
-	["profileKeys"] = {
-		["Arkannalla - Perses"] = "Default",
-	},
 	["global"] = {
 		["version"] = "6.008",
+	},
+	["profileKeys"] = {
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {

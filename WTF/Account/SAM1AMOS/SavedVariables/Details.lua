@@ -32,7 +32,7 @@ _detalhes_global = {
 		[46261] = "Enraged Fire Elemental",
 		[59100] = "Expired Test Subject",
 		[58605] = "Scarlet Judicator",
-		[16352] = "Greater Spindleweb",
+		[14308] = "Ferra",
 		[58685] = "Scarlet Evangelist",
 		[46964] = "Lord Godfrey",
 		[59771] = "Zombified Corpse",
@@ -64,7 +64,7 @@ _detalhes_global = {
 		[46263] = "Slag Fury",
 		[7789] = "Sandfury Cretin",
 		[59613] = "Professor Slate",
-		[11490] = "Zevrim Thornhoof",
+		[7286] = "Zul'Farrak Zombie",
 		[46375] = "Rowdy Troublemaker",
 		[59789] = "Thalnos the Soulrender",
 		[58783] = "Scarlet Initiate",
@@ -115,7 +115,7 @@ _detalhes_global = {
 		[8876] = "Sandfury Acolyte",
 		[47145] = "Spitebone Guardian",
 		[11451] = "Wildspawn Satyr",
-		[11455] = "Wildspawn Felsworn",
+		[8035] = "Unknown <Dark Iron Agent>",
 		[11459] = "Ironbark Protector",
 		[46251] = "Riverpaw Looter",
 		[2748] = "Archaedas",
@@ -143,7 +143,7 @@ _detalhes_global = {
 		[7608] = "Murta Grimgut",
 		[58676] = "Scarlet Defender",
 		[8127] = "Antu'sul",
-		[59746] = "Scarlet Centurion",
+		[16246] = "Knucklerot",
 		[58756] = "Scarlet Evoker",
 		[13196] = "Phase Lasher",
 		[47131] = "Frantic Geist",
@@ -174,39 +174,39 @@ _detalhes_global = {
 		[7246] = "Sandfury Shadowhunter",
 		[7787] = "Sandfury Slave",
 		[7274] = "Sandfury Executioner",
-		[7849] = "Mobile Alert System",
+		[59299] = "Scarlet Guardian",
 		[8179] = "Unknown <Antu'sul>",
 		[58683] = "Scarlet Myrmidon",
 		[14398] = "Eldreth Darter",
 		[39595] = "Furious Earthguard",
 		[46254] = "Hogger",
 		[50869] = "Razorclaw the Butcher",
-		[46963] = "Lord Walden",
+		[11490] = "Zevrim Thornhoof",
 		[10080] = "Sandarr Dunereaver",
-		[10390] = "Skeletal Guardian",
+		[58726] = "Scarlet Cannon",
 		[3870] = "Stone Sleeper",
-		[8877] = "Unknown",
+		[7247] = "Sandfury Soul Eater",
 		[7030] = "Shadowforge Geologist",
 		[46382] = "Petty Criminal",
 		[6207] = "Caverndeep Ambusher",
 		[3875] = "Haunted Servitor",
 		[6211] = "Caverndeep Reaver",
 		[3877] = "Wailing Guardsman",
-		[58726] = "Scarlet Cannon",
-		[7271] = "Witch Doctor Zum'rah",
+		[6215] = "Chomper",
+		[11058] = "Fras Siabi",
 		[6219] = "Corrosive Lurker",
 		[10382] = "Mangled Cadaver",
 		[6223] = "Leprous Defender",
-		[7247] = "Sandfury Soul Eater",
+		[10390] = "Skeletal Guardian",
 		[58822] = "Risen Guard",
-		[7273] = "Gahz'rilla",
+		[6235] = "Electrocutioner 6000",
 		[11477] = "Rotting Highborne",
 		[6233] = "Mechanized Sentry",
-		[6235] = "Electrocutioner 6000",
+		[8877] = "Unknown",
 		[10414] = "Patchwork Horror",
 		[10418] = "Risen Guardsman",
 		[11473] = "Eldreth Spectre",
-		[6215] = "Chomper",
+		[59982] = "Meat Graft",
 		[7267] = "Chief Ukorz Sandscalp",
 		[11456] = "Wildspawn Shadowstalker",
 		[11460] = "Alzzin's Minion",
@@ -220,39 +220,39 @@ _detalhes_global = {
 		[11492] = "Alzzin the Wildshaper",
 		[7800] = "Mekgineer Thermaplugg",
 		[7291] = "Galgann Firehammer",
-		[11475] = "Eldreth Phantasm",
-		[59175] = "Master Archer",
+		[11458] = "Petrified Treant",
+		[46383] = "Randolph Moloch",
 		[7012] = "Earthen Sculptor",
-		[11058] = "Fras Siabi",
 		[10393] = "Skul",
-		[11441] = "Gordok Brute",
 		[11464] = "Warpwood Tangler",
+		[11441] = "Gordok Brute",
 		[8095] = "Sul'lithuz Sandcrawler",
+		[7273] = "Gahz'rilla",
 		[59302] = "Sergeant Verdone",
-		[11486] = "Prince Tortheldrin",
-		[58823] = "Scholomance Neophyte",
 		[7796] = "Nekrum Gutchewer",
-		[11488] = "Illyanna Ravenoak",
+		[58823] = "Scholomance Neophyte",
+		[6232] = "Arcane Nullifier X-21",
+		[15657] = "Darkwraith",
 		[15644] = "Wretched Urchin",
 		[7321] = "Stonevault Flameweaver",
-		[14308] = "Ferra",
 		[59503] = "Brittle Skeleton",
-		[10387] = "Vengeful Phantom",
 		[16309] = "Gangled Cannibal",
-		[11470] = "Eldreth Sorcerer",
+		[10387] = "Vengeful Phantom",
+		[11475] = "Eldreth Phantasm",
 		[11496] = "Immol'thar",
 		[58898] = "Vigilant Watchman",
-		[5650] = "Sandfury Witch Doctor",
-		[34503] = "Razormane Pillager",
+		[7290] = "Shadowforge Sharpshooter",
 		[11032] = "Commander Malor",
-		[59193] = "Boneweaver",
+		[34503] = "Razormane Pillager",
 		[3873] = "Tormented Officer",
+		[59193] = "Boneweaver",
 		[11142] = "Undead Postman",
 		[59213] = "Woven Boneguard",
+		[50851] = "Wolf Master Nandos",
 		[6329] = "Irradiated Pillager",
 		[58632] = "Armsmaster Harlan",
-		[50851] = "Wolf Master Nandos",
 		[58664] = "Instructor Chillheart's Phylactery",
+		[59175] = "Master Archer",
 		[59191] = "Commander Lindon",
 		[7361] = "Grubbis",
 		[59223] = "Brother Korloff",
@@ -269,7 +269,7 @@ _detalhes_global = {
 		[47135] = "Fetid Ghoul",
 		[4850] = "Stonevault Cave Lurker",
 		[12207] = "Thessala Hydra",
-		[4860] = "Stone Steward",
+		[14303] = "Petrified Guardian",
 		[16303] = "Dreadbone Skeleton",
 		[16307] = "Deathcage Scryer",
 		[4842] = "Earthcaller Halmgar",
@@ -279,10 +279,10 @@ _detalhes_global = {
 		[7405] = "Deadly Cleft Scorpid",
 		[4852] = "Stonevault Oracle",
 		[59080] = "Darkmaster Gandling",
-		[16351] = "Spindleweb Lurker",
-		[6391] = "Holdout Warrior",
-		[14303] = "Petrified Guardian",
 		[13285] = "Death Lash",
+		[6391] = "Holdout Warrior",
+		[4860] = "Stone Steward",
+		[16351] = "Spindleweb Lurker",
 		[62731] = "Unknown",
 		[6910] = "Revelosh",
 		[58998] = "Unknown",
@@ -312,14 +312,14 @@ _detalhes_global = {
 		[15651] = "Springpaw Stalker",
 		[58758] = "Soul Fragment",
 		[4855] = "Stonevault Brawler",
-		[15657] = "Darkwraith",
-		[50923] = "Lupine Spectre",
+		[16352] = "Greater Spindleweb",
 		[1547] = "Decrepit Darkhound",
+		[5650] = "Sandfury Witch Doctor",
 		[47143] = "Spitebone Skeleton",
-		[7011] = "Earthen Rocksmasher",
+		[59746] = "Scarlet Centurion",
 		[4421] = "Charlga Razorflank",
-		[16246] = "Knucklerot",
-		[7290] = "Shadowforge Sharpshooter",
+		[50923] = "Lupine Spectre",
+		[7011] = "Earthen Rocksmasher",
 		[4427] = "Ward Guardian",
 		[4847] = "Shadowforge Relic Hunter",
 		[11472] = "Eldreth Spirit",
@@ -331,10 +331,10 @@ _detalhes_global = {
 		[2992] = "Unknown",
 		[7209] = "Obsidian Shard",
 		[47137] = "Mindless Horror",
-		[46383] = "Randolph Moloch",
+		[11455] = "Wildspawn Felsworn",
 		[10419] = "Risen Conjuror",
-		[11458] = "Petrified Treant",
-		[59982] = "Meat Graft",
+		[11488] = "Illyanna Ravenoak",
+		[11486] = "Prince Tortheldrin",
 		[11453] = "Wildspawn Trickster",
 		[11457] = "Wildspawn Hellcaller",
 		[11461] = "Warpwood Guardian",
@@ -342,18 +342,18 @@ _detalhes_global = {
 		[11469] = "Eldreth Seether",
 		[7022] = "Venomlash Scorpid",
 		[58555] = "Scarlet Fanatic",
-		[6232] = "Arcane Nullifier X-21",
-		[8035] = "Unknown <Dark Iron Agent>",
-		[13022] = "Whip Lasher",
+		[7271] = "Witch Doctor Zum'rah",
 		[7272] = "Theka the Martyr",
+		[13022] = "Whip Lasher",
+		[11470] = "Eldreth Sorcerer",
 		[16321] = "Wailer",
-		[7286] = "Zul'Farrak Zombie",
+		[46963] = "Lord Walden",
 		[6016] = "Unknown",
 		[59705] = "Scarlet Flamethrower",
-		[59299] = "Scarlet Guardian",
+		[59614] = "Bored Student",
 		[46962] = "Baron Ashbury",
 		[7309] = "Earthen Custodian",
-		[59614] = "Bored Student",
+		[7849] = "Mobile Alert System",
 		[59467] = "Candlestick Mage",
 		[14349] = "Pimgib",
 		[16354] = "Vampiric Mistbat",
@@ -361,8 +361,8 @@ _detalhes_global = {
 		[58791] = "Unknown",
 	},
 	["death_recap"] = {
-		["enabled"] = true,
 		["show_segments"] = false,
+		["enabled"] = true,
 		["show_life_percent"] = false,
 		["relevance_time"] = 7,
 	},
@@ -379,7 +379,7 @@ _detalhes_global = {
 		[113809] = "Wander's Colossal Book of Shadow Puppets",
 		[20572] = 1,
 		[8264] = "Death's Head Seer",
-		[8272] = "Razorfen Earthbreaker",
+		[42231] = 10,
 		[5171] = 4,
 		[22714] = "Hydrospawn",
 		[93861] = "Wolf Master Nandos",
@@ -389,7 +389,7 @@ _detalhes_global = {
 		[40505] = "Plague Ghoul",
 		[113746] = 1,
 		[23881] = 1,
-		[2098] = 4,
+		[8376] = "Razorfen Totemic",
 		[527] = 5,
 		[91624] = "Dread Scryer",
 		[528] = 5,
@@ -419,20 +419,20 @@ _detalhes_global = {
 		[59752] = 5,
 		[11901] = "Unknown <Antu'sul>",
 		[19710] = 11,
-		[139] = 5,
+		[109466] = 9,
 		[96231] = 2,
 		[84147] = "Scarlet Myrmidon",
 		[116947] = "Unknown <Esham>",
 		[21868] = "Princess Theradras",
 		[103840] = 1,
 		[5487] = 10,
-		[1120] = 9,
+		[8936] = 10,
 		[114390] = "Houndmaster Braun",
 		[118674] = 11,
 		[1130] = 3,
 		[71] = 1,
 		[83381] = "Wolf <Ophss>",
-		[17057] = 10,
+		[120273] = 11,
 		[51505] = 7,
 		[127626] = 5,
 		[9080] = "Vicious Thug",
@@ -450,7 +450,7 @@ _detalhes_global = {
 		[116694] = 11,
 		[19503] = 3,
 		[9256] = "High Inquisitor Whitemane",
-		[8257] = "Venomlash Scorpid",
+		[7713] = "Undead Postman",
 		[8265] = "Lava Spout Totem <Stonevault Oracle>",
 		[19615] = 3,
 		[3355] = 3,
@@ -459,10 +459,10 @@ _detalhes_global = {
 		[117526] = "Death's Head Sage",
 		[13444] = "Skeletal Highborne",
 		[108447] = 9,
-		[51730] = 7,
+		[22812] = 10,
 		[588] = 5,
 		[8361] = "Charlga Razorflank",
-		[589] = 5,
+		[111772] = "Scholomance Acolyte",
 		[14515] = "Death Speaker Jargba",
 		[21869] = "Princess Theradras",
 		[12493] = "Wildspawn Trickster",
@@ -483,18 +483,19 @@ _detalhes_global = {
 		[9672] = "Death's Head Adept",
 		[120278] = 11,
 		[115291] = "[*] Spirit Gale",
+		[1953] = 8,
 		[121557] = 5,
 		[1135] = 7,
-		[8260] = "Tamed Battleboar <Razorfen Handler>",
-		[8936] = 10,
+		[91077] = "Frantic Geist",
+		[86636] = "Lord Overheat",
 		[113629] = "Boneweaver",
 		[115739] = "Commander Durand",
-		[86636] = "Lord Overheat",
-		[9776] = 2,
 		[86765] = "Slag Fury",
+		[9776] = 2,
+		[17156] = "Ferra",
 		[39104] = 7,
-		[8921] = 10,
-		[53490] = "Wolf <Ophss>",
+		[585] = 5,
+		[111008] = "Scarlet Zealot",
 		[114141] = "Krastinovian Carver",
 		[132120] = 11,
 		[128591] = 11,
@@ -502,9 +503,9 @@ _detalhes_global = {
 		[11894] = "Antu'sul",
 		[11902] = "Gahz'rilla",
 		[20735] = "Illyanna Ravenoak",
-		[57994] = 7,
+		[13165] = 3,
 		[21790] = "Thessala Hydra",
-		[26297] = 4,
+		[101545] = 11,
 		[115804] = 1,
 		[24907] = 10,
 		[20831] = "Mana Remnant",
@@ -512,99 +513,99 @@ _detalhes_global = {
 		[78] = 1,
 		[4972] = "Unknown",
 		[11990] = "Oro Eyegouge",
-		[7713] = "Undead Postman",
+		[114410] = "Brother Korloff",
 		[47960] = 9,
-		[585] = 5,
+		[9232] = "High Inquisitor Whitemane",
 		[80240] = 9,
-		[8680] = 4,
+		[115151] = 11,
+		[51730] = 7,
 		[5740] = 9,
-		[101545] = 11,
-		[42231] = 10,
+		[34914] = 5,
 		[111649] = "Unknown",
 		[5016] = "Healing Ward V <Death's Head Sage>",
 		[21071] = "Primordial Behemoth",
 		[7057] = "Haunted Servitor",
 		[7074] = "Wailing Guardsman",
-		[110954] = "Scarlet Fanatic",
+		[7386] = 1,
 		[111010] = "Scarlet Zealot",
 		[85499] = 2,
-		[102060] = 1,
-		[113970] = "Scarlet Defender",
-		[13165] = 3,
+		[18813] = "Patchwork Horror",
+		[49868] = 5,
+		[78530] = "Petrified Treant",
 		[9081] = "Shadowforge Darkcaster",
-		[11327] = 4,
-		[25771] = 2,
-		[9232] = "High Inquisitor Whitemane",
-		[13445] = "Gordok Hound",
+		[22478] = "Zevrim Thornhoof",
+		[70340] = 11,
+		[24858] = 10,
+		[8258] = "Razorfen Quilguard",
 		[79937] = "Darkmaster Gandling",
-		[91064] = "Frantic Geist",
+		[633] = 2,
 		[16799] = "Skul",
 		[114062] = "Jandice Barov",
-		[18813] = "Patchwork Horror",
-		[85384] = 1,
+		[88423] = 10,
+		[12741] = "Oro Eyegouge",
 		[22414] = "Warpwood Tangler",
-		[22415] = "Warpwood Tangler",
+		[9128] = "Overlord Ramtusk",
 		[126484] = 10,
 		[81070] = 10,
-		[22478] = "Zevrim Thornhoof",
-		[9128] = "Overlord Ramtusk",
+		[102060] = 1,
+		[5760] = 4,
 		[642] = 2,
 		[12294] = 1,
-		[17156] = "Ferra",
+		[89653] = 9,
 		[24604] = 3,
 		[13341] = "Sorcerous Skeleton",
 		[111715] = "Scholomance Neophyte",
 		[114848] = "High Inquisitor Whitemane",
 		[120027] = "[*] Burn",
-		[8258] = "Razorfen Quilguard",
+		[11327] = 4,
 		[18562] = 10,
-		[61295] = 7,
+		[32216] = 1,
 		[93685] = "Commander Springvale",
 		[128531] = 11,
 		[5176] = 10,
 		[48504] = 10,
-		[8100] = 1,
+		[58165] = 3,
 		[114465] = "[*] Scorched Earth",
-		[42463] = 2,
-		[15499] = "Skul",
+		[13445] = "Gordok Hound",
+		[91064] = "Frantic Geist",
 		[2602] = "Earthen Sculptor",
 		[11900] = "Greater Healing Ward <Antu'sul>",
 		[8362] = "Death's Head Acolyte",
 		[11892] = "Grimlok",
 		[14516] = "Riverpaw Slayer",
-		[62124] = 2,
+		[15547] = "Sandfury Shadowhunter",
 		[22910] = "Illyanna Ravenoak",
 		[3639] = "Sergeant Bly",
 		[93686] = "Commander Springvale",
 		[17843] = "Sandfury Witch Doctor",
 		[15587] = "Magister Kalendris",
 		[93857] = "Baron Silverlaine",
-		[22128] = "Alzzin the Wildshaper",
-		[11895] = "Antu'sul",
-		[34914] = 5,
-		[108270] = 7,
+		[115629] = "Commander Durand",
+		[24829] = 5,
+		[93825] = 2,
+		[78674] = 10,
 		[112974] = 4,
 		[101423] = 2,
 		[34919] = 5,
-		[100787] = 11,
-		[331] = 7,
-		[11016] = "Sandfury Soul Eater",
-		[689] = 9,
+		[172] = 9,
+		[15667] = "Wildspawn Rogue",
+		[111601] = "Scarlet Evoker",
+		[45242] = 5,
 		[100784] = 11,
 		[93687] = "Commander Springvale",
 		[17470] = "Timmy the Cruel",
 		[498] = 2,
 		[5308] = 1,
-		[114017] = "Houndmaster Braun",
-		[118215] = 2,
-		[6343] = 1,
-		[111854] = "Instructor Chillheart",
+		[88767] = 7,
+		[42463] = 2,
+		[30455] = 8,
+		[123171] = 9,
 		[116705] = 11,
-		[103985] = 11,
+		[112077] = "Starving Hound",
 		[113764] = "Brother Korloff",
 		[17236] = "Thuzadin Acolyte",
-		[100130] = 1,
-		[119085] = 11,
+		[16870] = 10,
+		[113959] = "Unknown",
 		[114020] = "Houndmaster Braun",
 		[32645] = 4,
 		[30615] = "Stone Sleeper",
@@ -612,10 +613,10 @@ _detalhes_global = {
 		[93816] = 8,
 		[17364] = 7,
 		[114404] = 5,
-		[5672] = "Unknown <Shammamy>",
+		[34026] = 3,
 		[119647] = 1,
-		[125667] = 1,
-		[24858] = 10,
+		[22271] = "Fel Lash",
+		[111217] = "Armsmaster Harlan",
 		[676] = 1,
 		[113765] = "Rattlegore",
 		[113996] = 2,
@@ -623,40 +624,40 @@ _detalhes_global = {
 		[119072] = 2,
 		[114021] = "Houndmaster Braun",
 		[85288] = 1,
-		[8600] = "Theka the Martyr",
+		[25771] = 2,
 		[7896] = "Wildspawn Betrayer",
-		[68992] = 9,
+		[8281] = "Subterranean Diemetradon",
 		[45438] = 8,
-		[82692] = 3,
-		[11972] = "Spitebone Guardian",
-		[24829] = 5,
+		[11895] = "Antu'sul",
+		[78801] = "Hydromancer Velratha",
+		[115556] = "Wild Imp <Angelag>",
 		[117666] = 11,
 		[114635] = 9,
-		[115629] = "Commander Durand",
+		[132403] = 2,
 		[113766] = "Brother Korloff",
-		[28858] = "Ironbark Protector",
-		[87173] = 2,
+		[689] = 9,
+		[116768] = 11,
 		[686] = 9,
 		[110953] = "Scarlet Fanatic",
-		[172] = 9,
-		[8281] = "Subterranean Diemetradon",
+		[100787] = 11,
+		[8042] = 7,
 		[688] = 9,
-		[116768] = 11,
-		[88767] = 7,
-		[35018] = 8,
-		[93930] = "Razorclaw the Butcher",
+		[111594] = "Scholomance Acolyte",
+		[61295] = 7,
+		[580] = 1,
+		[114474] = "Candlestick Mage",
 		[61391] = 10,
 		[691] = 9,
-		[112077] = "Starving Hound",
+		[118215] = 2,
 		[131116] = 1,
-		[120086] = 11,
+		[15801] = "Revelosh",
 		[982] = 3,
-		[49868] = 5,
-		[113959] = "Unknown",
-		[34026] = 3,
+		[11568] = 5,
+		[22128] = "Alzzin the Wildshaper",
+		[110954] = "Scarlet Fanatic",
 		[114087] = "Houndmaster Braun",
 		[93691] = "[*] Desecration",
-		[21169] = 7,
+		[103985] = 11,
 		[132467] = 11,
 		[14189] = 4,
 		[5568] = "Primordial Behemoth",
@@ -664,172 +665,172 @@ _detalhes_global = {
 		[12167] = "Riverpaw Shaman",
 		[44544] = 8,
 		[116709] = 11,
-		[1464] = 1,
+		[74002] = 4,
 		[111722] = "Scholomance Neophyte",
 		[114855] = "Scarlet Initiate",
 		[17253] = "Wolf <Ophss>",
 		[130328] = 11,
 		[5608] = "Unknown <Stonevault Oracle>",
-		[79938] = "Darkmaster Gandling",
+		[2061] = 5,
 		[115175] = 11,
-		[77130] = 7,
-		[84617] = 4,
+		[96103] = 1,
+		[78535] = "Eldreth Phantasm",
 		[31687] = 8,
 		[2818] = 4,
-		[2944] = 5,
-		[10831] = "Arcane Nullifier X-21",
-		[13877] = 4,
+		[15043] = "Risen Conjuror",
+		[116841] = 11,
+		[85256] = 2,
 		[115687] = 11,
 		[36936] = 7,
-		[1953] = 8,
-		[14900] = "Aggem Thorncurse",
+		[28730] = 2,
+		[1329] = 4,
 		[355] = 1,
 		[8259] = "Razorfen Spearhide",
-		[110956] = "Scarlet Fanatic",
+		[5672] = "Unknown <Shammamy>",
 		[93629] = "Lord Godfrey",
 		[13398] = "Leprous Technician",
 		[58180] = 10,
 		[93821] = 2,
-		[58165] = 3,
-		[1329] = 4,
+		[91522] = "Dark Creeper",
+		[781] = 3,
 		[22920] = "Prince Tortheldrin",
 		[13446] = "Ravaged Cadaver",
 		[35546] = 4,
 		[147362] = 3,
 		[122913] = "[*] Tasty",
-		[108211] = 4,
-		[89653] = 9,
+		[26573] = 2,
+		[116016] = "Scarlet Purifier",
 		[13494] = 2,
 		[15548] = "Razorfen Quilguard",
-		[111594] = "Scholomance Acolyte",
+		[331] = 7,
 		[16790] = "Theradrim Guardian",
 		[15572] = "Quilguard Champion",
 		[15580] = "Wildspawn Satyr",
 		[16838] = "Eldreth Spirit",
-		[81039] = "Irradiated Slime",
-		[16870] = 10,
+		[104759] = 9,
+		[63375] = 7,
 		[16886] = 10,
 		[9482] = "Galgann Firehammer",
-		[9906] = "Jadespine Basilisk",
+		[114017] = "Houndmaster Braun",
 		[121827] = 11,
-		[11968] = "Eldreth Seether",
+		[93505] = "Lord Walden",
 		[6807] = 10,
-		[11568] = 5,
+		[1449] = 8,
 		[53401] = "laica <Diosbestia>",
-		[104756] = 9,
+		[117032] = 11,
 		[15496] = "Ghostly Cook",
-		[116189] = 11,
+		[93697] = "Lord Walden",
 		[1454] = 9,
 		[18101] = "Eldreth Apparition",
 		[15716] = "Gordok Brute",
 		[132404] = 1,
-		[106996] = 10,
-		[22924] = "Tendris Warpwood",
+		[115297] = "Thalnos the Soulrender",
+		[17057] = 10,
 		[6713] = "Scarlet Defender",
 		[20243] = 1,
-		[19505] = "Nheegrym <Monarca>",
-		[132158] = 10,
-		[116841] = 11,
+		[88263] = 2,
+		[3044] = 3,
+		[1464] = 1,
 		[114859] = "Bored Student",
-		[85256] = 2,
+		[111854] = "Instructor Chillheart",
 		[121125] = 11,
-		[91522] = "Dark Creeper",
+		[85384] = 1,
 		[22417] = "Wildspawn Felsworn",
-		[12975] = 1,
+		[18197] = 7,
 		[7922] = 1,
 		[111215] = "Armsmaster Harlan",
-		[26573] = 2,
-		[29722] = 9,
-		[18197] = 7,
+		[2944] = 5,
+		[108270] = 7,
+		[93930] = "Razorclaw the Butcher",
 		[148135] = 11,
 		[81193] = "The Unforgiven",
-		[111599] = "Scholomance Acolyte",
+		[29722] = 9,
 		[23600] = "Bored Student",
 		[9770] = "Irradiated Pillager",
-		[781] = 3,
-		[111218] = "Armsmaster Harlan",
-		[93505] = "Lord Walden",
-		[3044] = 3,
+		[120086] = 11,
+		[113775] = "Jandice Barov",
+		[112942] = 4,
+		[106998] = 10,
 		[111024] = "Spirit of Redemption",
-		[93697] = "Lord Walden",
+		[106996] = 10,
 		[744] = "Cleft Scorpid",
 		[111216] = "Armsmaster Harlan",
 		[117418] = 11,
 		[20707] = 9,
 		[6673] = 1,
-		[78802] = "Hydromancer Velratha",
+		[5384] = 3,
 		[9874] = "Stone Keeper",
-		[78530] = "Petrified Treant",
+		[3609] = "Wildspawn Trickster",
 		[20787] = "Lethtendris",
-		[111217] = "Armsmaster Harlan",
-		[88263] = 2,
+		[13877] = 4,
+		[12975] = 1,
 		[114925] = 9,
-		[104759] = 9,
-		[93675] = "Lord Godfrey",
-		[8042] = 7,
+		[11968] = "Eldreth Seether",
+		[118699] = 9,
+		[116140] = "Houndmaster Braun",
 		[22945] = "Arcane Torrent",
 		[8050] = 7,
 		[122470] = 11,
 		[86729] = "Randolph Moloch",
-		[32216] = 1,
-		[3599] = 7,
-		[2061] = 5,
+		[125667] = 1,
+		[19506] = 3,
+		[768] = 10,
 		[755] = 9,
 		[115693] = 11,
-		[120273] = 11,
-		[113775] = "Jandice Barov",
+		[108843] = 8,
+		[81039] = "Irradiated Slime",
 		[16172] = "Warpwood Guardian",
 		[379] = 7,
-		[78801] = "Hydromancer Velratha",
-		[146739] = 9,
+		[110956] = "Scarlet Fanatic",
+		[105593] = 2,
 		[114056] = "[*] Bloody Mess",
-		[106998] = 10,
-		[5217] = 10,
-		[93827] = 1,
+		[51485] = 7,
+		[91463] = "Tormented Officer",
+		[111218] = "Armsmaster Harlan",
 		[8122] = 5,
 		[11196] = 4,
 		[114479] = "Candlestick Mage",
 		[123750] = 1,
-		[118699] = 9,
-		[116016] = "Scarlet Purifier",
+		[78802] = "Hydromancer Velratha",
+		[15785] = "Death's Head Acolyte",
 		[17207] = "Earthen Guardian",
-		[81298] = 2,
+		[15501] = "Antu'sul",
 		[114863] = "[*] Exploding Shot",
 		[15285] = "Phase Lasher",
 		[130336] = 11,
 		[110963] = "Scarlet Purifier",
 		[22418] = "Wildspawn Felsworn",
 		[126436] = 11,
-		[768] = 10,
+		[132158] = 10,
 		[7159] = "Razorfen Stalker",
 		[22482] = 4,
-		[8376] = "Razorfen Totemic",
+		[79938] = "Darkmaster Gandling",
 		[81744] = 1,
 		[108557] = 11,
-		[770] = 10,
-		[5137] = "Undead Postman",
+		[15499] = "Skul",
+		[115695] = 11,
 		[111667] = "Scarlet Evoker",
-		[105593] = 2,
+		[114800] = 2,
 		[114864] = "Bored Student",
-		[30283] = 9,
-		[91463] = "Tormented Officer",
+		[5217] = 10,
+		[8260] = "Tamed Battleboar <Razorfen Handler>",
 		[81297] = 2,
 		[61684] = "Spider <Adza>",
 		[118253] = 3,
-		[86604] = "Hogger",
+		[8292] = "Charlga Razorflank",
 		[111220] = "Armsmaster Harlan",
-		[633] = 2,
+		[5116] = 3,
 		[111348] = "Scarlet Scourge Hewer",
-		[9459] = "Corrosive Lurker",
+		[22914] = "Illyanna Ravenoak",
 		[3110] = "Abaqua <Rosette>",
-		[15501] = "Antu'sul",
+		[779] = 10,
 		[1252001] = 9,
 		[110645] = 11,
-		[3609] = "Wildspawn Trickster",
-		[128164] = 5,
+		[12491] = "Ward Guardian",
+		[146739] = 9,
 		[12472] = 8,
-		[5221] = 10,
-		[22914] = "Illyanna Ravenoak",
+		[119085] = 11,
+		[81298] = 2,
 		[783] = 10,
 		[22946] = "Arcane Torrent",
 		[20154] = 2,
@@ -837,67 +838,67 @@ _detalhes_global = {
 		[22994] = "Tendris Warpwood",
 		[21987] = "Whip Lasher",
 		[130551] = 2,
-		[15749] = "Guard Mol'dar",
-		[47666] = 5,
-		[15785] = "Death's Head Acolyte",
+		[22651] = "Zevrim Thornhoof",
+		[5277] = 4,
+		[139] = 5,
 		[475] = 8,
 		[31290] = "Riverpaw Poacher",
-		[5277] = 4,
-		[132403] = 2,
-		[3055] = "Earthen Sculptor",
+		[30283] = 9,
+		[16324] = "Ravaged Cadaver",
+		[47666] = 5,
 		[108920] = 5,
-		[1499] = 3,
-		[50464] = 10,
-		[52127] = 7,
-		[20165] = 2,
 		[130654] = 11,
+		[2139] = 8,
+		[104317] = 9,
+		[20165] = 2,
+		[124682] = 11,
 		[11641] = "Sandfury Shadowhunter",
 		[11020] = "Sul'lithuz Sandcrawler",
-		[104317] = 9,
-		[116943] = "Unknown <Esham>",
-		[60503] = 1,
-		[111670] = "Scarlet Zealot",
+		[15749] = "Guard Mol'dar",
+		[20549] = 11,
+		[348] = 9,
+		[44614] = 8,
 		[113780] = 4,
-		[92552] = "Unknown <Dark Iron Agent>",
-		[128231] = "Scarlet Myrmidon",
+		[91562] = "Fetid Ghoul",
+		[111351] = "Scarlet Scourge Hewer",
 		[89420] = 9,
-		[108921] = 5,
+		[100] = 1,
 		[22419] = "Hydrospawn",
 		[113141] = "Darkmaster Gandling",
 		[8676] = 4,
-		[81748] = 8,
-		[34795] = 5,
-		[111351] = "Scarlet Scourge Hewer",
 		[115507] = "Scarlet Flamethrower",
+		[8272] = "Razorfen Earthbreaker",
+		[52127] = 7,
+		[81748] = 8,
 		[104318] = "Wild Imp <Angelag>",
-		[324] = 7,
-		[55964] = "Randolph Moloch",
-		[348] = 9,
+		[92266] = "Irradiated Pillager",
+		[8100] = 1,
 		[22595] = "Creeping Sludge",
+		[60503] = 1,
 		[91420] = "Spitebone Skeleton",
 		[403] = 7,
 		[19574] = 3,
 		[110968] = "Scarlet Purifier",
 		[12880] = 1,
 		[93402] = 10,
-		[408] = 4,
-		[3256] = "Scarab",
+		[19505] = "Nheegrym <Monarca>",
+		[22899] = "Immol'thar",
 		[86736] = "Hogger",
-		[91213] = "Mindless Horror",
+		[19750] = 2,
+		[11969] = "Galgann Firehammer",
+		[30108] = 9,
 		[22995] = "Prince Tortheldrin",
-		[16727] = "Warpwood Stomper",
-		[57755] = 1,
 		[3242] = "Unstable Ravager",
-		[15230] = "Fel Lash",
-		[1543] = "Mobile Alert System",
+		[91213] = "Mindless Horror",
+		[18072] = "Gordok Brute",
 		[3248] = "Razorfen Defender",
 		[128232] = "Scarlet Evangelist",
 		[23922] = 1,
 		[22915] = "Illyanna Ravenoak",
 		[125355] = 11,
-		[30108] = 9,
+		[408] = 4,
 		[19658] = "Nheegrym <Monarca>",
-		[113656] = 11,
+		[81751] = 5,
 		[6524] = "Razorfen Groundshaker",
 		[52128] = 7,
 		[34769] = 2,
@@ -908,117 +909,117 @@ _detalhes_global = {
 		[6552] = 1,
 		[111801] = "Risen Guard",
 		[128233] = "Scarlet Evangelist",
-		[33395] = "Water Elemental <Xsised>",
+		[135700] = 10,
 		[11082] = "Electrocutioner 6000",
-		[18072] = "Gordok Brute",
+		[6572] = 1,
 		[93707] = "Lord Godfrey",
-		[17145] = "Pusillin",
-		[19319] = "Alzzin the Wildshaper",
+		[57755] = 1,
+		[113656] = 11,
 		[86738] = "Vicious Thug",
 		[127722] = 11,
-		[81751] = 5,
-		[21909] = "Princess Theradras",
+		[15230] = "Fel Lash",
+		[94472] = 5,
 		[126201] = 8,
 		[111610] = "Instructor Chillheart",
-		[115511] = "Scarlet Centurion",
-		[114807] = "Brother Korloff",
-		[114808] = "Brother Korloff",
-		[853] = 2,
 		[5605] = "Stonevault Oracle",
-		[1680] = 1,
+		[114807] = "Brother Korloff",
+		[74001] = 4,
+		[86740] = "Rowdy Troublemaker",
+		[19319] = "Alzzin the Wildshaper",
+		[115511] = "Scarlet Centurion",
 		[22420] = "Hydrospawn",
 		[10772] = "Weegli Blastfuse",
-		[10072] = "Obsidian Sentinel",
+		[586] = 5,
 		[3716] = "Kal'tast <Angelag>",
-		[77661] = 7,
+		[53600] = 2,
 		[31707] = "Water Elemental <Jvnj>",
 		[6660] = "Leprous Defender",
-		[135700] = 10,
+		[7739] = "Stonevault Flameweaver",
 		[1856] = 4,
-		[48518] = 10,
+		[21749] = "Phase Lasher",
 		[115767] = 1,
 		[31803] = 2,
 		[114872] = "Bored Student",
-		[845] = 1,
-		[15550] = "Warpwood Crusher",
+		[114873] = "Professor Slate",
+		[11426] = 8,
 		[8269] = "Irradiated Pillager",
 		[124335] = 11,
 		[8285] = "Agathelos the Raging",
 		[3356] = "Shadowforge Geologist",
-		[53600] = 2,
+		[1680] = 1,
 		[48517] = 10,
 		[421] = 7,
-		[21749] = "Phase Lasher",
-		[115129] = 11,
+		[77661] = 7,
+		[47750] = 5,
 		[91088] = "Corpse Eater",
 		[8349] = 7,
 		[122929] = "Obedient Hound",
-		[114874] = "Professor Slate",
-		[114873] = "Professor Slate",
-		[24275] = 2,
+		[15550] = "Warpwood Crusher",
+		[845] = 1,
+		[125359] = 11,
 		[112955] = "Scarlet Defender",
 		[93400] = 10,
-		[125359] = 11,
+		[115129] = 11,
 		[7384] = 1,
 		[15582] = "Wildspawn Shadowstalker",
 		[122482] = "Unknown",
-		[49376] = 10,
+		[13340] = "Wildspawn Imp",
 		[5761] = 4,
 		[6788] = 5,
-		[74001] = 4,
-		[109248] = 3,
+		[853] = 2,
+		[24275] = 2,
 		[57825] = "Eldreth Apparition",
 		[33876] = 10,
 		[15654] = "Wildspawn Felsworn",
 		[3408] = 4,
-		[9532] = "Razorfen Geomancer",
+		[130283] = 11,
 		[41425] = 8,
-		[105284] = 7,
-		[586] = 5,
-		[26273] = 2,
-		[13340] = "Wildspawn Imp",
-		[20167] = 2,
 		[139597] = 11,
+		[48518] = 10,
+		[26273] = 2,
+		[92049] = 1,
+		[20167] = 2,
+		[109248] = 3,
 		[115450] = 11,
 		[1715] = 1,
-		[92049] = 1,
-		[54049] = "Nheegrym <Monarca>",
+		[37361] = "Skeletal Guardian",
 		[15589] = "Prince Tortheldrin",
+		[51945] = 7,
 		[18075] = 7,
-		[32747] = 2,
+		[432] = 5,
 		[114875] = "Fuel Tank",
 		[2645] = 7,
-		[16427] = "Death Lash",
+		[16100] = "Wildspawn Betrayer",
 		[1833] = 4,
 		[22421] = "Hydrospawn",
-		[432] = 5,
-		[132950] = "Mobile Alert System",
-		[51945] = 7,
+		[54049] = "Nheegrym <Monarca>",
+		[126896] = 11,
+		[11802] = "Dark Iron Agent",
 		[127663] = 10,
 		[32731] = "Spitebone Flayer",
 		[119607] = 11,
 		[102280] = 10,
-		[126896] = 11,
-		[11802] = "Dark Iron Agent",
+		[132950] = "Mobile Alert System",
+		[86040] = 9,
 		[12626] = "Patchwork Horror",
 		[116858] = 9,
 		[53595] = 2,
-		[16491] = 1,
+		[59548] = 8,
 		[64695] = 7,
 		[84378] = 5,
-		[48391] = 10,
+		[2457] = 1,
 		[1742] = "Spider <Adza>",
-		[22950] = "Immol'thar",
-		[31801] = 2,
-		[16100] = "Wildspawn Betrayer",
+		[22660] = "Alzzin the Wildshaper",
+		[93655] = "Mekgineer Thermaplugg",
+		[6984] = "Razorfen Beast Trainer",
 		[11898] = "Sandfury Blood Drinker",
 		[114493] = "Reanimated Corpse",
 		[16006] = "Antu'sul",
-		[22660] = "Alzzin the Wildshaper",
 		[438] = 7,
+		[111616] = 10,
 		[91220] = "Mindless Horror",
 		[1752] = 4,
-		[93655] = "Mekgineer Thermaplugg",
+		[116224] = "Obedient Hound",
 		[114242] = "Houndmaster Braun",
 		[130350] = 11,
 		[22917] = "Magister Kalendris",
@@ -1027,96 +1028,96 @@ _detalhes_global = {
 		[16827] = "laica <Diosbestia>",
 		[16843] = "Eldreth Seether",
 		[1822] = 10,
-		[26274] = 5,
 		[145109] = 10,
-		[11131] = "Gahz'rilla",
-		[883] = 3,
+		[10444] = 7,
 		[1766] = 4,
+		[883] = 3,
+		[17962] = 9,
 		[33878] = 10,
-		[52610] = 10,
+		[81262] = 10,
 		[113855] = "Master Archer",
 		[8095] = 11,
 		[130351] = 11,
 		[115070] = 11,
-		[17228] = "Phase Lasher",
 		[9053] = "Highborne Summoner",
-		[113792] = "Psyfiend <Orophine>",
+		[26274] = 5,
+		[16246] = 7,
 		[1776] = 4,
 		[118459] = "Wolf <Ophss>",
-		[16246] = 7,
-		[81262] = 10,
+		[11131] = "Gahz'rilla",
+		[440] = 1,
 		[12170] = "Sergeant Bly",
-		[26364] = 7,
+		[118779] = 1,
 		[16278] = 7,
-		[115519] = "Scarlet Centurion",
 		[1784] = 4,
+		[113792] = "Psyfiend <Orophine>",
 		[90327] = "Petitko <Freehonor>",
-		[774] = 10,
+		[73899] = 7,
 		[112961] = 4,
 		[4167] = "Spider <Adza>",
-		[73899] = 7,
+		[115519] = "Scarlet Centurion",
 		[111107] = "Scarlet Judicator",
-		[21687] = "Viscous Fallout",
+		[86620] = "Hogger",
 		[2565] = 1,
 		[5118] = 3,
-		[86620] = "Hogger",
+		[21687] = "Viscous Fallout",
 		[119611] = 11,
 		[10252] = "Archaedas",
-		[42223] = 9,
-		[2575] = 2,
-		[3606] = "Searing Totem <Shammamy>",
+		[22662] = "Alzzin the Wildshaper",
 		[120954] = 11,
+		[116095] = 11,
+		[2575] = 2,
 		[137562] = 11,
 		[3604] = "Gordok Hound",
 		[8262] = "Death's Head Sage",
-		[115072] = 11,
+		[3606] = "Searing Totem <Shammamy>",
 		[15407] = 5,
 		[8286] = "Aggem Thorncurse",
 		[56641] = 3,
 		[3600] = "Unknown <Shammamy>",
-		[111240] = 4,
-		[22662] = "Alzzin the Wildshaper",
+		[115072] = 11,
+		[42223] = 9,
 		[19705] = 1,
-		[440] = 1,
-		[116095] = 11,
+		[111240] = 4,
 		[47753] = 5,
-		[6229] = 9,
-		[118779] = 1,
-		[105174] = 9,
 		[23381] = "Riverpaw Shaman",
+		[6229] = 9,
+		[774] = 10,
+		[26364] = 7,
+		[105174] = 9,
 		[3636] = "Jadespine Basilisk",
 		[124280] = 11,
 		[10452] = "Earthen Sculptor",
-		[116224] = "Obedient Hound",
+		[22950] = "Immol'thar",
 		[15583] = "Wildspawn Rogue",
 		[16844] = "Eldreth Seether",
-		[17962] = 9,
-		[10444] = 7,
+		[17228] = "Phase Lasher",
+		[52610] = 10,
 		[15615] = "Stratholme Courier",
 		[145110] = 10,
-		[111616] = 10,
-		[6984] = "Razorfen Beast Trainer",
-		[2457] = 1,
-		[59548] = 8,
-		[2641] = 3,
+		[48391] = 10,
+		[16491] = 1,
+		[16427] = "Death Lash",
+		[32747] = 2,
+		[111813] = "Risen Guard",
 		[2643] = 3,
 		[93527] = "Lord Walden",
-		[12471] = "Wildspawn Felsworn",
+		[31801] = 2,
 		[2649] = "Spider <Adza>",
-		[111813] = "Risen Guard",
-		[86040] = 9,
+		[2641] = 3,
+		[12471] = "Wildspawn Felsworn",
 		[91801] = "Wailing Guardsman",
-		[37361] = "Skeletal Guardian",
+		[105284] = 7,
 		[86814] = "Riverpaw Basher",
 		[20217] = 2,
 		[9613] = "Death Speaker Jargba",
 		[102351] = 10,
-		[11426] = 8,
-		[130283] = 11,
+		[9532] = "Razorfen Geomancer",
+		[114874] = "Professor Slate",
 		[13737] = "Risen Gallant",
 		[47755] = 5,
 		[1850] = 10,
-		[94472] = 5,
+		[21909] = "Princess Theradras",
 		[116] = 8,
 		[115139] = "Thalnos the Soulrender",
 		[115203] = 11,
@@ -1125,15 +1126,15 @@ _detalhes_global = {
 		[5374] = 4,
 		[19434] = 3,
 		[22519] = "Phase Lasher",
-		[86740] = "Rowdy Troublemaker",
+		[114808] = "Brother Korloff",
 		[102352] = 10,
 		[5394] = 7,
-		[35395] = 2,
+		[49376] = 10,
 		[34936] = 9,
-		[47750] = 5,
+		[33395] = "Water Elemental <Xsised>",
 		[91419] = "Spitebone Skeleton",
-		[7739] = "Stonevault Flameweaver",
-		[15667] = "Wildspawn Rogue",
+		[35395] = 2,
+		[17145] = "Pusillin",
 		[115140] = "Thalnos the Soulrender",
 		[22695] = "Petrified Guardian",
 		[25780] = 2,
@@ -1141,129 +1142,129 @@ _detalhes_global = {
 		[22743] = "Eldreth Spirit",
 		[11899] = "Antu'sul",
 		[115524] = "Frenzied Spirit",
-		[19750] = 2,
-		[6572] = 1,
+		[3256] = "Scarab",
+		[55964] = "Randolph Moloch",
 		[22823] = "Eldreth Sorcerer",
-		[74002] = 4,
+		[10072] = "Obsidian Sentinel",
 		[111752] = "Scholomance Neophyte",
 		[62078] = 10,
 		[116995] = 11,
-		[11969] = "Galgann Firehammer",
+		[59913] = 9,
 		[22919] = "Magister Kalendris",
 		[14033] = "Eldreth Darter",
-		[59913] = 9,
-		[4971] = "Death's Head Sage",
-		[5384] = 3,
+		[111599] = "Scholomance Acolyte",
+		[128231] = "Scarlet Myrmidon",
+		[92552] = "Unknown <Dark Iron Agent>",
 		[93914] = "Razorclaw the Butcher",
-		[91562] = "Fetid Ghoul",
-		[20549] = 11,
+		[16727] = "Warpwood Stomper",
+		[34795] = 5,
 		[12043] = 8,
 		[16143] = "Mangled Cadaver",
-		[22651] = "Zevrim Thornhoof",
-		[124682] = 11,
+		[3055] = "Earthen Sculptor",
+		[2912] = 10,
 		[53351] = 3,
 		[114886] = "[*] Frigid Grasp",
 		[128249] = "Scarlet Evoker",
 		[14145] = "Pusillin",
-		[22271] = "Fel Lash",
-		[15801] = "Revelosh",
+		[87173] = 2,
+		[128164] = 5,
 		[91677] = "Pustulant Monstrosity",
 		[109132] = 11,
-		[22899] = "Immol'thar",
+		[14900] = "Aggem Thorncurse",
 		[121536] = 5,
-		[16324] = "Ravaged Cadaver",
+		[770] = 10,
 		[127802] = 11,
-		[30455] = 8,
+		[108921] = 5,
 		[15248] = "Riverpaw Looter",
 		[114695] = 2,
-		[5116] = 3,
-		[100] = 1,
-		[8292] = "Charlga Razorflank",
+		[35018] = 8,
+		[25504] = 7,
+		[111670] = "Scarlet Zealot",
 		[34490] = 3,
-		[123171] = 9,
+		[116943] = "Unknown <Esham>",
 		[120] = 8,
-		[115297] = "Thalnos the Soulrender",
-		[44614] = 8,
+		[1543] = "Mobile Alert System",
+		[104756] = 9,
 		[118340] = 1,
-		[108843] = 8,
+		[3599] = 7,
 		[13298] = "Wildspawn Rogue",
-		[19506] = 3,
+		[116189] = 11,
 		[108366] = 9,
 		[2823] = 4,
-		[78535] = "Eldreth Phantasm",
+		[10831] = "Arcane Nullifier X-21",
 		[22568] = 10,
-		[2139] = 8,
-		[70340] = 11,
+		[50464] = 10,
+		[77130] = 7,
 		[132463] = 11,
 		[114952] = "Fuel Tank",
 		[8263] = "Unknown",
 		[115080] = 11,
 		[112075] = "Starving Hound",
 		[22696] = "Petrified Guardian",
-		[15043] = "Risen Conjuror",
+		[2098] = 4,
 		[31935] = 2,
 		[132464] = "Master Archer",
 		[86820] = "Riverpaw Looter",
-		[96103] = 1,
+		[108211] = 4,
 		[38391] = "Searing Destroyer",
-		[51485] = 7,
-		[51725] = "Arcane Aberration",
+		[22924] = "Tendris Warpwood",
+		[9459] = "Corrosive Lurker",
 		[11428] = "Warpwood Treant",
 		[137452] = 10,
 		[113866] = "Jandice Barov",
-		[45242] = 5,
+		[51725] = "Arcane Aberration",
 		[974] = 7,
-		[12491] = "Ward Guardian",
+		[122] = 8,
 		[121283] = 11,
 		[15576] = "Earthen Guardian",
 		[52042] = "Unknown <Shammamy>",
 		[21961] = 2,
 		[132466] = "Master Archer",
-		[22812] = 10,
-		[115556] = "Wild Imp <Angelag>",
-		[114800] = 2,
-		[7386] = 1,
-		[115695] = 11,
+		[86604] = "Hogger",
+		[62124] = 2,
+		[324] = 7,
+		[82692] = 3,
+		[100130] = 1,
 		[5782] = 9,
-		[114474] = "Candlestick Mage",
+		[5137] = "Undead Postman",
 		[53385] = 2,
 		[111341] = "Scarlet Scourge Hewer",
 		[93535] = "Lord Walden",
-		[25504] = 7,
+		[8680] = 4,
 		[94686] = 2,
 		[115238] = 4,
 		[56646] = "Enraged Fire Elemental",
-		[114410] = "Brother Korloff",
+		[93827] = 1,
 		[123586] = 11,
-		[15547] = "Sandfury Shadowhunter",
+		[8257] = "Venomlash Scorpid",
 		[15744] = "Searing Destroyer",
 		[73651] = 4,
 		[8599] = "Wildspawn Satyr",
 		[52778] = "Mekgineer Thermaplugg",
 		[13730] = "Skeletal Berserker",
 		[34428] = 1,
-		[12741] = "Oro Eyegouge",
+		[21169] = 7,
 		[1978] = 3,
 		[12739] = "Shadowy Attendant",
 		[17294] = "Fras Siabi",
 		[115147] = "Thalnos the Soulrender",
-		[117032] = 11,
+		[84617] = 4,
 		[129597] = 11,
+		[9906] = "Jadespine Basilisk",
+		[1499] = 3,
 		[50259] = 10,
-		[114004] = "Houndmaster Braun",
-		[88765] = 7,
 		[9734] = "Murta Grimgut",
-		[112942] = 4,
-		[116140] = "Houndmaster Braun",
+		[88765] = 7,
+		[1120] = 9,
 		[14873] = "Shifty Thief",
 		[21562] = 5,
-		[111601] = "Scarlet Evoker",
+		[22415] = "Warpwood Tangler",
 		[7964] = "Fras Siabi",
-		[78674] = 10,
+		[11016] = "Sandfury Soul Eater",
 		[9798] = "Irradiated Pillager",
 		[114061] = "Jandice Barov",
 		[121286] = 11,
-		[93825] = 2,
+		[4971] = "Death's Head Sage",
 		[22713] = "Pimgib",
 		[85673] = 2,
 		[69369] = 10,
@@ -1271,38 +1272,38 @@ _detalhes_global = {
 		[8004] = 7,
 		[2983] = 4,
 		[114637] = 2,
-		[1449] = 8,
+		[8600] = "Theka the Martyr",
 		[113742] = 4,
 		[8024] = 7,
 		[114893] = 7,
 		[19820] = "Alzzin the Wildshaper",
-		[88423] = 10,
+		[11972] = "Spitebone Guardian",
 		[81326] = 2,
 		[14034] = "Pimgib",
-		[779] = 10,
-		[580] = 1,
+		[114004] = "Houndmaster Braun",
+		[113970] = "Scarlet Defender",
 		[4987] = 2,
-		[109466] = 9,
-		[115151] = 11,
-		[16128] = "Immol'thar",
+		[26297] = 4,
 		[15979] = "Arcane Aberration",
+		[16128] = "Immol'thar",
+		[28858] = "Ironbark Protector",
 		[111569] = "Scarlet Cannon",
 		[87081] = "Spitebone Guardian",
-		[122] = 8,
+		[5221] = 10,
 		[118922] = 3,
 		[8092] = 5,
-		[5760] = 4,
+		[8921] = 10,
 		[113999] = "Rattlegore",
 		[81269] = 10,
-		[2912] = 10,
-		[63375] = 7,
+		[93675] = "Lord Godfrey",
+		[53490] = "Wolf <Ophss>",
 		[93795] = 7,
-		[111772] = "Scholomance Acolyte",
+		[6343] = 1,
 		[78578] = "Illyanna Ravenoak",
-		[92266] = "Irradiated Pillager",
-		[91077] = "Frantic Geist",
+		[57994] = 7,
+		[68992] = 9,
 		[77747] = 7,
-		[111008] = "Scarlet Zealot",
+		[589] = 5,
 	},
 	["encounter_spell_pool"] = {
 		{
@@ -1541,9 +1542,9 @@ _detalhes_global = {
 			1144, -- [1]
 			"Hogger", -- [2]
 		},
-		[8260] = {
-			439, -- [1]
-			"Tamed Battleboar <Razorfen Beast Trainer>", -- [2]
+		[22919] = {
+			348, -- [1]
+			"Magister Kalendris", -- [2]
 		},
 		[111854] = {
 			1426, -- [1]
@@ -1613,17 +1614,17 @@ _detalhes_global = {
 			553, -- [1]
 			"Earthen Guardian", -- [2]
 		},
-		[22919] = {
-			348, -- [1]
-			"Magister Kalendris", -- [2]
+		[111216] = {
+			1421, -- [1]
+			"Armsmaster Harlan", -- [2]
 		},
 		[93527] = {
 			1073, -- [1]
 			"Lord Walden", -- [2]
 		},
-		[18101] = {
-			348, -- [1]
-			"Eldreth Apparition", -- [2]
+		[91562] = {
+			1070, -- [1]
+			"Fetid Ghoul", -- [2]
 		},
 		[113959] = {
 			1421, -- [1]
@@ -1653,9 +1654,9 @@ _detalhes_global = {
 			382, -- [1]
 			"Mekgineer Thermaplugg", -- [2]
 		},
-		[111107] = {
-			1425, -- [1]
-			"Scarlet Judicator", -- [2]
+		[114493] = {
+			1427, -- [1]
+			"Reanimated Corpse", -- [2]
 		},
 		[114087] = {
 			1422, -- [1]
@@ -1673,13 +1674,13 @@ _detalhes_global = {
 			1422, -- [1]
 			"Houndmaster Braun", -- [2]
 		},
-		[114493] = {
-			1427, -- [1]
-			"Reanimated Corpse", -- [2]
-		},
-		[11020] = {
+		[11894] = {
 			595, -- [1]
-			"Sul'lithuz Sandcrawler", -- [2]
+			"Antu'sul", -- [2]
+		},
+		[111107] = {
+			1425, -- [1]
+			"Scarlet Judicator", -- [2]
 		},
 		[115289] = {
 			1423, -- [1]
@@ -1737,13 +1738,13 @@ _detalhes_global = {
 			594, -- [1]
 			"Sandfury Shadowhunter", -- [2]
 		},
-		[8259] = {
-			441, -- [1]
-			"Razorfen Spearhide", -- [2]
-		},
 		[6984] = {
 			439, -- [1]
 			"Razorfen Beast Trainer", -- [2]
+		},
+		[113970] = {
+			1421, -- [1]
+			"Scarlet Defender", -- [2]
 		},
 		[116224] = {
 			1422, -- [1]
@@ -1757,25 +1758,25 @@ _detalhes_global = {
 			553, -- [1]
 			"Earthen Guardian", -- [2]
 		},
-		[11837] = {
-			600, -- [1]
-			"Chief Ukorz Sandscalp", -- [2]
+		[15654] = {
+			348, -- [1]
+			"Magister Kalendris", -- [2]
 		},
 		[17470] = {
 			474, -- [1]
 			"Timmy the Cruel", -- [2]
 		},
-		[15654] = {
-			348, -- [1]
-			"Magister Kalendris", -- [2]
+		[8259] = {
+			441, -- [1]
+			"Razorfen Spearhide", -- [2]
 		},
 		[111220] = {
 			1421, -- [1]
 			"Armsmaster Harlan", -- [2]
 		},
-		[113970] = {
-			1421, -- [1]
-			"Scarlet Defender", -- [2]
+		[113999] = {
+			1428, -- [1]
+			"Rattlegore", -- [2]
 		},
 		[8265] = {
 			547, -- [1]
@@ -1809,13 +1810,13 @@ _detalhes_global = {
 			1146, -- [1]
 			"Randolph Moloch", -- [2]
 		},
-		[18072] = {
-			362, -- [1]
-			"Gordok Brute", -- [2]
+		[93687] = {
+			1071, -- [1]
+			"Commander Springvale", -- [2]
 		},
-		[12626] = {
-			472, -- [1]
-			"Patchwork Horror", -- [2]
+		[22128] = {
+			346, -- [1]
+			"Alzzin the Wildshaper", -- [2]
 		},
 		[8285] = {
 			883, -- [1]
@@ -1829,9 +1830,9 @@ _detalhes_global = {
 			429, -- [1]
 			"Princess Theradras", -- [2]
 		},
-		[22128] = {
-			346, -- [1]
-			"Alzzin the Wildshaper", -- [2]
+		[12626] = {
+			472, -- [1]
+			"Patchwork Horror", -- [2]
 		},
 		[111221] = {
 			1421, -- [1]
@@ -1841,17 +1842,17 @@ _detalhes_global = {
 			1424, -- [1]
 			"Brother Korloff", -- [2]
 		},
-		[93687] = {
-			1071, -- [1]
-			"Commander Springvale", -- [2]
+		[111215] = {
+			1421, -- [1]
+			"Armsmaster Harlan", -- [2]
 		},
 		[5568] = {
 			554, -- [1]
 			"Stone Keeper", -- [2]
 		},
-		[111215] = {
-			1421, -- [1]
-			"Armsmaster Harlan", -- [2]
+		[18072] = {
+			362, -- [1]
+			"Gordok Brute", -- [2]
 		},
 		[22917] = {
 			348, -- [1]
@@ -1881,6 +1882,14 @@ _detalhes_global = {
 			348, -- [1]
 			"Magister Kalendris", -- [2]
 		},
+		[15979] = {
+			349, -- [1]
+			"Arcane Aberration", -- [2]
+		},
+		[93930] = {
+			1070, -- [1]
+			"Razorclaw the Butcher", -- [2]
+		},
 		[93914] = {
 			1070, -- [1]
 			"Razorclaw the Butcher", -- [2]
@@ -1888,14 +1897,6 @@ _detalhes_global = {
 		[11901] = {
 			595, -- [1]
 			"Unknown <Antu'sul>", -- [2]
-		},
-		[22714] = {
-			344, -- [1]
-			"Hydrospawn", -- [2]
-		},
-		[93930] = {
-			1070, -- [1]
-			"Razorclaw the Butcher", -- [2]
 		},
 		[11895] = {
 			595, -- [1]
@@ -1905,9 +1906,9 @@ _detalhes_global = {
 			1424, -- [1]
 			"Brother Korloff", -- [2]
 		},
-		[11899] = {
-			595, -- [1]
-			"Antu'sul", -- [2]
+		[22714] = {
+			344, -- [1]
+			"Hydrospawn", -- [2]
 		},
 		[93675] = {
 			1072, -- [1]
@@ -1985,9 +1986,9 @@ _detalhes_global = {
 			1426, -- [1]
 			"Darkmaster Gandling", -- [2]
 		},
-		[15979] = {
-			349, -- [1]
-			"Arcane Aberration", -- [2]
+		[11899] = {
+			595, -- [1]
+			"Antu'sul", -- [2]
 		},
 		[22419] = {
 			344, -- [1]
@@ -2041,25 +2042,25 @@ _detalhes_global = {
 			440, -- [1]
 			"Death Speaker Jargba", -- [2]
 		},
-		[22995] = {
-			361, -- [1]
-			"Prince Tortheldrin", -- [2]
+		[114848] = {
+			1425, -- [1]
+			"High Inquisitor Whitemane", -- [2]
 		},
 		[11969] = {
 			551, -- [1]
 			"Galgann Firehammer", -- [2]
 		},
-		[113999] = {
-			1428, -- [1]
-			"Rattlegore", -- [2]
-		},
 		[111610] = {
 			1426, -- [1]
 			"Instructor Chillheart", -- [2]
 		},
-		[11894] = {
-			595, -- [1]
-			"Antu'sul", -- [2]
+		[11131] = {
+			594, -- [1]
+			"Gahz'rilla", -- [2]
+		},
+		[22995] = {
+			361, -- [1]
+			"Prince Tortheldrin", -- [2]
 		},
 		[132464] = {
 			1422, -- [1]
@@ -2069,21 +2070,21 @@ _detalhes_global = {
 			1073, -- [1]
 			"Lord Walden", -- [2]
 		},
+		[11900] = {
+			595, -- [1]
+			"Greater Healing Ward <Antu'sul>", -- [2]
+		},
 		[8599] = {
 			472, -- [1]
 			"Plague Ghoul", -- [2]
 		},
-		[114848] = {
-			1425, -- [1]
-			"High Inquisitor Whitemane", -- [2]
-		},
-		[11131] = {
-			594, -- [1]
-			"Gahz'rilla", -- [2]
-		},
-		[11900] = {
+		[11020] = {
 			595, -- [1]
-			"Greater Healing Ward <Antu'sul>", -- [2]
+			"Sul'lithuz Sandcrawler", -- [2]
+		},
+		[18101] = {
+			348, -- [1]
+			"Eldreth Apparition", -- [2]
 		},
 		[110954] = {
 			1424, -- [1]
@@ -2093,9 +2094,9 @@ _detalhes_global = {
 			1427, -- [1]
 			"Jandice Barov", -- [2]
 		},
-		[91562] = {
-			1070, -- [1]
-			"Fetid Ghoul", -- [2]
+		[11837] = {
+			600, -- [1]
+			"Chief Ukorz Sandscalp", -- [2]
 		},
 		[22651] = {
 			343, -- [1]
@@ -2109,10 +2110,6 @@ _detalhes_global = {
 			347, -- [1]
 			"Illyanna Ravenoak", -- [2]
 		},
-		[111216] = {
-			1421, -- [1]
-			"Armsmaster Harlan", -- [2]
-		},
 		[40505] = {
 			472, -- [1]
 			"Plague Ghoul", -- [2]
@@ -2120,6 +2117,10 @@ _detalhes_global = {
 		[120027] = {
 			1426, -- [1]
 			"[*] Burn", -- [2]
+		},
+		[8260] = {
+			439, -- [1]
+			"Tamed Battleboar <Razorfen Beast Trainer>", -- [2]
 		},
 		[91463] = {
 			1071, -- [1]
@@ -2465,11 +2466,11 @@ _detalhes_global = {
 				},
 				["submenu_wallpaper"] = true,
 				["fontsize_title"] = 10,
-				["fontcolor"] = {
-					1, -- [1]
-					1, -- [2]
-					1, -- [3]
-					1, -- [4]
+				["icon_border_texcoord"] = {
+					["B"] = 0.921875,
+					["L"] = 0.078125,
+					["T"] = 0.078125,
+					["R"] = 0.921875,
 				},
 				["commands"] = {
 				},
@@ -2501,11 +2502,11 @@ _detalhes_global = {
 					0.213000011444092, -- [3]
 					0.279000015258789, -- [4]
 				},
-				["icon_border_texcoord"] = {
-					["R"] = 0.921875,
-					["L"] = 0.078125,
-					["T"] = 0.078125,
-					["B"] = 0.921875,
+				["fontcolor"] = {
+					1, -- [1]
+					1, -- [2]
+					1, -- [3]
+					1, -- [4]
 				},
 				["menus_bg_color"] = {
 					0.8, -- [1]
@@ -2569,14 +2570,14 @@ _detalhes_global = {
 				["scale"] = 1,
 			},
 			["animation_speed_maxtravel"] = 3,
-			["instances_segments_locked"] = true,
-			["deadlog_limit"] = 16,
+			["time_type_original"] = 2,
+			["default_bg_alpha"] = 0.5,
 			["font_faces"] = {
 				["menus"] = "Friz Quadrata TT",
 			},
-			["instances_no_libwindow"] = false,
-			["segments_amount"] = 18,
-			["data_broker_text"] = "",
+			["time_type"] = 2,
+			["death_tooltip_width"] = 350,
+			["animate_scroll"] = false,
 			["instances"] = {
 				{
 					["__pos"] = {
@@ -2621,12 +2622,8 @@ _detalhes_global = {
 						["spec_file"] = "Interface\\AddOns\\Details\\images\\spec_icons_normal",
 						["textL_outline"] = true,
 						["textR_outline_small"] = true,
-						["textR_show_data"] = {
-							true, -- [1]
-							true, -- [2]
-							false, -- [3]
-						},
-						["percent_type"] = 1,
+						["textL_outline_small"] = true,
+						["textL_enable_custom_text"] = false,
 						["fixed_text_color"] = {
 							1, -- [1]
 							1, -- [2]
@@ -2647,20 +2644,20 @@ _detalhes_global = {
 						["font_face_file"] = "Interface\\Addons\\Details\\fonts\\Accidental Presidency.ttf",
 						["backdrop"] = {
 							["enabled"] = false,
-							["texture"] = "Details BarBorder 2",
+							["size"] = 12,
 							["color"] = {
 								1, -- [1]
 								1, -- [2]
 								1, -- [3]
 								1, -- [4]
 							},
-							["size"] = 12,
+							["texture"] = "Details BarBorder 2",
 						},
 						["font_size"] = 14,
 						["textL_translit_text"] = false,
-						["texture_custom_file"] = "Interface\\",
+						["height"] = 13,
 						["texture_file"] = "Interface\\AddOns\\Details\\images\\BantoBar",
-						["textR_bracket"] = "(",
+						["texture_custom_file"] = "Interface\\",
 						["models"] = {
 							["upper_model"] = "Spells\\AcidBreath_SuperGreen.M2",
 							["lower_model"] = "World\\EXPANSION02\\DOODADS\\Coldarra\\COLDARRALOCUS.m2",
@@ -2672,9 +2669,13 @@ _detalhes_global = {
 						["icon_file"] = "Interface\\AddOns\\Details\\images\\classes_small",
 						["icon_grayscale"] = false,
 						["textL_custom_text"] = "{data1}. {data3}{data2}",
-						["use_spec_icons"] = true,
+						["textR_bracket"] = "(",
 						["textR_enable_custom_text"] = false,
-						["textL_enable_custom_text"] = false,
+						["textR_show_data"] = {
+							true, -- [1]
+							true, -- [2]
+							false, -- [3]
+						},
 						["fixed_texture_color"] = {
 							0, -- [1]
 							0, -- [2]
@@ -2685,35 +2686,35 @@ _detalhes_global = {
 						["texture_highlight"] = "Interface\\FriendsFrame\\UI-FriendsList-Highlight",
 						["textR_custom_text"] = "{data1} ({data2}, {data3}%)",
 						["texture"] = "BantoBar",
-						["start_after_icon"] = true,
-						["texture_background_file"] = "Interface\\AddOns\\Details\\images\\bar4_reverse",
-						["textL_class_colors"] = false,
-						["alpha"] = 1,
-						["texture_background"] = "Details D'ictum (reverse)",
-						["textR_class_colors"] = false,
-						["textR_outline_small_color"] = {
-							0, -- [1]
-							0, -- [2]
-							0, -- [3]
-							1, -- [4]
-						},
-						["no_icon"] = false,
-						["icon_offset"] = {
-							0, -- [1]
-							0, -- [2]
-						},
 						["fixed_texture_background_color"] = {
 							0, -- [1]
 							0, -- [2]
 							0, -- [3]
 							0.150228589773178, -- [4]
 						},
+						["texture_background_file"] = "Interface\\AddOns\\Details\\images\\bar4_reverse",
+						["textL_class_colors"] = false,
+						["textR_outline_small_color"] = {
+							0, -- [1]
+							0, -- [2]
+							0, -- [3]
+							1, -- [4]
+						},
+						["texture_background"] = "Details D'ictum (reverse)",
+						["textR_class_colors"] = false,
+						["alpha"] = 1,
+						["no_icon"] = false,
+						["icon_offset"] = {
+							0, -- [1]
+							0, -- [2]
+						},
+						["start_after_icon"] = true,
 						["font_face"] = "Accidental Presidency",
 						["texture_class_colors"] = true,
-						["textL_outline_small"] = true,
+						["percent_type"] = 1,
 						["fast_ps_update"] = false,
 						["textR_separator"] = "NONE",
-						["height"] = 13,
+						["use_spec_icons"] = true,
 					},
 					["ignore_mass_showhide"] = false,
 					["plugins_grow_direction"] = 1,
@@ -2761,18 +2762,18 @@ _detalhes_global = {
 						["right"] = "DETAILS_STATUSBAR_PLUGIN_PDPS",
 						["options"] = {
 							["DETAILS_STATUSBAR_PLUGIN_PDPS"] = {
+								["textYMod"] = 1,
+								["textXMod"] = 0,
+								["textFace"] = "Accidental Presidency",
+								["textAlign"] = 0,
+								["textStyle"] = 2,
+								["textSize"] = 10,
 								["textColor"] = {
 									1, -- [1]
 									1, -- [2]
 									1, -- [3]
 									1, -- [4]
 								},
-								["textXMod"] = 0,
-								["textFace"] = "Accidental Presidency",
-								["textStyle"] = 2,
-								["textAlign"] = 0,
-								["textSize"] = 10,
-								["textYMod"] = 1,
 							},
 							["DETAILS_STATUSBAR_PLUGIN_PSEGMENT"] = {
 								["textColor"] = {
@@ -2782,8 +2783,8 @@ _detalhes_global = {
 									1, -- [4]
 								},
 								["segmentType"] = 2,
-								["textXMod"] = 0,
 								["textFace"] = "Accidental Presidency",
+								["textXMod"] = 0,
 								["textAlign"] = 0,
 								["textStyle"] = 2,
 								["textSize"] = 10,
@@ -2796,10 +2797,10 @@ _detalhes_global = {
 									1, -- [3]
 									1, -- [4]
 								},
-								["textStyle"] = 2,
+								["textXMod"] = 6,
 								["textFace"] = "Accidental Presidency",
 								["textAlign"] = 0,
-								["textXMod"] = 6,
+								["textStyle"] = 2,
 								["timeType"] = 1,
 								["textSize"] = 10,
 								["textYMod"] = 1,
@@ -2813,10 +2814,10 @@ _detalhes_global = {
 					["__locked"] = true,
 					["menu_alpha"] = {
 						["enabled"] = false,
-						["onleave"] = 1,
-						["ignorebars"] = false,
-						["iconstoo"] = true,
 						["onenter"] = 1,
+						["iconstoo"] = true,
+						["ignorebars"] = false,
+						["onleave"] = 1,
 					},
 					["show_statusbar"] = false,
 					["__was_opened"] = true,
@@ -2865,28 +2866,28 @@ _detalhes_global = {
 					},
 					["version"] = 3,
 					["attribute_text"] = {
-						["show_timer"] = {
-							true, -- [1]
-							true, -- [2]
-							true, -- [3]
-						},
+						["enabled"] = true,
 						["shadow"] = false,
 						["side"] = 1,
-						["text_color"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
+						["text_size"] = 12,
 						["custom_text"] = "{name}",
 						["text_face"] = "Accidental Presidency",
 						["anchor"] = {
 							-18, -- [1]
 							3, -- [2]
 						},
-						["enabled"] = true,
+						["text_color"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
 						["enable_custom_text"] = false,
-						["text_size"] = 12,
+						["show_timer"] = {
+							true, -- [1]
+							true, -- [2]
+							true, -- [3]
+						},
 					},
 					["hide_in_combat"] = false,
 					["posicao"] = {
@@ -2985,8 +2986,12 @@ _detalhes_global = {
 						["spec_file"] = "Interface\\AddOns\\Details\\images\\spec_icons_normal",
 						["textL_outline"] = true,
 						["texture_highlight"] = "Interface\\FriendsFrame\\UI-FriendsList-Highlight",
-						["textL_outline_small"] = true,
-						["percent_type"] = 1,
+						["textR_show_data"] = {
+							true, -- [1]
+							true, -- [2]
+							false, -- [3]
+						},
+						["textL_enable_custom_text"] = false,
 						["fixed_text_color"] = {
 							1, -- [1]
 							1, -- [2]
@@ -3006,6 +3011,11 @@ _detalhes_global = {
 						},
 						["font_face_file"] = "Interface\\Addons\\Details\\fonts\\Accidental Presidency.ttf",
 						["textL_custom_text"] = "{data1}. {data3}{data2}",
+						["font_size"] = 14,
+						["textL_translit_text"] = false,
+						["texture_custom_file"] = "Interface\\",
+						["texture_file"] = "Interface\\AddOns\\Details\\images\\BantoBar",
+						["use_spec_icons"] = true,
 						["models"] = {
 							["upper_model"] = "Spells\\AcidBreath_SuperGreen.M2",
 							["lower_model"] = "World\\EXPANSION02\\DOODADS\\Coldarra\\COLDARRALOCUS.m2",
@@ -3014,31 +3024,22 @@ _detalhes_global = {
 							["lower_alpha"] = 0.1,
 							["upper_enabled"] = false,
 						},
-						["textL_translit_text"] = false,
-						["height"] = 13,
-						["texture_file"] = "Interface\\AddOns\\Details\\images\\BantoBar",
-						["texture_custom_file"] = "Interface\\",
-						["font_size"] = 14,
 						["icon_file"] = "Interface\\AddOns\\Details\\images\\classes_small",
 						["icon_grayscale"] = false,
 						["backdrop"] = {
 							["enabled"] = false,
-							["size"] = 12,
+							["texture"] = "Details BarBorder 2",
 							["color"] = {
 								1, -- [1]
 								1, -- [2]
 								1, -- [3]
 								1, -- [4]
 							},
-							["texture"] = "Details BarBorder 2",
+							["size"] = 12,
 						},
-						["use_spec_icons"] = true,
+						["textR_bracket"] = "(",
 						["texture_custom"] = "",
-						["textR_show_data"] = {
-							true, -- [1]
-							true, -- [2]
-							false, -- [3]
-						},
+						["percent_type"] = 1,
 						["fixed_texture_color"] = {
 							0, -- [1]
 							0, -- [2]
@@ -3049,35 +3050,35 @@ _detalhes_global = {
 						["textR_outline_small"] = true,
 						["textR_custom_text"] = "{data1} ({data2}, {data3}%)",
 						["texture"] = "BantoBar",
-						["fixed_texture_background_color"] = {
-							0, -- [1]
-							0, -- [2]
-							0, -- [3]
-							0.150228589773178, -- [4]
-						},
+						["start_after_icon"] = true,
 						["texture_background_file"] = "Interface\\AddOns\\Details\\images\\bar4_reverse",
 						["texture_background"] = "Details D'ictum (reverse)",
+						["alpha"] = 1,
+						["textR_class_colors"] = false,
+						["textL_class_colors"] = false,
 						["textR_outline_small_color"] = {
 							0, -- [1]
 							0, -- [2]
 							0, -- [3]
 							1, -- [4]
 						},
-						["textR_class_colors"] = false,
-						["textL_class_colors"] = false,
-						["alpha"] = 1,
 						["no_icon"] = false,
 						["icon_offset"] = {
 							0, -- [1]
 							0, -- [2]
 						},
-						["start_after_icon"] = true,
+						["fixed_texture_background_color"] = {
+							0, -- [1]
+							0, -- [2]
+							0, -- [3]
+							0.150228589773178, -- [4]
+						},
 						["font_face"] = "Accidental Presidency",
 						["texture_class_colors"] = true,
-						["textL_enable_custom_text"] = false,
+						["textL_outline_small"] = true,
 						["fast_ps_update"] = false,
 						["textR_separator"] = "NONE",
-						["textR_bracket"] = "(",
+						["height"] = 13,
 					},
 					["switch_tank"] = false,
 					["plugins_grow_direction"] = 1,
@@ -3125,18 +3126,18 @@ _detalhes_global = {
 						["right"] = "DETAILS_STATUSBAR_PLUGIN_PDPS",
 						["options"] = {
 							["DETAILS_STATUSBAR_PLUGIN_PDPS"] = {
-								["textYMod"] = 1,
-								["textXMod"] = 0,
-								["textFace"] = "Accidental Presidency",
-								["textAlign"] = 0,
-								["textStyle"] = 2,
-								["textSize"] = 10,
 								["textColor"] = {
 									1, -- [1]
 									1, -- [2]
 									1, -- [3]
 									1, -- [4]
 								},
+								["textXMod"] = 0,
+								["textFace"] = "Accidental Presidency",
+								["textStyle"] = 2,
+								["textAlign"] = 0,
+								["textSize"] = 10,
+								["textYMod"] = 1,
 							},
 							["DETAILS_STATUSBAR_PLUGIN_PSEGMENT"] = {
 								["textColor"] = {
@@ -3146,8 +3147,8 @@ _detalhes_global = {
 									1, -- [4]
 								},
 								["segmentType"] = 2,
-								["textFace"] = "Accidental Presidency",
 								["textXMod"] = 0,
+								["textFace"] = "Accidental Presidency",
 								["textAlign"] = 0,
 								["textStyle"] = 2,
 								["textSize"] = 10,
@@ -3160,11 +3161,11 @@ _detalhes_global = {
 									1, -- [3]
 									1, -- [4]
 								},
-								["textXMod"] = 6,
-								["textFace"] = "Accidental Presidency",
-								["textAlign"] = 0,
-								["textStyle"] = 2,
 								["timeType"] = 1,
+								["textXMod"] = 6,
+								["textAlign"] = 0,
+								["textFace"] = "Accidental Presidency",
+								["textStyle"] = 2,
 								["textSize"] = 10,
 								["textYMod"] = 1,
 							},
@@ -3177,10 +3178,10 @@ _detalhes_global = {
 					["__locked"] = true,
 					["menu_alpha"] = {
 						["enabled"] = false,
-						["onenter"] = 1,
-						["iconstoo"] = true,
-						["ignorebars"] = false,
 						["onleave"] = 1,
+						["ignorebars"] = false,
+						["iconstoo"] = true,
+						["onenter"] = 1,
 					},
 					["show_statusbar"] = false,
 					["__was_opened"] = true,
@@ -3237,28 +3238,28 @@ _detalhes_global = {
 					["auto_current"] = true,
 					["version"] = 3,
 					["attribute_text"] = {
-						["show_timer"] = {
-							true, -- [1]
-							true, -- [2]
-							true, -- [3]
-						},
+						["enabled"] = true,
 						["shadow"] = false,
 						["side"] = 1,
-						["text_size"] = 12,
-						["custom_text"] = "{name}",
-						["text_face"] = "Accidental Presidency",
-						["anchor"] = {
-							-18, -- [1]
-							3, -- [2]
-						},
 						["text_color"] = {
 							1, -- [1]
 							1, -- [2]
 							1, -- [3]
 							1, -- [4]
 						},
+						["custom_text"] = "{name}",
+						["text_face"] = "Accidental Presidency",
+						["anchor"] = {
+							-18, -- [1]
+							3, -- [2]
+						},
+						["show_timer"] = {
+							true, -- [1]
+							true, -- [2]
+							true, -- [3]
+						},
 						["enable_custom_text"] = false,
-						["enabled"] = true,
+						["text_size"] = 12,
 					},
 					["ignore_mass_showhide"] = false,
 					["hide_in_combat"] = false,
@@ -3309,29 +3310,28 @@ _detalhes_global = {
 			},
 			["report_lines"] = 5,
 			["clear_ungrouped"] = true,
-			["use_battleground_server_parser"] = false,
+			["pvp_as_group"] = true,
 			["skin"] = "WoW Interface",
 			["override_spellids"] = true,
-			["use_scroll"] = false,
-			["report_schema"] = 1,
-			["player_details_window"] = {
-				["scale"] = 1,
-				["skin"] = "ElvUI",
-				["bar_texture"] = "Skyline",
-			},
-			["overall_clear_newboss"] = true,
+			["class_icons_small"] = "Interface\\AddOns\\Details\\images\\classes_small",
+			["force_activity_time_pvp"] = true,
+			["numerical_system"] = 1,
 			["overall_clear_logout"] = false,
-			["new_window_size"] = {
-				["height"] = 158,
-				["width"] = 310,
-			},
+			["minimum_combat_time"] = 5,
+			["memory_threshold"] = 3,
 			["cloud_capture"] = true,
 			["damage_taken_everything"] = false,
 			["scroll_speed"] = 2,
 			["font_sizes"] = {
 				["menus"] = 10,
 			},
-			["memory_threshold"] = 3,
+			["chat_tab_embed"] = {
+				["enabled"] = false,
+				["y_offset"] = 0,
+				["x_offset"] = 0,
+				["tab_name"] = "",
+				["single_window"] = false,
+			},
 			["deadlog_events"] = 32,
 			["window_clamp"] = {
 				-8, -- [1]
@@ -3353,11 +3353,11 @@ _detalhes_global = {
 					0, -- [3]
 					0.25, -- [4]
 				},
-				["ROGUE"] = {
-					0.49609375, -- [1]
-					0.7421875, -- [2]
-					0, -- [3]
-					0.25, -- [4]
+				["SHAMAN"] = {
+					0.25, -- [1]
+					0.49609375, -- [2]
+					0.25, -- [3]
+					0.5, -- [4]
 				},
 				["MAGE"] = {
 					0.25, -- [1]
@@ -3389,7 +3389,7 @@ _detalhes_global = {
 					0.5, -- [3]
 					0.75, -- [4]
 				},
-				["ENEMY"] = {
+				["MONSTER"] = {
 					0, -- [1]
 					0.25, -- [2]
 					0.75, -- [3]
@@ -3407,11 +3407,11 @@ _detalhes_global = {
 					0.25, -- [3]
 					0.5, -- [4]
 				},
-				["UNGROUPPLAYER"] = {
-					0.5, -- [1]
-					0.75, -- [2]
-					0.75, -- [3]
-					1, -- [4]
+				["ROGUE"] = {
+					0.49609375, -- [1]
+					0.7421875, -- [2]
+					0, -- [3]
+					0.25, -- [4]
 				},
 				["Alliance"] = {
 					0.49609375, -- [1]
@@ -3419,11 +3419,11 @@ _detalhes_global = {
 					0.75, -- [3]
 					1, -- [4]
 				},
-				["WARLOCK"] = {
-					0.7421875, -- [1]
-					0.98828125, -- [2]
-					0.25, -- [3]
-					0.5, -- [4]
+				["ENEMY"] = {
+					0, -- [1]
+					0.25, -- [2]
+					0.75, -- [3]
+					1, -- [4]
 				},
 				["DEMONHUNTER"] = {
 					0.7382812600000001, -- [1]
@@ -3443,26 +3443,50 @@ _detalhes_global = {
 					0.5, -- [3]
 					0.75, -- [4]
 				},
-				["SHAMAN"] = {
-					0.25, -- [1]
-					0.49609375, -- [2]
-					0.25, -- [3]
-					0.5, -- [4]
-				},
-				["MONSTER"] = {
-					0, -- [1]
-					0.25, -- [2]
+				["UNGROUPPLAYER"] = {
+					0.5, -- [1]
+					0.75, -- [2]
 					0.75, -- [3]
 					1, -- [4]
 				},
+				["WARLOCK"] = {
+					0.7421875, -- [1]
+					0.98828125, -- [2]
+					0.25, -- [3]
+					0.5, -- [4]
+				},
 			},
-			["windows_fade_out"] = {
-				"out", -- [1]
-				0.2, -- [2]
-			},
+			["overall_flag"] = 16,
 			["disable_alldisplays_window"] = false,
-			["standard_skin"] = false,
+			["numerical_system_symbols"] = "auto",
+			["trash_auto_remove"] = true,
 			["total_abbreviation"] = 2,
+			["segments_amount_to_save"] = 18,
+			["clear_graphic"] = true,
+			["hotcorner_topleft"] = {
+				["hide"] = false,
+			},
+			["animation_speed_triggertravel"] = 5,
+			["options_group_edit"] = true,
+			["broadcaster_enabled"] = false,
+			["minimap"] = {
+				["onclick_what_todo"] = 1,
+				["radius"] = 160,
+				["text_type"] = 1,
+				["minimapPos"] = 220,
+				["text_format"] = 3,
+				["hide"] = false,
+			},
+			["instances_amount"] = 5,
+			["max_window_size"] = {
+				["height"] = 450,
+				["width"] = 480,
+			},
+			["default_bg_color"] = 0.0941,
+			["only_pvp_frags"] = false,
+			["disable_stretch_button"] = false,
+			["deny_score_messages"] = false,
+			["segments_auto_erase"] = 1,
 			["class_colors"] = {
 				["HUNTER"] = {
 					0.67, -- [1]
@@ -3474,10 +3498,10 @@ _detalhes_global = {
 					0.61, -- [2]
 					0.43, -- [3]
 				},
-				["ROGUE"] = {
-					1, -- [1]
-					0.96, -- [2]
-					0.41, -- [3]
+				["PALADIN"] = {
+					0.96, -- [1]
+					0.55, -- [2]
+					0.73, -- [3]
 				},
 				["MAGE"] = {
 					0.41, -- [1]
@@ -3519,15 +3543,15 @@ _detalhes_global = {
 					1, -- [2]
 					1, -- [3]
 				},
-				["PET"] = {
-					0.3, -- [1]
-					0.4, -- [2]
-					0.5, -- [3]
+				["ARENA_GREEN"] = {
+					0.4, -- [1]
+					1, -- [2]
+					0.4, -- [3]
 				},
-				["SHAMAN"] = {
-					0, -- [1]
-					0.44, -- [2]
-					0.87, -- [3]
+				["WARLOCK"] = {
+					0.58, -- [1]
+					0.51, -- [2]
+					0.79, -- [3]
 				},
 				["ENEMY"] = {
 					0.94117, -- [1]
@@ -3535,10 +3559,10 @@ _detalhes_global = {
 					0.0196, -- [3]
 					1, -- [4]
 				},
-				["PALADIN"] = {
-					0.96, -- [1]
-					0.55, -- [2]
-					0.73, -- [3]
+				["ROGUE"] = {
+					1, -- [1]
+					0.96, -- [2]
+					0.41, -- [3]
 				},
 				["version"] = 1,
 				["NEUTRAL"] = {
@@ -3546,69 +3570,46 @@ _detalhes_global = {
 					1, -- [2]
 					0, -- [3]
 				},
-				["WARLOCK"] = {
-					0.58, -- [1]
-					0.51, -- [2]
-					0.79, -- [3]
+				["SHAMAN"] = {
+					0, -- [1]
+					0.44, -- [2]
+					0.87, -- [3]
 				},
-				["ARENA_GREEN"] = {
-					0.4, -- [1]
-					1, -- [2]
-					0.4, -- [3]
+				["PET"] = {
+					0.3, -- [1]
+					0.4, -- [2]
+					0.5, -- [3]
 				},
-			},
-			["segments_auto_erase"] = 1,
-			["clear_graphic"] = true,
-			["trash_auto_remove"] = true,
-			["animation_speed_triggertravel"] = 5,
-			["options_group_edit"] = true,
-			["segments_amount_to_save"] = 18,
-			["minimap"] = {
-				["onclick_what_todo"] = 1,
-				["radius"] = 160,
-				["hide"] = false,
-				["minimapPos"] = 220,
-				["text_format"] = 3,
-				["text_type"] = 1,
-			},
-			["instances_amount"] = 5,
-			["max_window_size"] = {
-				["height"] = 450,
-				["width"] = 480,
-			},
-			["deny_score_messages"] = false,
-			["only_pvp_frags"] = false,
-			["disable_stretch_button"] = false,
-			["default_bg_color"] = 0.0941,
-			["broadcaster_enabled"] = false,
-			["hotcorner_topleft"] = {
-				["hide"] = false,
 			},
 			["segments_panic_mode"] = false,
-			["numerical_system_symbols"] = "auto",
-			["overall_flag"] = 16,
+			["standard_skin"] = false,
+			["windows_fade_out"] = {
+				"out", -- [1]
+				0.2, -- [2]
+			},
 			["row_fade_out"] = {
 				"out", -- [1]
 				0.2, -- [2]
 			},
-			["chat_tab_embed"] = {
-				["enabled"] = false,
-				["y_offset"] = 0,
-				["x_offset"] = 0,
-				["tab_name"] = "",
-				["single_window"] = false,
+			["new_window_size"] = {
+				["height"] = 158,
+				["width"] = 310,
 			},
-			["minimum_combat_time"] = 5,
-			["numerical_system"] = 1,
-			["force_activity_time_pvp"] = true,
-			["class_icons_small"] = "Interface\\AddOns\\Details\\images\\classes_small",
-			["pvp_as_group"] = true,
+			["overall_clear_newboss"] = true,
+			["player_details_window"] = {
+				["scale"] = 1,
+				["bar_texture"] = "Skyline",
+				["skin"] = "ElvUI",
+			},
+			["report_schema"] = 1,
+			["use_scroll"] = false,
+			["use_battleground_server_parser"] = false,
 			["disable_reset_button"] = false,
-			["animate_scroll"] = false,
-			["death_tooltip_width"] = 350,
-			["time_type"] = 2,
-			["default_bg_alpha"] = 0.5,
-			["time_type_original"] = 2,
+			["data_broker_text"] = "",
+			["segments_amount"] = 18,
+			["instances_no_libwindow"] = false,
+			["deadlog_limit"] = 16,
+			["instances_segments_locked"] = true,
 		},
 	},
 	["boss_mods_timers"] = {
@@ -3624,13 +3625,13 @@ _detalhes_global = {
 		["Incinerate"] = 4,
 		["Dashing Strike"] = 1,
 		["Spirit Gale"] = 32,
-		["Ice Shards"] = 16,
 		["Purifying Flames"] = 4,
+		["Ice Shards"] = 16,
 		["Thorns Aura"] = 8,
 		["Immolate"] = 4,
-		["Bloody Mess"] = 1,
-		["Claw"] = 1,
 		["Corpo-a-Corpo"] = 1,
+		["Claw"] = 1,
+		["Bloody Mess"] = 1,
 		["Thorns"] = 8,
 	},
 	["deathlog_healingdone_min"] = 1,
@@ -3679,23 +3680,30 @@ _detalhes_global = {
 		["realtime_dps_shadow"] = true,
 	},
 	["run_code"] = {
-		["on_specchanged"] = "\n-- run when the player changes its spec",
+		["on_groupchange"] = "\n-- this code runs when the player enter or leave a group",
 		["on_zonechanged"] = "\n-- when the player changes zone, this code will run",
 		["on_init"] = "\n-- code to run when Details! initializes, put here code which only will run once\n-- this also will run then the profile is changed\n\n--size of the death log tooltip in the Deaths display (default 350)\nDetails.death_tooltip_width = 350;\n\n--when in arena or battleground, details! silently switch to activity time (goes back to the old setting on leaving, default true)\nDetails.force_activity_time_pvp = true;\n\n--speed of the bar animations (default 33)\nDetails.animation_speed = 33;\n\n--threshold to trigger slow or fast speed (default 0.45)\nDetails.animation_speed_mintravel = 0.45;\n\n--call to update animations\nDetails:RefreshAnimationFunctions();\n\n--max window size, does require a /reload to work (default 480 x 450)\nDetails.max_window_size.width = 480;\nDetails.max_window_size.height = 450;\n\n--use the arena team color as the class color (default true)\nDetails.color_by_arena_team = true;\n\n--use the role icon in the player bar when inside an arena (default false)\nDetails.show_arena_role_icon = false;\n\n--how much time the update warning is shown (default 10)\nDetails.update_warning_timeout = 10;",
-		["on_groupchange"] = "\n-- this code runs when the player enter or leave a group",
+		["on_specchanged"] = "\n-- run when the player changes its spec",
 		["on_leavecombat"] = "\n-- this code runs when the player leave combat",
 		["on_entercombat"] = "\n-- this code runs when the player enters in combat",
 	},
-	["show_totalhitdamage_on_overkill"] = false,
+	["item_level_pool"] = {
+		["0x011E0000000084CD"] = {
+			["name"] = "Rbi",
+			["time"] = 1798168647,
+			["ilvl"] = 60.6875,
+		},
+	},
 	["spellid_ignored"] = {
 	},
 	["createauraframe"] = {
 	},
-	["item_level_pool"] = {
-		["0x011E0000000084CD"] = {
-			["time"] = 1798168647,
-			["name"] = "Rbi",
-			["ilvl"] = 60.6875,
+	["global_plugin_database"] = {
+		["DETAILS_PLUGIN_ENCOUNTER_DETAILS"] = {
+			["encounter_timers_bw"] = {
+			},
+			["encounter_timers_dbm"] = {
+			},
 		},
 	},
 	["always_use_profile"] = false,
@@ -3771,7 +3779,7 @@ _detalhes_global = {
 			"Interface\\Icons\\Spell_Frost_FrostBolt02", -- [3]
 		}, -- [14]
 	},
-	["report_where"] = "SAY",
+	["update_warning_timeout"] = 10,
 	["switchSaved"] = {
 		["slots"] = 4,
 		["table"] = {
@@ -3796,14 +3804,8 @@ _detalhes_global = {
 	["raid_data"] = {
 	},
 	["tutorial"] = {
-		["bookmark_tutorial"] = false,
-		["main_help_button"] = 51,
-		["ATTRIBUTE_SELECT_TUTORIAL1"] = true,
-		["logons"] = 51,
-		["version_announce"] = 0,
-		["MIN_COMBAT_TIME"] = true,
-		["ctrl_click_close_tutorial"] = false,
 		["unlock_button"] = 1,
+		["main_help_button"] = 54,
 		["alert_frames"] = {
 			false, -- [1]
 			false, -- [2]
@@ -3812,6 +3814,12 @@ _detalhes_global = {
 			false, -- [5]
 			false, -- [6]
 		},
+		["logons"] = 54,
+		["version_announce"] = 0,
+		["MIN_COMBAT_TIME"] = true,
+		["ctrl_click_close_tutorial"] = false,
+		["bookmark_tutorial"] = false,
+		["ATTRIBUTE_SELECT_TUTORIAL1"] = true,
 	},
 	["always_use_profile_name"] = "",
 	["savedStyles"] = {
@@ -3820,12 +3828,7 @@ _detalhes_global = {
 	},
 	["details_auras"] = {
 	},
-	["plugin_window_pos"] = {
-		["y"] = 31.00039672851563,
-		["x"] = 48.000732421875,
-		["point"] = "CENTER",
-		["scale"] = 1,
-	},
+	["latest_news_saw"] = "",
 	["savedTimeCaptures"] = {
 		{
 			"Player Damage Done", -- [1]
@@ -3840,92 +3843,97 @@ _detalhes_global = {
 			true, -- [7]
 		}, -- [1]
 	},
-	["latest_news_saw"] = "",
+	["plugin_window_pos"] = {
+		["y"] = 31.00039672851563,
+		["x"] = 48.000732421875,
+		["point"] = "CENTER",
+		["scale"] = 1,
+	},
 	["custom"] = {
 		{
 			["source"] = false,
 			["author"] = "Details!",
 			["desc"] = "Show who in your raid used a potion during the encounter.",
 			["tooltip"] = "		--init:\n		local player, combat, instance = ...\n\n		--get the debuff container for potion of focus\n		local debuff_uptime_container = player.debuff_uptime and player.debuff_uptime_spells and player.debuff_uptime_spells._ActorTable\n		if(debuff_uptime_container) then\n			local focus_potion = debuff_uptime_container[DETAILS_FOCUS_POTION_ID]\n			if(focus_potion) then\n			local name, _, icon = GetSpellInfo(DETAILS_FOCUS_POTION_ID)\n			GameCooltip:AddLine(name, 1) --> can use only 1 focus potion(can't be pre-potion)\n			_detalhes:AddTooltipBackgroundStatusbar()\n			GameCooltip:AddIcon(icon, 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			end\n		end\n\n		--get the misc actor container\n		local buff_uptime_container = player.buff_uptime and player.buff_uptime_spells and player.buff_uptime_spells._ActorTable\n		if(buff_uptime_container) then\n			for spellId, _ in pairs(DetailsFramework.PotionIDs) do\n				local potionUsed = buff_uptime_container[spellId]\n\n				if(potionUsed) then\n					local name, _, icon = GetSpellInfo(spellId)\n					GameCooltip:AddLine(name, potionUsed.activedamt)\n					_detalhes:AddTooltipBackgroundStatusbar()\n					GameCooltip:AddIcon(icon, 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				end\n			end\n		end\n		",
-			["attribute"] = false,
-			["name"] = "Potion Used",
-			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			--get the misc actor container\n			local misc_container = combat:GetActorList( DETAILS_ATTRIBUTE_MISC )\n\n			--do the loop:\n			for _, player in ipairs( misc_container ) do\n\n				--only player in group\n				if(player:IsGroupPlayer()) then\n\n					local found_potion = false\n\n					--get the spell debuff uptime container\n					local debuff_uptime_container = player.debuff_uptime and player.debuff_uptime_spells and player.debuff_uptime_spells._ActorTable\n					if(debuff_uptime_container) then\n						--potion of focus(can't use as pre-potion, so, its amount is always 1\n						local focus_potion = debuff_uptime_container[DETAILS_FOCUS_POTION_ID]\n\n						if(focus_potion) then\n							total = total + 1\n							found_potion = true\n							if(top < 1) then\n								top = 1\n							end\n							--add amount to the player\n							instance_container:AddValue(player, 1)\n						end\n					end\n\n					--get the spell buff uptime container\n					local buff_uptime_container = player.buff_uptime and player.buff_uptime_spells and player.buff_uptime_spells._ActorTable\n					if(buff_uptime_container) then\n						for spellId, _ in pairs(DetailsFramework.PotionIDs) do\n							local potionUsed = buff_uptime_container[spellId]\n\n							if(potionUsed) then\n								local used = potionUsed.activedamt\n								if(used and used > 0) then\n									total = total + used\n									found_potion = true\n									if(used > top) then\n										top = used\n									end\n\n									--add amount to the player\n									instance_container:AddValue(player, used)\n								end\n							end\n						end\n					end\n\n					if(found_potion) then\n						amount = amount + 1\n					end\n				end\n			end\n\n			--return:\n			return total, top, amount\n			",
-			["target"] = false,
-			["spellid"] = false,
 			["icon"] = "Interface\\ICONS\\INV_Potion_03",
+			["name"] = "Potion Used",
+			["spellid"] = false,
+			["target"] = false,
+			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			--get the misc actor container\n			local misc_container = combat:GetActorList( DETAILS_ATTRIBUTE_MISC )\n\n			--do the loop:\n			for _, player in ipairs( misc_container ) do\n\n				--only player in group\n				if(player:IsGroupPlayer()) then\n\n					local found_potion = false\n\n					--get the spell debuff uptime container\n					local debuff_uptime_container = player.debuff_uptime and player.debuff_uptime_spells and player.debuff_uptime_spells._ActorTable\n					if(debuff_uptime_container) then\n						--potion of focus(can't use as pre-potion, so, its amount is always 1\n						local focus_potion = debuff_uptime_container[DETAILS_FOCUS_POTION_ID]\n\n						if(focus_potion) then\n							total = total + 1\n							found_potion = true\n							if(top < 1) then\n								top = 1\n							end\n							--add amount to the player\n							instance_container:AddValue(player, 1)\n						end\n					end\n\n					--get the spell buff uptime container\n					local buff_uptime_container = player.buff_uptime and player.buff_uptime_spells and player.buff_uptime_spells._ActorTable\n					if(buff_uptime_container) then\n						for spellId, _ in pairs(DetailsFramework.PotionIDs) do\n							local potionUsed = buff_uptime_container[spellId]\n\n							if(potionUsed) then\n								local used = potionUsed.activedamt\n								if(used and used > 0) then\n									total = total + used\n									found_potion = true\n									if(used > top) then\n										top = used\n									end\n\n									--add amount to the player\n									instance_container:AddValue(player, used)\n								end\n							end\n						end\n					end\n\n					if(found_potion) then\n						amount = amount + 1\n					end\n				end\n			end\n\n			--return:\n			return total, top, amount\n			",
+			["attribute"] = false,
 			["script_version"] = 6,
 		}, -- [1]
 		{
 			["source"] = false,
-			["desc"] = "Show who in your raid group used the healthstone or a heal potion.",
+			["total_script"] = false,
 			["author"] = "Details! Team",
 			["percent_script"] = false,
-			["total_script"] = false,
-			["attribute"] = false,
-			["tooltip"] = "		--get the parameters passed\n		local actor, combat, instance = ...\n\n		--get the cooltip object(we dont use the convencional GameTooltip here)\n		local GameCooltip = GameCooltip\n		local R, G, B, A = 0, 0, 0, 0.75\n\n		local hs = actor:GetSpell(6262)\n		if(hs) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(6262)),  _detalhes:ToK(hs.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(6262)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		local pot = actor:GetSpell(DETAILS_HEALTH_POTION_ID)\n		if(pot) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(DETAILS_HEALTH_POTION_ID)),  _detalhes:ToK(pot.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(DETAILS_HEALTH_POTION_ID)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		local pot = actor:GetSpell(DETAILS_REJU_POTION_ID)\n		if(pot) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(DETAILS_REJU_POTION_ID)),  _detalhes:ToK(pot.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(DETAILS_REJU_POTION_ID)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		--Cooltip code\n		",
+			["desc"] = "Show who in your raid group used the healthstone or a heal potion.",
+			["icon"] = "Interface\\ICONS\\INV_Stone_04",
+			["spellid"] = false,
 			["name"] = "Health Potion & Stone",
 			["script"] = "		--get the parameters passed\n		local combat, instance_container, instance = ...\n		--declade the values to return\n		local total, top, amount = 0, 0, 0\n\n		--do the loop\n		local AllHealCharacters = combat:GetActorList(DETAILS_ATTRIBUTE_HEAL)\n		for index, character in ipairs(AllHealCharacters) do\n			local AllSpells = character:GetSpellList()\n			local found = false\n			for spellid, spell in pairs(AllSpells) do\n				if(DETAILS_HEALTH_POTION_LIST[spellid]) then\n					instance_container:AddValue(character, spell.total)\n					total = total + spell.total\n					if(top < spell.total) then\n						top = spell.total\n					end\n					found = true\n				end\n			end\n\n			if(found) then\n				amount = amount + 1\n			end\n		end\n		--loop end\n		--return the values\n		return total, top, amount\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\ICONS\\INV_Stone_04",
+			["tooltip"] = "		--get the parameters passed\n		local actor, combat, instance = ...\n\n		--get the cooltip object(we dont use the convencional GameTooltip here)\n		local GameCooltip = GameCooltip\n		local R, G, B, A = 0, 0, 0, 0.75\n\n		local hs = actor:GetSpell(6262)\n		if(hs) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(6262)),  _detalhes:ToK(hs.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(6262)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		local pot = actor:GetSpell(DETAILS_HEALTH_POTION_ID)\n		if(pot) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(DETAILS_HEALTH_POTION_ID)),  _detalhes:ToK(pot.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(DETAILS_HEALTH_POTION_ID)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		local pot = actor:GetSpell(DETAILS_REJU_POTION_ID)\n		if(pot) then\n			GameCooltip:AddLine(select(1, GetSpellInfo(DETAILS_REJU_POTION_ID)),  _detalhes:ToK(pot.total))\n			GameCooltip:AddIcon(select(3, GetSpellInfo(DETAILS_REJU_POTION_ID)), 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			GameCooltip:AddStatusBar(100, 1, R, G, B, A)\n		end\n\n		--Cooltip code\n		",
+			["attribute"] = false,
 			["script_version"] = 15,
 		}, -- [2]
 		{
 			["source"] = false,
-			["tooltip"] = "\n		",
 			["author"] = "Details!",
+			["tooltip"] = "\n		",
 			["percent_script"] = "			local value, top, total, combat, instance = ...\n			return string.format(\"%.1f\", value/top*100)\n		",
 			["desc"] = "Tells how much time each character spent doing damage.",
-			["attribute"] = false,
-			["total_script"] = "			local value, top, total, combat, instance = ...\n			local minutos, segundos = math.floor(value/60), math.floor(value%60)\n			return minutos .. \"m \" .. segundos .. \"s\"\n		",
+			["icon"] = "Interface\\Buttons\\UI-MicroStream-Red",
+			["spellid"] = false,
 			["name"] = "Damage Activity Time",
 			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, amount = 0, 0\n\n			--get the misc actor container\n			local damage_container = combat:GetActorList( DETAILS_ATTRIBUTE_DAMAGE )\n\n			--do the loop:\n			for _, player in ipairs( damage_container ) do\n				if(player.grupo) then\n					local activity = player:Tempo()\n					total = total + activity\n					amount = amount + 1\n					--add amount to the player\n					instance_container:AddValue(player, activity)\n				end\n			end\n\n			--return:\n			return total, combat:GetCombatTime(), amount\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\Buttons\\UI-MicroStream-Red",
+			["total_script"] = "			local value, top, total, combat, instance = ...\n			local minutos, segundos = math.floor(value/60), math.floor(value%60)\n			return minutos .. \"m \" .. segundos .. \"s\"\n		",
+			["attribute"] = false,
 			["script_version"] = 3,
 		}, -- [3]
 		{
 			["source"] = false,
-			["tooltip"] = "\n		",
 			["author"] = "Details!",
+			["tooltip"] = "\n		",
 			["percent_script"] = "			local value, top, total, combat, instance = ...\n			return string.format(\"%.1f\", value/top*100)\n		",
 			["desc"] = "Tells how much time each character spent doing healing.",
-			["attribute"] = false,
-			["total_script"] = "			local value, top, total, combat, instance = ...\n			local minutos, segundos = math.floor(value/60), math.floor(value%60)\n			return minutos .. \"m \" .. segundos .. \"s\"\n		",
+			["icon"] = "Interface\\Buttons\\UI-MicroStream-Green",
+			["spellid"] = false,
 			["name"] = "Healing Activity Time",
 			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			--get the misc actor container\n			local damage_container = combat:GetActorList( DETAILS_ATTRIBUTE_HEAL )\n\n			--do the loop:\n			for _, player in ipairs( damage_container ) do\n				if(player.grupo) then\n					local activity = player:Tempo()\n					total = total + activity\n					amount = amount + 1\n					--add amount to the player\n					instance_container:AddValue(player, activity)\n				end\n			end\n\n			--return:\n			return total, combat:GetCombatTime(), amount\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\Buttons\\UI-MicroStream-Green",
+			["total_script"] = "			local value, top, total, combat, instance = ...\n			local minutos, segundos = math.floor(value/60), math.floor(value%60)\n			return minutos .. \"m \" .. segundos .. \"s\"\n		",
+			["attribute"] = false,
 			["script_version"] = 2,
 		}, -- [4]
 		{
 			["source"] = false,
 			["author"] = "Details!",
-			["total_script"] = "			local value, top, total, combat, instance = ...\n			return floor(value)\n		",
 			["desc"] = "Show the crowd control amount for each player.",
-			["attribute"] = false,
-			["script"] = "			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			local misc_actors = combat:GetActorList(DETAILS_ATTRIBUTE_MISC)\n\n			for index, character in ipairs(misc_actors) do\n				if(character.cc_done and character:IsPlayer()) then\n					local cc_done = floor(character.cc_done)\n					instance_container:AddValue(character, cc_done)\n					total = total + cc_done\n					if(cc_done > top) then\n						top = cc_done\n					end\n					amount = amount + 1\n				end\n			end\n\n			return total, top, amount\n		",
+			["total_script"] = "			local value, top, total, combat, instance = ...\n			return floor(value)\n		",
+			["icon"] = "Interface\\ICONS\\Spell_Frost_FreezingBreath",
+			["spellid"] = false,
 			["name"] = "Crowd Control Done",
 			["tooltip"] = "			local actor, combat, instance = ...\n			local spells = {}\n			for spellid, spell in pairs(actor.cc_done_spells._ActorTable) do\n				tinsert(spells, {spellid, spell.counter})\n			end\n\n			table.sort(spells, _detalhes.Sort2)\n\n			for index, spell in ipairs(spells) do\n				local name, _, icon = GetSpellInfo(spell[1])\n				GameCooltip:AddLine(name, spell[2])\n				_detalhes:AddTooltipBackgroundStatusbar()\n				GameCooltip:AddIcon(icon, 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			end\n\n			local targets = {}\n			for playername, amount in pairs(actor.cc_done_targets) do\n				tinsert(targets, {playername, amount})\n			end\n\n			table.sort(targets, _detalhes.Sort2)\n\n			_detalhes:AddTooltipSpellHeaderText(\"Targets\", \"yellow\", #targets)\n			local class, _, _, _, _, r, g, b = _detalhes:GetClass(actor.nome)\n			_detalhes:AddTooltipHeaderStatusbar(1, 1, 1, 0.6)\n\n			for index, target in ipairs(targets) do\n				GameCooltip:AddLine(target[1], target[2])\n				_detalhes:AddTooltipBackgroundStatusbar()\n\n				local class, _, _, _, _, r, g, b = _detalhes:GetClass(target[1])\n				if(class and class ~= \"UNKNOW\") then\n				local texture, l, r, t, b = _detalhes:GetClassIcon(class)\n				GameCooltip:AddIcon(\"Interface\\\\AddOns\\\\Details\\\\images\\\\classes_small_alpha\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height, l, r, t, b)\n				else\n				GameCooltip:AddIcon(\"Interface\\\\GossipFrame\\\\IncompleteQuestIcon\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				end\n				--\n			end\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\ICONS\\Spell_Frost_FreezingBreath",
+			["script"] = "			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			local misc_actors = combat:GetActorList(DETAILS_ATTRIBUTE_MISC)\n\n			for index, character in ipairs(misc_actors) do\n				if(character.cc_done and character:IsPlayer()) then\n					local cc_done = floor(character.cc_done)\n					instance_container:AddValue(character, cc_done)\n					total = total + cc_done\n					if(cc_done > top) then\n						top = cc_done\n					end\n					amount = amount + 1\n				end\n			end\n\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 11,
 		}, -- [5]
 		{
 			["source"] = false,
 			["author"] = "Details!",
-			["total_script"] = "			local value, top, total, combat, instance = ...\n			return floor(value)\n		",
 			["desc"] = "Show the amount of crowd control received for each player.",
-			["attribute"] = false,
-			["script"] = "			local combat, instance_container, instance = ...\n			local total, top, amt = 0, 0, 0\n\n			local misc_actors = combat:GetActorList(DETAILS_ATTRIBUTE_MISC)\n			DETAILS_CUSTOM_CC_RECEIVED_CACHE = DETAILS_CUSTOM_CC_RECEIVED_CACHE or {}\n			wipe(DETAILS_CUSTOM_CC_RECEIVED_CACHE)\n\n			for index, character in ipairs(misc_actors) do\n				if(character.cc_done and character:IsPlayer()) then\n\n				for player_name, amount in pairs(character.cc_done_targets) do\n					local target = combat(1, player_name) or combat(2, player_name)\n					if(target and target:IsPlayer()) then\n					instance_container:AddValue(target, amount)\n					total = total + amount\n					if(amount > top) then\n						top = amount\n					end\n					if(not DETAILS_CUSTOM_CC_RECEIVED_CACHE[player_name]) then\n						DETAILS_CUSTOM_CC_RECEIVED_CACHE[player_name] = true\n						amt = amt + 1\n					end\n					end\n				end\n\n				end\n			end\n\n			return total, top, amt\n		",
+			["total_script"] = "			local value, top, total, combat, instance = ...\n			return floor(value)\n		",
+			["icon"] = "Interface\\ICONS\\Spell_Frost_ChainsOfIce",
+			["spellid"] = false,
 			["name"] = "Crowd Control Received",
 			["tooltip"] = "			local actor, combat, instance = ...\n			local name = actor:name()\n			local spells, from = {}, {}\n			local misc_actors = combat:GetActorList(DETAILS_ATTRIBUTE_MISC)\n\n			for index, character in ipairs(misc_actors) do\n				if(character.cc_done and character:IsPlayer()) then\n				local on_actor = character.cc_done_targets[name]\n				if(on_actor) then\n					tinsert(from, {character:name(), on_actor})\n\n					for spellid, spell in pairs(character.cc_done_spells._ActorTable) do\n\n					local spell_on_actor = spell.targets[name]\n					if(spell_on_actor) then\n						local has_spell\n						for index, spell_table in ipairs(spells) do\n						if(spell_table[1] == spellid) then\n							spell_table[2] = spell_table[2] + spell_on_actor\n							has_spell = true\n						end\n						end\n						if(not has_spell) then\n						tinsert(spells, {spellid, spell_on_actor})\n						end\n					end\n\n					end\n				end\n				end\n			end\n\n			table.sort(from, _detalhes.Sort2)\n			table.sort(spells, _detalhes.Sort2)\n\n			for index, spell in ipairs(spells) do\n				local name, _, icon = GetSpellInfo(spell[1])\n				GameCooltip:AddLine(name, spell[2])\n				_detalhes:AddTooltipBackgroundStatusbar()\n				GameCooltip:AddIcon(icon, 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n			end\n\n			_detalhes:AddTooltipSpellHeaderText(\"From\", \"yellow\", #from)\n			_detalhes:AddTooltipHeaderStatusbar(1, 1, 1, 0.6)\n\n			for index, t in ipairs(from) do\n				GameCooltip:AddLine(t[1], t[2])\n				_detalhes:AddTooltipBackgroundStatusbar()\n\n				local class, _, _, _, _, r, g, b = _detalhes:GetClass(t[1])\n				if(class and class ~= \"UNKNOW\") then\n				local texture, l, r, t, b = _detalhes:GetClassIcon(class)\n				GameCooltip:AddIcon(\"Interface\\\\AddOns\\\\Details\\\\images\\\\classes_small_alpha\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height, l, r, t, b)\n				else\n				GameCooltip:AddIcon(\"Interface\\\\GossipFrame\\\\IncompleteQuestIcon\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				end\n\n			end\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\ICONS\\Spell_Frost_ChainsOfIce",
+			["script"] = "			local combat, instance_container, instance = ...\n			local total, top, amt = 0, 0, 0\n\n			local misc_actors = combat:GetActorList(DETAILS_ATTRIBUTE_MISC)\n			DETAILS_CUSTOM_CC_RECEIVED_CACHE = DETAILS_CUSTOM_CC_RECEIVED_CACHE or {}\n			wipe(DETAILS_CUSTOM_CC_RECEIVED_CACHE)\n\n			for index, character in ipairs(misc_actors) do\n				if(character.cc_done and character:IsPlayer()) then\n\n				for player_name, amount in pairs(character.cc_done_targets) do\n					local target = combat(1, player_name) or combat(2, player_name)\n					if(target and target:IsPlayer()) then\n					instance_container:AddValue(target, amount)\n					total = total + amount\n					if(amount > top) then\n						top = amount\n					end\n					if(not DETAILS_CUSTOM_CC_RECEIVED_CACHE[player_name]) then\n						DETAILS_CUSTOM_CC_RECEIVED_CACHE[player_name] = true\n						amt = amt + 1\n					end\n					end\n				end\n\n				end\n			end\n\n			return total, top, amt\n		",
+			["attribute"] = false,
 			["script_version"] = 3,
 		}, -- [6]
 		{
@@ -3934,12 +3942,12 @@ _detalhes_global = {
 			["percent_script"] = "			local value, top, total, combat, instance = ...\n			local dps = _detalhes:ToK(floor(value) / combat:GetCombatTime())\n			local percent = string.format(\"%.1f\", value/total*100)\n			return dps .. \", \" .. percent\n		",
 			["desc"] = "Show your spells in the window.",
 			["tooltip"] = "		--config:\n		--Background RBG and Alpha:\n		local R, G, B, A = 0, 0, 0, 0.75\n		local R, G, B, A = 0.1960, 0.1960, 0.1960, 0.8697\n\n		--get the parameters passed\n		local spell, combat, instance = ...\n\n		--get the cooltip object(we dont use the convencional GameTooltip here)\n		local GC = GameCooltip\n		GC:SetOption(\"YSpacingMod\", 0)\n\n		local role = DetailsFramework.UnitGroupRolesAssigned(\"player\")\n\n		if(spell.n_dmg) then\n\n			local spellschool, schooltext = spell.spellschool, \"\"\n			if(spellschool) then\n			local t = _detalhes.spells_school[spellschool]\n			if(t and t.name) then\n				schooltext = t.formated\n			end\n			end\n\n			local total_hits = spell.counter\n			local combat_time = instance.showing:GetCombatTime()\n\n			local debuff_uptime_total, cast_string = \"\", \"\"\n			local misc_actor = instance.showing(4, _detalhes.playername)\n			if(misc_actor) then\n			local debuff_uptime = misc_actor.debuff_uptime_spells and misc_actor.debuff_uptime_spells._ActorTable[spell.id] and misc_actor.debuff_uptime_spells._ActorTable[spell.id].uptime\n			if(debuff_uptime) then\n				debuff_uptime_total = floor(debuff_uptime / instance.showing:GetCombatTime() * 100)\n			end\n\n			local spell_cast = misc_actor.spell_cast and misc_actor.spell_cast[spell.id]\n\n			if(not spell_cast and misc_actor.spell_cast) then\n				local spellname = GetSpellInfo(spell.id)\n				for casted_spellid, amount in pairs(misc_actor.spell_cast) do\n				local casted_spellname = GetSpellInfo(casted_spellid)\n				if(casted_spellname == spellname) then\n					spell_cast = amount .. \"(|cFFFFFF00?|r)\"\n				end\n				end\n			end\n			if(not spell_cast) then\n				spell_cast = \"(|cFFFFFF00?|r)\"\n			end\n			cast_string = cast_string .. spell_cast\n			end\n\n			--Cooltip code\n			GC:AddLine(\"Casts:\", cast_string or \"?\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			if(debuff_uptime_total ~= \"\") then\n			GC:AddLine(\"Uptime:\",(debuff_uptime_total or \"?\") .. \"%\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n			end\n\n			GC:AddLine(\"Hits:\", spell.counter)\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			local average = spell.total / total_hits\n			GC:AddLine(\"Average:\", _detalhes:ToK(average))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			GC:AddLine(\"E-Dps:\", _detalhes:ToK(spell.total / combat_time))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			GC:AddLine(\"School:\", schooltext)\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			GC:AddLine(\"Normal Hits: \", spell.n_amt .. \"(\" ..floor( spell.n_amt/total_hits*100) .. \"%)\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			local n_average = spell.n_dmg / spell.n_amt\n			local T =(combat_time*spell.n_dmg)/spell.total\n			local P = average/n_average*100\n			T = P*T/100\n\n			GC:AddLine(\"Average / E-Dps: \",  _detalhes:ToK(n_average) .. \" / \" .. format(\"%.1f\",spell.n_dmg / T ))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			GC:AddLine(\"Critical Hits: \", spell.c_amt .. \"(\" ..floor( spell.c_amt/total_hits*100) .. \"%)\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			if(spell.c_amt > 0) then\n			local c_average = spell.c_dmg/spell.c_amt\n			local T =(combat_time*spell.c_dmg)/spell.total\n			local P = average/c_average*100\n			T = P*T/100\n			local crit_dps = spell.c_dmg / T\n\n			GC:AddLine(\"Average / E-Dps: \",  _detalhes:ToK(c_average) .. \" / \" .. _detalhes:comma_value(crit_dps))\n			else\n			GC:AddLine(\"Average / E-Dps: \",  \"0 / 0\")\n			end\n\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			--GC:AddLine(\"Multistrike: \", spell.m_amt .. \"(\" ..floor( spell.m_amt/total_hits*100) .. \"%)\")\n			--GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\"On Normal / On Critical:\", spell.m_amt - spell.m_crit .. \"  / \" .. spell.m_crit)\n			--GC:AddStatusBar(100, 1, R, G, B, A)\n\n		elseif(spell.n_curado) then\n\n			local spellschool, schooltext = spell.spellschool, \"\"\n			if(spellschool) then\n			local t = _detalhes.spells_school[spellschool]\n			if(t and t.name) then\n				schooltext = t.formated\n			end\n			end\n\n			local total_hits = spell.counter\n			local combat_time = instance.showing:GetCombatTime()\n\n			--Cooltip code\n			GC:AddLine(\"Hits:\", spell.counter)\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			local average = spell.total / total_hits\n			GC:AddLine(\"Average:\", _detalhes:ToK(average))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			GC:AddLine(\"E-Hps:\", _detalhes:ToK(spell.total / combat_time))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			GC:AddLine(\"School:\", schooltext)\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			GC:AddLine(\"Normal Hits: \", spell.n_amt .. \"(\" ..floor( spell.n_amt/total_hits*100) .. \"%)\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			local n_average = spell.n_curado / spell.n_amt\n			local T =(combat_time*spell.n_curado)/spell.total\n			local P = average/n_average*100\n			T = P*T/100\n\n			GC:AddLine(\"Average / E-Dps: \",  _detalhes:ToK(n_average) .. \" / \" .. format(\"%.1f\",spell.n_curado / T ))\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			GC:AddLine(\"Critical Hits: \", spell.c_amt .. \"(\" ..floor( spell.c_amt/total_hits*100) .. \"%)\")\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			if(spell.c_amt > 0) then\n			local c_average = spell.c_curado/spell.c_amt\n			local T =(combat_time*spell.c_curado)/spell.total\n			local P = average/c_average*100\n			T = P*T/100\n			local crit_dps = spell.c_curado / T\n\n			GC:AddLine(\"Average / E-Hps: \",  _detalhes:ToK(c_average) .. \" / \" .. _detalhes:comma_value(crit_dps))\n			else\n			GC:AddLine(\"Average / E-Hps: \",  \"0 / 0\")\n			end\n\n			GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\" \")\n\n			--GC:AddLine(\"Multistrike: \", spell.m_amt .. \"(\" ..floor( spell.m_amt/total_hits*100) .. \"%)\")\n			--GC:AddStatusBar(100, 1, R, G, B, A)\n\n			--GC:AddLine(\"On Normal / On Critical:\", spell.m_amt - spell.m_crit .. \"  / \" .. spell.m_crit)\n			--GC:AddStatusBar(100, 1, R, G, B, A)\n		end\n		",
-			["attribute"] = false,
-			["name"] = "My Spells",
-			["script"] = "			--get the parameters passed\n			local combat, instance_container, instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			local player\n			local pet_attribute\n\n			local role = DetailsFramework.UnitGroupRolesAssigned(\"player\")\n			local spec = DetailsFramework.GetSpecialization()\n			role = spec and DetailsFramework.GetSpecializationRole(spec) or role\n\n			if(role == \"DAMAGER\") then\n				player = combat(DETAILS_ATTRIBUTE_DAMAGE, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_DAMAGE\n			elseif(role == \"HEALER\") then\n				player = combat(DETAILS_ATTRIBUTE_HEAL, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_HEAL\n			else\n				player = combat(DETAILS_ATTRIBUTE_DAMAGE, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_DAMAGE\n			end\n\n			--do the loop\n\n			if(player) then\n				local spells = player:GetSpellList()\n				for spellid, spell in pairs(spells) do\n					instance_container:AddValue(spell, spell.total)\n					total = total + spell.total\n					if(top < spell.total) then\n						top = spell.total\n					end\n					amount = amount + 1\n				end\n\n				for _, PetName in ipairs(player.pets) do\n					local pet = combat(pet_attribute, PetName)\n					if(pet) then\n						for spellid, spell in pairs(pet:GetSpellList()) do\n							instance_container:AddValue(spell, spell.total, nil, \"(\" .. PetName:gsub((\" <.*\"), \"\") .. \")\")\n							total = total + spell.total\n							if(top < spell.total) then\n								top = spell.total\n							end\n							amount = amount + 1\n						end\n					end\n				end\n			end\n\n			--return the values\n			return total, top, amount\n		",
-			["target"] = false,
-			["spellid"] = false,
 			["icon"] = "Interface\\CHATFRAME\\UI-ChatIcon-WoW",
+			["name"] = "My Spells",
+			["spellid"] = false,
+			["target"] = false,
+			["script"] = "			--get the parameters passed\n			local combat, instance_container, instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			local player\n			local pet_attribute\n\n			local role = DetailsFramework.UnitGroupRolesAssigned(\"player\")\n			local spec = DetailsFramework.GetSpecialization()\n			role = spec and DetailsFramework.GetSpecializationRole(spec) or role\n\n			if(role == \"DAMAGER\") then\n				player = combat(DETAILS_ATTRIBUTE_DAMAGE, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_DAMAGE\n			elseif(role == \"HEALER\") then\n				player = combat(DETAILS_ATTRIBUTE_HEAL, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_HEAL\n			else\n				player = combat(DETAILS_ATTRIBUTE_DAMAGE, _detalhes.playername)\n				pet_attribute = DETAILS_ATTRIBUTE_DAMAGE\n			end\n\n			--do the loop\n\n			if(player) then\n				local spells = player:GetSpellList()\n				for spellid, spell in pairs(spells) do\n					instance_container:AddValue(spell, spell.total)\n					total = total + spell.total\n					if(top < spell.total) then\n						top = spell.total\n					end\n					amount = amount + 1\n				end\n\n				for _, PetName in ipairs(player.pets) do\n					local pet = combat(pet_attribute, PetName)\n					if(pet) then\n						for spellid, spell in pairs(pet:GetSpellList()) do\n							instance_container:AddValue(spell, spell.total, nil, \"(\" .. PetName:gsub((\" <.*\"), \"\") .. \")\")\n							total = total + spell.total\n							if(top < spell.total) then\n								top = spell.total\n							end\n							amount = amount + 1\n						end\n					end\n				end\n			end\n\n			--return the values\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 7,
 		}, -- [7]
 		{
@@ -3947,12 +3955,12 @@ _detalhes_global = {
 			["author"] = "Details!",
 			["desc"] = "Show the amount of damage applied on targets marked with skull.",
 			["tooltip"] = "			--get the parameters passed\n			local actor, combat, instance = ...\n\n			--get the cooltip object(we dont use the convencional GameTooltip here)\n			local GameCooltip = GameCooltip\n\n			--Cooltip code\n			local format_func = Details:GetCurrentToKFunction()\n\n			--Cooltip code\n			local RaidTargets = actor.raid_targets\n\n			local DamageOnStar = RaidTargets[128]\n			if(DamageOnStar) then\n				--RAID_TARGET_8 is the built-in localized word for 'Skull'.\n				GameCooltip:AddLine(RAID_TARGET_8 .. \":\", format_func(_, DamageOnStar))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_8\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n		",
-			["attribute"] = false,
-			["name"] = "Damage On Skull Marked Targets",
-			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--raid target flags:\n			-- 128: skull\n			-- 64: cross\n			-- 32: square\n			-- 16: moon\n			-- 8: triangle\n			-- 4: diamond\n			-- 2: circle\n			-- 1: star\n\n			--do the loop\n			for _, actor in ipairs(Combat:GetActorList(DETAILS_ATTRIBUTE_DAMAGE)) do\n				if(actor:IsPlayer()) then\n				if(actor.raid_targets[128]) then\n					CustomContainer:AddValue(actor, actor.raid_targets[128])\n				end\n				end\n			end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
-			["target"] = false,
-			["spellid"] = false,
 			["icon"] = "Interface\\TARGETINGFRAME\\UI-RaidTargetingIcon_8",
+			["name"] = "Damage On Skull Marked Targets",
+			["spellid"] = false,
+			["target"] = false,
+			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--raid target flags:\n			-- 128: skull\n			-- 64: cross\n			-- 32: square\n			-- 16: moon\n			-- 8: triangle\n			-- 4: diamond\n			-- 2: circle\n			-- 1: star\n\n			--do the loop\n			for _, actor in ipairs(Combat:GetActorList(DETAILS_ATTRIBUTE_DAMAGE)) do\n				if(actor:IsPlayer()) then\n				if(actor.raid_targets[128]) then\n					CustomContainer:AddValue(actor, actor.raid_targets[128])\n				end\n				end\n			end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 3,
 		}, -- [8]
 		{
@@ -3960,26 +3968,26 @@ _detalhes_global = {
 			["author"] = "Details!",
 			["desc"] = "Show the amount of damage applied on targets marked with any other mark.",
 			["tooltip"] = "			--get the parameters passed\n			local actor, combat, instance = ...\n\n			--get the cooltip object\n			local GameCooltip = GameCooltip\n\n			local format_func = Details:GetCurrentToKFunction()\n\n			--Cooltip code\n			local RaidTargets = actor.raid_targets\n\n			local DamageOnStar = RaidTargets[1]\n			if(DamageOnStar) then\n				GameCooltip:AddLine(RAID_TARGET_1 .. \":\", format_func(_, DamageOnStar))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_1\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnCircle = RaidTargets[2]\n			if(DamageOnCircle) then\n				GameCooltip:AddLine(RAID_TARGET_2 .. \":\", format_func(_, DamageOnCircle))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_2\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnDiamond = RaidTargets[4]\n			if(DamageOnDiamond) then\n				GameCooltip:AddLine(RAID_TARGET_3 .. \":\", format_func(_, DamageOnDiamond))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_3\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnTriangle = RaidTargets[8]\n			if(DamageOnTriangle) then\n				GameCooltip:AddLine(RAID_TARGET_4 .. \":\", format_func(_, DamageOnTriangle))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_4\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnMoon = RaidTargets[16]\n			if(DamageOnMoon) then\n				GameCooltip:AddLine(RAID_TARGET_5 .. \":\", format_func(_, DamageOnMoon))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_5\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnSquare = RaidTargets[32]\n			if(DamageOnSquare) then\n				GameCooltip:AddLine(RAID_TARGET_6 .. \":\", format_func(_, DamageOnSquare))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_6\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n\n			local DamageOnCross = RaidTargets[64]\n			if(DamageOnCross) then\n				GameCooltip:AddLine(RAID_TARGET_7 .. \":\", format_func(_, DamageOnCross))\n				GameCooltip:AddIcon(\"Interface\\\\TARGETINGFRAME\\\\UI-RaidTargetingIcon_7\", 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				Details:AddTooltipBackgroundStatusbar()\n			end\n		",
-			["attribute"] = false,
-			["name"] = "Damage On Other Marked Targets",
-			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--do the loop\n			for _, actor in ipairs(Combat:GetActorList(DETAILS_ATTRIBUTE_DAMAGE)) do\n				if(actor:IsPlayer()) then\n				local total =(actor.raid_targets[1] or 0) --star\n				total = total +(actor.raid_targets[2] or 0) --circle\n				total = total +(actor.raid_targets[4] or 0) --diamond\n				total = total +(actor.raid_targets[8] or 0) --tiangle\n				total = total +(actor.raid_targets[16] or 0) --moon\n				total = total +(actor.raid_targets[32] or 0) --square\n				total = total +(actor.raid_targets[64] or 0) --cross\n\n				if(total > 0) then\n					CustomContainer:AddValue(actor, total)\n				end\n				end\n			end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
-			["target"] = false,
-			["spellid"] = false,
 			["icon"] = "Interface\\TARGETINGFRAME\\UI-RaidTargetingIcon_5",
+			["name"] = "Damage On Other Marked Targets",
+			["spellid"] = false,
+			["target"] = false,
+			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--do the loop\n			for _, actor in ipairs(Combat:GetActorList(DETAILS_ATTRIBUTE_DAMAGE)) do\n				if(actor:IsPlayer()) then\n				local total =(actor.raid_targets[1] or 0) --star\n				total = total +(actor.raid_targets[2] or 0) --circle\n				total = total +(actor.raid_targets[4] or 0) --diamond\n				total = total +(actor.raid_targets[8] or 0) --tiangle\n				total = total +(actor.raid_targets[16] or 0) --moon\n				total = total +(actor.raid_targets[32] or 0) --square\n				total = total +(actor.raid_targets[64] or 0) --cross\n\n				if(total > 0) then\n					CustomContainer:AddValue(actor, total)\n				end\n				end\n			end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 3,
 		}, -- [9]
 		{
 			["source"] = false,
 			["author"] = "Details!",
-			["total_script"] = "			local value, top, total, combat, instance = ...\n\n			--get the time of overall combat\n			local OverallCombatTime = Details:GetCombat(-1):GetCombatTime()\n\n			--get the time of current combat if the player is in combat\n			if(Details.in_combat) then\n				local CurrentCombatTime = Details:GetCombat(0):GetCombatTime()\n				OverallCombatTime = OverallCombatTime + CurrentCombatTime\n			end\n\n			--build the string\n			local ToK = Details:GetCurrentToKFunction()\n			local s = ToK(_, value / OverallCombatTime)\n\n			if(instance.row_info.textR_show_data[3]) then\n				s = ToK(_, value) .. \"(\" .. s .. \", \"\n			else\n				s = ToK(_, value) .. \"(\" .. s\n			end\n\n			return s\n		",
 			["desc"] = "Show overall damage done on the fly.",
-			["attribute"] = false,
-			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			--get the overall combat\n			local OverallCombat = Details:GetCombat(-1)\n			--get the current combat\n			local CurrentCombat = Details:GetCombat(0)\n\n			if(not OverallCombat.GetActorList or not CurrentCombat.GetActorList) then\n				return 0, 0, 0\n			end\n\n			--get the damage actor container for overall\n			local damage_container_overall = OverallCombat:GetActorList( DETAILS_ATTRIBUTE_DAMAGE )\n			--get the damage actor container for current\n			local damage_container_current = CurrentCombat:GetActorList( DETAILS_ATTRIBUTE_DAMAGE )\n\n			--do the loop:\n			for _, player in ipairs( damage_container_overall ) do\n				--only player in group\n				if(player:IsGroupPlayer()) then\n				instance_container:AddValue(player, player.total)\n				end\n			end\n\n			if(Details.in_combat) then\n				for _, player in ipairs( damage_container_current ) do\n				--only player in group\n				if(player:IsGroupPlayer()) then\n					instance_container:AddValue(player, player.total)\n				end\n				end\n			end\n\n			total, top =  instance_container:GetTotalAndHighestValue()\n			amount =  instance_container:GetNumActors()\n\n			--return:\n			return total, top, amount\n		",
+			["total_script"] = "			local value, top, total, combat, instance = ...\n\n			--get the time of overall combat\n			local OverallCombatTime = Details:GetCombat(-1):GetCombatTime()\n\n			--get the time of current combat if the player is in combat\n			if(Details.in_combat) then\n				local CurrentCombatTime = Details:GetCombat(0):GetCombatTime()\n				OverallCombatTime = OverallCombatTime + CurrentCombatTime\n			end\n\n			--build the string\n			local ToK = Details:GetCurrentToKFunction()\n			local s = ToK(_, value / OverallCombatTime)\n\n			if(instance.row_info.textR_show_data[3]) then\n				s = ToK(_, value) .. \"(\" .. s .. \", \"\n			else\n				s = ToK(_, value) .. \"(\" .. s\n			end\n\n			return s\n		",
+			["icon"] = "Interface\\Buttons\\Spell-Reset",
+			["spellid"] = false,
 			["name"] = "Dynamic Overall Damage",
 			["tooltip"] = "			--get the parameters passed\n			local actor, combat, instance = ...\n\n			--get the cooltip object(we dont use the convencional GameTooltip here)\n			local GameCooltip = GameCooltip2\n\n			--Cooltip code\n			--get the overall combat\n			local OverallCombat = Details:GetCombat(-1)\n			--get the current combat\n			local CurrentCombat = Details:GetCombat(0)\n\n			local AllSpells = {}\n\n			--overall\n			local player = OverallCombat[1]:GetActor(actor.nome)\n			local playerSpells = player:GetSpellList()\n			for spellID, spellTable in pairs(playerSpells) do\n				AllSpells[spellID] = spellTable.total\n			end\n\n			--current\n			local player = CurrentCombat[1]:GetActor(actor.nome)\n			if(player) then\n				local playerSpells = player:GetSpellList()\n				for spellID, spellTable in pairs(playerSpells) do\n					AllSpells[spellID] =(AllSpells[spellID] or 0) +(spellTable.total or 0)\n				end\n			end\n\n			local sortedList = {}\n			for spellID, total in pairs(AllSpells) do\n				tinsert(sortedList, {spellID, total})\n			end\n			table.sort(sortedList, Details.Sort2)\n\n			local format_func = Details:GetCurrentToKFunction()\n\n			--build the tooltip\n			for i, t in ipairs(sortedList) do\n				local spellID, total = unpack(t)\n				if(total > 1) then\n				local spellName, _, spellIcon = Details.GetSpellInfo(spellID)\n\n				GameCooltip:AddLine(spellName, format_func(_, total))\n				Details:AddTooltipBackgroundStatusbar()\n				GameCooltip:AddIcon(spellIcon, 1, 1, _detalhes.tooltip.line_height, _detalhes.tooltip.line_height)\n				end\n			end\n		",
 			["target"] = false,
-			["spellid"] = false,
-			["icon"] = "Interface\\Buttons\\Spell-Reset",
+			["script"] = "			--init:\n			local combat, instance_container, instance = ...\n			local total, top, amount = 0, 0, 0\n\n			--get the overall combat\n			local OverallCombat = Details:GetCombat(-1)\n			--get the current combat\n			local CurrentCombat = Details:GetCombat(0)\n\n			if(not OverallCombat.GetActorList or not CurrentCombat.GetActorList) then\n				return 0, 0, 0\n			end\n\n			--get the damage actor container for overall\n			local damage_container_overall = OverallCombat:GetActorList( DETAILS_ATTRIBUTE_DAMAGE )\n			--get the damage actor container for current\n			local damage_container_current = CurrentCombat:GetActorList( DETAILS_ATTRIBUTE_DAMAGE )\n\n			--do the loop:\n			for _, player in ipairs( damage_container_overall ) do\n				--only player in group\n				if(player:IsGroupPlayer()) then\n				instance_container:AddValue(player, player.total)\n				end\n			end\n\n			if(Details.in_combat) then\n				for _, player in ipairs( damage_container_current ) do\n				--only player in group\n				if(player:IsGroupPlayer()) then\n					instance_container:AddValue(player, player.total)\n				end\n				end\n			end\n\n			total, top =  instance_container:GetTotalAndHighestValue()\n			amount =  instance_container:GetNumActors()\n\n			--return:\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 5,
 		}, -- [10]
 		{
@@ -3987,12 +3995,12 @@ _detalhes_global = {
 			["author"] = "Details!",
 			["desc"] = "Damage done to shields",
 			["tooltip"] = "			--get the parameters passed\n			local actor, Combat, instance = ...\n\n			--get the cooltip object(we dont use the convencional GameTooltip here)\n			local GameCooltip = GameCooltip\n\n			--Cooltip code\n			--get the actor total damage absorbed\n			local totalAbsorb = actor.totalabsorbed\n			local format_func = Details:GetCurrentToKFunction()\n\n			--get the damage absorbed by all the actor pets\n			for petIndex, petName in ipairs(actor.pets) do\n				local pet = Combat :GetActor(1, petName)\n				if(pet) then\n				totalAbsorb = totalAbsorb + pet.totalabsorbed\n				end\n			end\n\n			GameCooltip:AddLine(actor:Name(), format_func(_, actor.totalabsorbed))\n			Details:AddTooltipBackgroundStatusbar()\n\n			for petIndex, petName in ipairs(actor.pets) do\n				local pet = Combat :GetActor(1, petName)\n				if(pet) then\n				totalAbsorb = totalAbsorb + pet.totalabsorbed\n\n				GameCooltip:AddLine(petName, format_func(_, pet.totalabsorbed))\n				Details:AddTooltipBackgroundStatusbar()\n\n				end\n			end\n		",
-			["attribute"] = false,
-			["name"] = "Damage on Shields",
-			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--do the loop\n			for index, actor in ipairs(Combat:GetActorList(1)) do\n				if(actor:IsPlayer()) then\n\n				--get the actor total damage absorbed\n				local totalAbsorb = actor.totalabsorbed\n\n				--get the damage absorbed by all the actor pets\n				for petIndex, petName in ipairs(actor.pets) do\n					local pet = Combat :GetActor(1, petName)\n					if(pet) then\n					totalAbsorb = totalAbsorb + pet.totalabsorbed\n					end\n				end\n\n				--add the value to the actor on the custom container\n				CustomContainer:AddValue(actor, totalAbsorb)\n\n				end\n			end\n			--loop end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
-			["target"] = false,
-			["spellid"] = false,
 			["icon"] = "Interface\\ICONS\\Spell_Holy_PowerWordShield",
+			["name"] = "Damage on Shields",
+			["spellid"] = false,
+			["target"] = false,
+			["script"] = "			--get the parameters passed\n			local Combat, CustomContainer, Instance = ...\n			--declade the values to return\n			local total, top, amount = 0, 0, 0\n\n			--do the loop\n			for index, actor in ipairs(Combat:GetActorList(1)) do\n				if(actor:IsPlayer()) then\n\n				--get the actor total damage absorbed\n				local totalAbsorb = actor.totalabsorbed\n\n				--get the damage absorbed by all the actor pets\n				for petIndex, petName in ipairs(actor.pets) do\n					local pet = Combat :GetActor(1, petName)\n					if(pet) then\n					totalAbsorb = totalAbsorb + pet.totalabsorbed\n					end\n				end\n\n				--add the value to the actor on the custom container\n				CustomContainer:AddValue(actor, totalAbsorb)\n\n				end\n			end\n			--loop end\n\n			--if not managed inside the loop, get the values of total, top and amount\n			total, top = CustomContainer:GetTotalAndHighestValue()\n			amount = CustomContainer:GetNumActors()\n\n			--return the values\n			return total, top, amount\n		",
+			["attribute"] = false,
 			["script_version"] = 1,
 		}, -- [11]
 	},
@@ -4066,14 +4074,7 @@ _detalhes_global = {
 		"7 - Saving Profiles.", -- [5]
 		"8 - Saving nicktag cache.", -- [6]
 	},
-	["update_warning_timeout"] = 10,
+	["report_where"] = "SAY",
 	["lastUpdateWarning"] = 1798003980,
-	["global_plugin_database"] = {
-		["DETAILS_PLUGIN_ENCOUNTER_DETAILS"] = {
-			["encounter_timers_bw"] = {
-			},
-			["encounter_timers_dbm"] = {
-			},
-		},
-	},
+	["show_totalhitdamage_on_overkill"] = false,
 }

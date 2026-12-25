@@ -50,8 +50,9 @@ END
 VER 3 0100000000000002 "Judgment/Hammer" "INV_MISC_QUESTIONMARK"
 #showtooltip
 /startattack
-/cast [mod:alt]Holy Wrath;[mod:shift] Hammer of Wrath; Judgment
+#/cast [mod:alt]Holy Wrath;[mod:shift] Hammer of Wrath; Judgment
 #/cast [mod:shift]Holy Wrath;Judgment
+/cast Crusader Strike
 END
 VER 3 0100000000000020 "Seals" "INV_MISC_QUESTIONMARK"
 #showtooltip

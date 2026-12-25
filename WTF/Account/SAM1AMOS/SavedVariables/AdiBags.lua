@@ -19,19 +19,19 @@ AdiBagsDB = {
 		},
 		["AdiBags_TooltipInfo"] = {
 		},
-		["Equipment"] = {
-		},
-		["Junk"] = {
-		},
-		["ItemSets"] = {
-		},
-		["CurrencyFrame"] = {
-		},
-		["DataSource"] = {
+		["MoneyFrame"] = {
 		},
 		["TidyBags"] = {
 		},
-		["MoneyFrame"] = {
+		["DataSource"] = {
+		},
+		["CurrencyFrame"] = {
+		},
+		["ItemSets"] = {
+		},
+		["Junk"] = {
+		},
+		["Equipment"] = {
 		},
 	},
 	["profileKeys"] = {

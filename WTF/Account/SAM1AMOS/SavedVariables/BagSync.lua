@@ -3,8 +3,18 @@ BagSyncDB = {
 	["Perses"] = {
 		["Arkannalla"] = {
 			["bag"] = {
+				{
+				}, -- [1]
 				[0] = {
 					"6948", -- [1]
+					"20845,4", -- [2]
+					"20846,2", -- [3]
+					"24146", -- [4]
+					"21022", -- [5]
+					"58237", -- [6]
+					"20813,12", -- [7]
+					"20812,5", -- [8]
+					"20482", -- [9]
 				},
 			},
 			["class"] = "PALADIN",
@@ -14,16 +24,21 @@ BagSyncDB = {
 					"8838,1,3", -- [1]
 				},
 			},
-			["AH_Count"] = 1,
+			["mailbox"] = {
+				[0] = {
+				},
+			},
 			["faction"] = "Horde",
 			["equip"] = {
 				[0] = {
-					[5] = "58237",
-					[16] = "23346",
 					[7] = "24145",
-					[8] = "24146",
+					[8] = "20997",
+					[10] = "20999",
+					[5] = "20994",
+					[16] = "23346",
 				},
 			},
+			["gold"] = 100,
 			["bank"] = {
 				[5] = {
 				},
@@ -53,11 +68,7 @@ BagSyncDB = {
 					"2835,14", -- [23]
 				},
 			},
-			["gold"] = 0,
-			["mailbox"] = {
-				[0] = {
-				},
-			},
+			["AH_Count"] = 1,
 		},
 	},
 }
@@ -71,8 +82,8 @@ BagSyncOpt = {
 	["enableGuild"] = true,
 	["dbversion"] = "7.6",
 	["showTotal"] = true,
-	["enableTooltipSeperator"] = true,
 	["enableUnitClass"] = false,
+	["enableTooltipSeperator"] = true,
 	["enableMinimap"] = true,
 }
 BagSyncGUILD_DB = {

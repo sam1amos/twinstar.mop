@@ -4,25 +4,14 @@ BlizzMoveDB = {
 	},
 	["TradeSkillFrame"] = {
 	},
-	["InterfaceOptionsFrame"] = {
-		["default"] = {
-			["relativeTo"] = "UIParent",
-			["point"] = "CENTER",
-			["relativePoint"] = "CENTER",
-			["yOfs"] = 0,
-			["xOfs"] = 0,
-		},
-		["relativePoint"] = "CENTER",
-		["yOfs"] = 23.99994850158691,
-		["xOfs"] = -220.0000152587891,
-		["point"] = "CENTER",
+	["HelpFrame"] = {
 	},
 	["ClassTrainerFrame"] = {
 	},
 	["AuctionFrame"] = {
 		["save"] = true,
 	},
-	["FriendsFrame"] = {
+	["KeyBindingFrame"] = {
 	},
 	["GameMenuFrame"] = {
 	},
@@ -31,15 +20,6 @@ BlizzMoveDB = {
 	["CharacterFrame"] = {
 	},
 	["MailFrame"] = {
-	},
-	["AchievementFrame"] = {
-		["save"] = true,
-	},
-	["MacroFrame"] = {
-	},
-	["QuestFrame"] = {
-	},
-	["KeyBindingFrame"] = {
 	},
 	["ColorPickerFrame"] = {
 		["default"] = {
@@ -54,7 +34,16 @@ BlizzMoveDB = {
 		["xOfs"] = 16.00005340576172,
 		["point"] = "CENTER",
 	},
-	["BankFrame"] = {
+	["MacroFrame"] = {
+	},
+	["PetJournalParent"] = {
+	},
+	["FriendsFrame"] = {
+	},
+	["AchievementFrame"] = {
+		["save"] = true,
+	},
+	["GossipFrame"] = {
 	},
 	["PVPUIFrame"] = {
 	},
@@ -77,28 +66,39 @@ BlizzMoveDB = {
 		["xOfs"] = 0,
 		["point"] = "TOPLEFT",
 	},
-	["GuildBankFrame"] = {
-		["save"] = true,
+	["SpellBookFrame"] = {
 	},
 	["PlayerTalentFrame"] = {
 	},
 	["LootFrame"] = {
 	},
-	["SpellBookFrame"] = {
-	},
 	["GuildFrame"] = {
+	},
+	["GuildBankFrame"] = {
+		["save"] = true,
 	},
 	["PVEFrame"] = {
 	},
-	["GossipFrame"] = {
+	["BankFrame"] = {
 	},
-	["PetJournalParent"] = {
+	["QuestFrame"] = {
 	},
 	["TradeFrame"] = {
 	},
 	["CalendarFrame"] = {
 		["save"] = true,
 	},
-	["HelpFrame"] = {
+	["InterfaceOptionsFrame"] = {
+		["default"] = {
+			["relativeTo"] = "UIParent",
+			["point"] = "CENTER",
+			["relativePoint"] = "CENTER",
+			["yOfs"] = 0,
+			["xOfs"] = 0,
+		},
+		["relativePoint"] = "CENTER",
+		["yOfs"] = 23.99994850158691,
+		["xOfs"] = -220.0000152587891,
+		["point"] = "CENTER",
 	},
 }

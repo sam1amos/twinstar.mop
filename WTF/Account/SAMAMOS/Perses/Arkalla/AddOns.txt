@@ -5,3 +5,4 @@ WeakAurasArchive: enabled
 Mapster: enabled
 Details_Vanguard: disabled
 GatherMate2_Data: disabled
+GatherMate2: disabled

@@ -1,10 +1,7 @@
 
 DecursiveDB = {
-	["global"] = {
-		["LastVersionAnnounce"] = 1798172376,
-		["NewerVersionName"] = "2.7.3.2",
-		["NewerVersionAlert"] = 1798058475,
-		["NewerVersionDetected"] = 1402333347,
+	["profileKeys"] = {
+		["Arkannalla - Perses"] = "Default",
 	},
 	["class"] = {
 		["PALADIN"] = {
@@ -19,8 +16,11 @@ DecursiveDB = {
 			},
 		},
 	},
-	["profileKeys"] = {
-		["Arkannalla - Perses"] = "Default",
+	["global"] = {
+		["LastVersionAnnounce"] = 1798172376,
+		["NewerVersionName"] = "2.7.3.2",
+		["NewerVersionAlert"] = 1798058475,
+		["NewerVersionDetected"] = 1402333347,
 	},
 	["profiles"] = {
 		["Default"] = {

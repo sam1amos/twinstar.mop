@@ -3,26 +3,26 @@ DetailsTimeLineDB = {
 	["max_segments"] = 4,
 	["combat_data"] = {
 		{
-			["date_end"] = "21:21:38",
 			["date_start"] = "21:20:49",
+			["date_end"] = "21:21:38",
 			["name"] = "Guard Mol'dar",
 			["total_time"] = 51.2390000000014,
 		}, -- [1]
 		{
-			["date_end"] = "21:05:00",
 			["date_start"] = "21:04:30",
+			["date_end"] = "21:05:00",
 			["name"] = "Ghaz'rilla",
 			["total_time"] = 30.94700000000012,
 		}, -- [2]
 		{
-			["date_end"] = "21:03:24",
 			["date_start"] = "21:03:01",
+			["date_end"] = "21:03:24",
 			["name"] = "Hydromancer Velratha",
 			["total_time"] = 24.09100000000035,
 		}, -- [3]
 		{
-			["date_end"] = "21:01:52",
 			["date_start"] = "21:01:18",
+			["date_end"] = "21:01:52",
 			["name"] = "Chief Ukorz Sandscalp",
 			["total_time"] = 34.1559999999954,
 		}, -- [4]
@@ -108,24 +108,6 @@ DetailsTimeLineDB = {
 			},
 		}, -- [1]
 		{
-			[11641] = {
-				{
-					21.98100000000704, -- [1]
-					"Sandfury Shadowhunter", -- [2]
-					11641, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
-			[11131] = {
-				{
-					24.78300000000309, -- [1]
-					"Gahz'rilla", -- [2]
-					11131, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
 			[11902] = {
 				{
 					18.07600000000093, -- [1]
@@ -139,6 +121,24 @@ DetailsTimeLineDB = {
 					19.61100000000442, -- [1]
 					"Sandfury Shadowhunter", -- [2]
 					15547, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
+			[11131] = {
+				{
+					24.78300000000309, -- [1]
+					"Gahz'rilla", -- [2]
+					11131, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
+			[11641] = {
+				{
+					21.98100000000704, -- [1]
+					"Sandfury Shadowhunter", -- [2]
+					11641, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [1]
@@ -517,41 +517,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [2]
 			},
-			[16172] = {
-				{
-					39.4910000000018, -- [1]
-					"Commander Malor", -- [2]
-					16172, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
-			[15654] = {
-				{
-					10.78499999999985, -- [1]
-					"Risen Initiate", -- [2]
-					15654, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
-			[15245] = {
-				{
-					39.35100000000239, -- [1]
-					"Commander Malor", -- [2]
-					15245, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-			},
-			[15587] = {
-				{
-					10.64500000000044, -- [1]
-					"Risen Initiate", -- [2]
-					15587, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
 			[12734] = {
 				{
 					33.32800000000134, -- [1]
@@ -565,6 +530,41 @@ DetailsTimeLineDB = {
 					12734, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [2]
+			},
+			[15654] = {
+				{
+					10.78499999999985, -- [1]
+					"Risen Initiate", -- [2]
+					15654, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
+			[15587] = {
+				{
+					10.64500000000044, -- [1]
+					"Risen Initiate", -- [2]
+					15587, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
+			[15245] = {
+				{
+					39.35100000000239, -- [1]
+					"Commander Malor", -- [2]
+					15245, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+			},
+			[16172] = {
+				{
+					39.4910000000018, -- [1]
+					"Commander Malor", -- [2]
+					16172, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
 			},
 		}, -- [9]
 		{
@@ -673,35 +673,21 @@ DetailsTimeLineDB = {
 					"Thuzadin Acolyte", -- [5]
 				}, -- [1]
 			},
-			[40505] = {
+			[8599] = {
 				{
-					4.205000000001746, -- [1]
+					9.376000000000204, -- [1]
 					"Plague Ghoul", -- [2]
-					40505, -- [3]
+					8599, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
+					"Plague Ghoul", -- [5]
 				}, -- [1]
 				{
-					12.46300000000338, -- [1]
+					22.81700000000274, -- [1]
 					"Plague Ghoul", -- [2]
-					40505, -- [3]
+					8599, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
+					"Plague Ghoul", -- [5]
 				}, -- [2]
-				{
-					14.00400000000082, -- [1]
-					"Plague Ghoul", -- [2]
-					40505, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [3]
-				{
-					21.27800000000207, -- [1]
-					"Plague Ghoul", -- [2]
-					40505, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [4]
 			},
 			[12626] = {
 				{
@@ -771,81 +757,63 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [11]
 			},
-			[8599] = {
+			[40505] = {
 				{
-					9.376000000000204, -- [1]
+					4.205000000001746, -- [1]
 					"Plague Ghoul", -- [2]
-					8599, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Plague Ghoul", -- [5]
-				}, -- [1]
-				{
-					22.81700000000274, -- [1]
-					"Plague Ghoul", -- [2]
-					8599, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Plague Ghoul", -- [5]
-				}, -- [2]
-			},
-		}, -- [11]
-		{
-			[22995] = {
-				{
-					0.1419999999998254, -- [1]
-					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					40505, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [1]
 				{
-					11.76599999999962, -- [1]
-					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					12.46300000000338, -- [1]
+					"Plague Ghoul", -- [2]
+					40505, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [2]
 				{
-					26.61300000000119, -- [1]
-					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					14.00400000000082, -- [1]
+					"Plague Ghoul", -- [2]
+					40505, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [3]
 				{
-					37.10199999999895, -- [1]
-					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					21.27800000000207, -- [1]
+					"Plague Ghoul", -- [2]
+					40505, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [4]
+			},
+		}, -- [11]
+		{
+			[15589] = {
 				{
-					48.58199999999852, -- [1]
+					10.9320000000007, -- [1]
 					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					15589, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [5]
+				}, -- [1]
 				{
-					60.06099999999788, -- [1]
+					35.70599999999831, -- [1]
 					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					15589, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
+				}, -- [2]
 				{
-					71.2609999999986, -- [1]
+					58.93599999999788, -- [1]
 					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					15589, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [7]
+				}, -- [3]
 				{
-					83.01699999999983, -- [1]
+					82.73500000000058, -- [1]
 					"Prince Tortheldrin", -- [2]
-					22995, -- [3]
+					15589, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [8]
+				}, -- [4]
 			},
 			[22920] = {
 				{
@@ -883,32 +851,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [5]
-			},
-			[15589] = {
-				{
-					10.9320000000007, -- [1]
-					"Prince Tortheldrin", -- [2]
-					15589, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					35.70599999999831, -- [1]
-					"Prince Tortheldrin", -- [2]
-					15589, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-				{
-					58.93599999999788, -- [1]
-					"Prince Tortheldrin", -- [2]
-					15589, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [3]
-				{
-					82.73500000000058, -- [1]
-					"Prince Tortheldrin", -- [2]
-					15589, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [4]
 			},
 			[11968] = {
 				{
@@ -1415,6 +1357,64 @@ DetailsTimeLineDB = {
 					11968, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [84]
+			},
+			[22995] = {
+				{
+					0.1419999999998254, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					11.76599999999962, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
+				{
+					26.61300000000119, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [3]
+				{
+					37.10199999999895, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [4]
+				{
+					48.58199999999852, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [5]
+				{
+					60.06099999999788, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [6]
+				{
+					71.2609999999986, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [7]
+				{
+					83.01699999999983, -- [1]
+					"Prince Tortheldrin", -- [2]
+					22995, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [8]
 			},
 		}, -- [12]
 		{
@@ -1967,77 +1967,19 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [1]
 			},
-			[13339] = {
+			[5568] = {
 				{
-					29.39000000000306, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
+					16.23500000000058, -- [1]
+					"Immol'thar", -- [2]
+					5568, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
 				}, -- [1]
 				{
-					30.2400000000016, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
+					45.22100000000137, -- [1]
+					"Immol'thar", -- [2]
+					5568, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
 				}, -- [2]
-				{
-					30.80299999999988, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [3]
-				{
-					38.91400000000067, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [4]
-				{
-					41.57400000000052, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [5]
-				{
-					41.71500000000015, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
-				{
-					42.42000000000189, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [7]
-				{
-					42.70300000000134, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [8]
-				{
-					45.08000000000175, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [9]
-				{
-					45.50200000000041, -- [1]
-					"Highborne Summoner", -- [2]
-					13339, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
-				}, -- [10]
 			},
 			[8269] = {
 				{
@@ -2242,19 +2184,77 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [32]
 			},
-			[5568] = {
+			[13339] = {
 				{
-					16.23500000000058, -- [1]
-					"Immol'thar", -- [2]
-					5568, -- [3]
+					29.39000000000306, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
 				}, -- [1]
 				{
-					45.22100000000137, -- [1]
-					"Immol'thar", -- [2]
-					5568, -- [3]
+					30.2400000000016, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
 				}, -- [2]
+				{
+					30.80299999999988, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [3]
+				{
+					38.91400000000067, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [4]
+				{
+					41.57400000000052, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [5]
+				{
+					41.71500000000015, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [6]
+				{
+					42.42000000000189, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [7]
+				{
+					42.70300000000134, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [8]
+				{
+					45.08000000000175, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [9]
+				{
+					45.50200000000041, -- [1]
+					"Highborne Summoner", -- [2]
+					13339, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
+				}, -- [10]
 			},
 		}, -- [13]
 		{
@@ -2601,20 +2601,18 @@ DetailsTimeLineDB = {
 					"Punkrotten", -- [5]
 				}, -- [2]
 			},
-			[78578] = {
+			[22910] = {
 				{
-					15.53000000000247, -- [1]
+					14.27700000000186, -- [1]
 					"Illyanna Ravenoak", -- [2]
-					78578, -- [3]
+					22910, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
 				}, -- [1]
 				{
-					45.63200000000143, -- [1]
+					37.22700000000259, -- [1]
 					"Illyanna Ravenoak", -- [2]
-					78578, -- [3]
+					22910, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
 				}, -- [2]
 			},
 			[11968] = {
@@ -5109,18 +5107,20 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [415]
 			},
-			[22910] = {
+			[78578] = {
 				{
-					14.27700000000186, -- [1]
+					15.53000000000247, -- [1]
 					"Illyanna Ravenoak", -- [2]
-					22910, -- [3]
+					78578, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
 				}, -- [1]
 				{
-					37.22700000000259, -- [1]
+					45.63200000000143, -- [1]
 					"Illyanna Ravenoak", -- [2]
-					22910, -- [3]
+					78578, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
 				}, -- [2]
 			},
 		}, -- [15]
@@ -5179,87 +5179,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Reckfull", -- [5]
 				}, -- [4]
-			},
-			[18101] = {
-				{
-					22.96500000000015, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-				{
-					25.47800000000279, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [2]
-				{
-					26.03000000000247, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [3]
-				{
-					27.01600000000326, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [4]
-				{
-					28.56300000000192, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [5]
-				{
-					28.56300000000192, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [6]
-				{
-					30.09800000000178, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [7]
-				{
-					30.09800000000178, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [8]
-				{
-					30.8060000000005, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [9]
-				{
-					31.63700000000245, -- [1]
-					"Eldreth Apparition", -- [2]
-					18101, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Reckfull", -- [5]
-				}, -- [10]
-			},
-			[22917] = {
-				{
-					36.26100000000224, -- [1]
-					"Magister Kalendris", -- [2]
-					22917, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Magister Kalendris", -- [5]
-				}, -- [1]
 			},
 			[15587] = {
 				{
@@ -7041,6 +6960,87 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [289]
 			},
+			[22917] = {
+				{
+					36.26100000000224, -- [1]
+					"Magister Kalendris", -- [2]
+					22917, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Magister Kalendris", -- [5]
+				}, -- [1]
+			},
+			[18101] = {
+				{
+					22.96500000000015, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					25.47800000000279, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [2]
+				{
+					26.03000000000247, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [3]
+				{
+					27.01600000000326, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [4]
+				{
+					28.56300000000192, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [5]
+				{
+					28.56300000000192, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [6]
+				{
+					30.09800000000178, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [7]
+				{
+					30.09800000000178, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [8]
+				{
+					30.8060000000005, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [9]
+				{
+					31.63700000000245, -- [1]
+					"Eldreth Apparition", -- [2]
+					18101, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Reckfull", -- [5]
+				}, -- [10]
+			},
 		}, -- [16]
 		{
 			[20831] = {
@@ -7645,13 +7645,12 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [1]
 			},
-			[8269] = {
+			[5568] = {
 				{
-					53.47799999999916, -- [1]
+					39.91599999999744, -- [1]
 					"Immol'thar", -- [2]
-					8269, -- [3]
+					5568, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Immol'thar", -- [5]
 				}, -- [1]
 			},
 			[51725] = {
@@ -7661,22 +7660,6 @@ DetailsTimeLineDB = {
 					51725, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
-			},
-			[117526] = {
-				{
-					18.90599999999904, -- [1]
-					"Mana Remnant", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Mana Remnant", -- [5]
-				}, -- [1]
-				{
-					19.17499999999927, -- [1]
-					"Arcane Aberration", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arcane Aberration", -- [5]
-				}, -- [2]
 			},
 			[13339] = {
 				{
@@ -7743,12 +7726,29 @@ DetailsTimeLineDB = {
 					"Immol'thar", -- [5]
 				}, -- [9]
 			},
-			[5568] = {
+			[117526] = {
 				{
-					39.91599999999744, -- [1]
-					"Immol'thar", -- [2]
-					5568, -- [3]
+					18.90599999999904, -- [1]
+					"Mana Remnant", -- [2]
+					117526, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Mana Remnant", -- [5]
+				}, -- [1]
+				{
+					19.17499999999927, -- [1]
+					"Arcane Aberration", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arcane Aberration", -- [5]
+				}, -- [2]
+			},
+			[8269] = {
+				{
+					53.47799999999916, -- [1]
+					"Immol'thar", -- [2]
+					8269, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Immol'thar", -- [5]
 				}, -- [1]
 			},
 		}, -- [17]
@@ -10527,57 +10527,6 @@ DetailsTimeLineDB = {
 					"Darkmaster Gandling", -- [5]
 				}, -- [1]
 			},
-			[117526] = {
-				{
-					23.93600000000151, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [1]
-				{
-					26.44900000000052, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [2]
-				{
-					27.59200000000055, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [3]
-				{
-					28.83200000000215, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [4]
-				{
-					30.65100000000166, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [5]
-				{
-					32.75800000000163, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [6]
-				{
-					32.75800000000163, -- [1]
-					"Failed Student", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Failed Student", -- [5]
-				}, -- [7]
-			},
 			[113136] = {
 				{
 					5.173999999999069, -- [1]
@@ -10684,6 +10633,57 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [15]
+			},
+			[117526] = {
+				{
+					23.93600000000151, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [1]
+				{
+					26.44900000000052, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [2]
+				{
+					27.59200000000055, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [3]
+				{
+					28.83200000000215, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [4]
+				{
+					30.65100000000166, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [5]
+				{
+					32.75800000000163, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [6]
+				{
+					32.75800000000163, -- [1]
+					"Failed Student", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Failed Student", -- [5]
+				}, -- [7]
 			},
 		}, -- [21]
 		{
@@ -10963,6 +10963,22 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [9]
 			},
+			[114062] = {
+				{
+					5.871999999999389, -- [1]
+					"Jandice Barov", -- [2]
+					114062, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Jandice Barov", -- [5]
+				}, -- [1]
+				{
+					73.34999999999855, -- [1]
+					"Jandice Barov", -- [2]
+					114062, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Jandice Barov", -- [5]
+				}, -- [2]
+			},
 			[113775] = {
 				{
 					14.27300000000105, -- [1]
@@ -11180,22 +11196,6 @@ DetailsTimeLineDB = {
 					113775, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [36]
-			},
-			[114062] = {
-				{
-					5.871999999999389, -- [1]
-					"Jandice Barov", -- [2]
-					114062, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Jandice Barov", -- [5]
-				}, -- [1]
-				{
-					73.34999999999855, -- [1]
-					"Jandice Barov", -- [2]
-					114062, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Jandice Barov", -- [5]
-				}, -- [2]
 			},
 		}, -- [24]
 		{
@@ -14969,6 +14969,14 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [2]
 			},
+			[111610] = {
+				{
+					24.07999999999811, -- [1]
+					"Instructor Chillheart", -- [2]
+					111610, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+			},
 			[113809] = {
 				{
 					31.36299999999756, -- [1]
@@ -15033,14 +15041,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Dududu", -- [5]
 				}, -- [9]
-			},
-			[111610] = {
-				{
-					24.07999999999811, -- [1]
-					"Instructor Chillheart", -- [2]
-					111610, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
 			},
 		}, -- [25]
 		{
@@ -15118,13 +15118,63 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[10252] = {
+			[17207] = {
 				{
-					8.674000000002707, -- [1]
-					"Archaedas", -- [2]
-					10252, -- [3]
+					12.8760000000002, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
 				}, -- [1]
+				{
+					12.8760000000002, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [2]
+				{
+					13.01699999999983, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [3]
+				{
+					13.56500000000233, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [4]
+				{
+					13.72200000000157, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [5]
+				{
+					13.72200000000157, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [6]
+				{
+					16.64500000000044, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [7]
+				{
+					17.34800000000178, -- [1]
+					"Earthen Guardian", -- [2]
+					17207, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Earthen Guardian", -- [5]
+				}, -- [8]
 			},
 			[132466] = {
 				{
@@ -15245,63 +15295,13 @@ DetailsTimeLineDB = {
 					"World Trigger", -- [5]
 				}, -- [5]
 			},
-			[17207] = {
+			[10252] = {
 				{
-					12.8760000000002, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
+					8.674000000002707, -- [1]
+					"Archaedas", -- [2]
+					10252, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
 				}, -- [1]
-				{
-					12.8760000000002, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [2]
-				{
-					13.01699999999983, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [3]
-				{
-					13.56500000000233, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [4]
-				{
-					13.72200000000157, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [5]
-				{
-					13.72200000000157, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [6]
-				{
-					16.64500000000044, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [7]
-				{
-					17.34800000000178, -- [1]
-					"Earthen Guardian", -- [2]
-					17207, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Earthen Guardian", -- [5]
-				}, -- [8]
 			},
 		}, -- [26]
 		{
@@ -15475,49 +15475,28 @@ DetailsTimeLineDB = {
 			},
 		}, -- [27]
 		{
-			[132464] = {
+			[9906] = {
 				{
-					7.703000000001339, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
+					0.5659999999988941, -- [1]
+					"Jadespine Basilisk", -- [2]
+					9906, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
+					"Jadespine Basilisk", -- [5]
 				}, -- [1]
 				{
-					8.547999999998865, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
+					10.79200000000128, -- [1]
+					"Jadespine Basilisk", -- [2]
+					9906, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
+					"Jadespine Basilisk", -- [5]
 				}, -- [2]
 				{
-					9.381000000001222, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
+					24.22100000000137, -- [1]
+					"Jadespine Basilisk", -- [2]
+					9906, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
+					"Jadespine Basilisk", -- [5]
 				}, -- [3]
-				{
-					10.22899999999936, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Petitko", -- [5]
-				}, -- [4]
-				{
-					30.10099999999875, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [5]
-				{
-					30.94399999999951, -- [1]
-					"Grimlok", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
 			},
 			[11892] = {
 				{
@@ -15527,11 +15506,11 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
 			},
-			[14034] = {
+			[3636] = {
 				{
-					12.32700000000114, -- [1]
-					"Stonevault Geomancer", -- [2]
-					14034, -- [3]
+					6.44800000000032, -- [1]
+					"Jadespine Basilisk", -- [2]
+					3636, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [1]
@@ -15596,38 +15575,6 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [2]
 			},
-			[3636] = {
-				{
-					6.44800000000032, -- [1]
-					"Jadespine Basilisk", -- [2]
-					3636, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
-			[9906] = {
-				{
-					0.5659999999988941, -- [1]
-					"Jadespine Basilisk", -- [2]
-					9906, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Jadespine Basilisk", -- [5]
-				}, -- [1]
-				{
-					10.79200000000128, -- [1]
-					"Jadespine Basilisk", -- [2]
-					9906, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Jadespine Basilisk", -- [5]
-				}, -- [2]
-				{
-					24.22100000000137, -- [1]
-					"Jadespine Basilisk", -- [2]
-					9906, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Jadespine Basilisk", -- [5]
-				}, -- [3]
-			},
 			[12167] = {
 				{
 					3.793000000001484, -- [1]
@@ -15664,6 +15611,59 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [5]
+			},
+			[14034] = {
+				{
+					12.32700000000114, -- [1]
+					"Stonevault Geomancer", -- [2]
+					14034, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
+			[132464] = {
+				{
+					7.703000000001339, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					8.547999999998865, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
+				{
+					9.381000000001222, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [3]
+				{
+					10.22899999999936, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Petitko", -- [5]
+				}, -- [4]
+				{
+					30.10099999999875, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [5]
+				{
+					30.94399999999951, -- [1]
+					"Grimlok", -- [2]
+					132464, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [6]
 			},
 		}, -- [28]
 		{
@@ -15739,13 +15739,19 @@ DetailsTimeLineDB = {
 					"Freehonor", -- [5]
 				}, -- [8]
 			},
-			[11969] = {
+			[8814] = {
 				{
-					53.47799999999916, -- [1]
-					"Galgann Firehammer", -- [2]
-					11969, -- [3]
+					21.41599999999744, -- [1]
+					"Shadowforge Geologist", -- [2]
+					8814, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
+				{
+					22.39899999999761, -- [1]
+					"Shadowforge Geologist", -- [2]
+					8814, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
 			},
 			[132466] = {
 				{
@@ -15814,36 +15820,6 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [1]
 			},
-			[8814] = {
-				{
-					21.41599999999744, -- [1]
-					"Shadowforge Geologist", -- [2]
-					8814, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					22.39899999999761, -- [1]
-					"Shadowforge Geologist", -- [2]
-					8814, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-			},
-			[6713] = {
-				{
-					1.548999999999069, -- [1]
-					"Shadowforge Archaeologist", -- [2]
-					6713, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-				{
-					7.97099999999773, -- [1]
-					"Shadowforge Archaeologist", -- [2]
-					6713, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [2]
-			},
 			[3356] = {
 				{
 					18.61599999999817, -- [1]
@@ -15866,6 +15842,30 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [3]
+			},
+			[6713] = {
+				{
+					1.548999999999069, -- [1]
+					"Shadowforge Archaeologist", -- [2]
+					6713, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					7.97099999999773, -- [1]
+					"Shadowforge Archaeologist", -- [2]
+					6713, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
+			},
+			[11969] = {
+				{
+					53.47799999999916, -- [1]
+					"Galgann Firehammer", -- [2]
+					11969, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
 			},
 		}, -- [29]
 		{
@@ -15992,15 +15992,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
 			},
-			[3356] = {
-				{
-					21.41100000000006, -- [1]
-					"Shadowforge Geologist", -- [2]
-					3356, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
 			[10072] = {
 				{
 					18.75900000000183, -- [1]
@@ -16030,6 +16021,15 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Obsidian Sentinel", -- [5]
 				}, -- [4]
+			},
+			[3356] = {
+				{
+					21.41100000000006, -- [1]
+					"Shadowforge Geologist", -- [2]
+					3356, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
 			},
 		}, -- [30]
 		{
@@ -16180,23 +16180,6 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [3]
 			},
-			[24375] = {
-				{
-					37.65799999999945, -- [1]
-					"Ironaya", -- [2]
-					24375, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-			},
-			[117526] = {
-				{
-					21.83799999999974, -- [1]
-					"Stonevault Cave Lurker", -- [2]
-					117526, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Stonevault Cave Lurker", -- [5]
-				}, -- [1]
-			},
 			[132466] = {
 				{
 					10.76699999999983, -- [1]
@@ -16282,6 +16265,23 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [12]
+			},
+			[117526] = {
+				{
+					21.83799999999974, -- [1]
+					"Stonevault Cave Lurker", -- [2]
+					117526, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Stonevault Cave Lurker", -- [5]
+				}, -- [1]
+			},
+			[24375] = {
+				{
+					37.65799999999945, -- [1]
+					"Ironaya", -- [2]
+					24375, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
 			},
 		}, -- [31]
 		{
@@ -16659,15 +16659,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [1]
 			},
-			[22709] = {
-				{
-					25.06400000000031, -- [1]
-					"Lethtendris", -- [2]
-					22709, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-			},
 			[22713] = {
 				{
 					7.42200000000048, -- [1]
@@ -16683,6 +16674,15 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [2]
+			},
+			[22709] = {
+				{
+					25.06400000000031, -- [1]
+					"Lethtendris", -- [2]
+					22709, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
 			},
 		}, -- [37]
 		{
@@ -17305,6 +17305,196 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [12]
 			},
+			[78542] = {
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [3]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [4]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [5]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [6]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [7]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [8]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [9]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [10]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [11]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [12]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [13]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [14]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [15]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [16]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [17]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [18]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [19]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [20]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [21]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [22]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [23]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [24]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [25]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [26]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [27]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [28]
+				{
+					45.64400000000023, -- [1]
+					"Teeming Waterguard", -- [2]
+					78542, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [29]
+			},
+			[21869] = {
+				{
+					7.274999999999636, -- [1]
+					"Princess Theradras", -- [2]
+					21869, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					35.55899999999929, -- [1]
+					"Princess Theradras", -- [2]
+					21869, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+			},
 			[80117] = {
 				{
 					45.64400000000023, -- [1]
@@ -17503,196 +17693,6 @@ DetailsTimeLineDB = {
 					"Teeming Waterguard", -- [5]
 				}, -- [28]
 			},
-			[21869] = {
-				{
-					7.274999999999636, -- [1]
-					"Princess Theradras", -- [2]
-					21869, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					35.55899999999929, -- [1]
-					"Princess Theradras", -- [2]
-					21869, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-			},
-			[78542] = {
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [3]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [4]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [5]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [6]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [7]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [8]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [9]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [10]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [11]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [12]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [13]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [14]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [15]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [16]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [17]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [18]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [19]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [20]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [21]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [22]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [23]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [24]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [25]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [26]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [27]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [28]
-				{
-					45.64400000000023, -- [1]
-					"Teeming Waterguard", -- [2]
-					78542, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [29]
-			},
 		}, -- [39]
 		{
 			[8361] = {
@@ -17855,15 +17855,6 @@ DetailsTimeLineDB = {
 			},
 		}, -- [42]
 		{
-			[8362] = {
-				{
-					21.84000000000015, -- [1]
-					"Death's Head Acolyte", -- [2]
-					8362, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Death's Head Acolyte", -- [5]
-				}, -- [1]
-			},
 			[6524] = {
 				{
 					0.1, -- [1]
@@ -17877,6 +17868,15 @@ DetailsTimeLineDB = {
 					6524, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [2]
+			},
+			[15785] = {
+				{
+					15.41899999999987, -- [1]
+					"Death's Head Acolyte", -- [2]
+					15785, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Wolf", -- [5]
+				}, -- [1]
 			},
 			[9613] = {
 				{
@@ -17908,13 +17908,13 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[15785] = {
+			[8362] = {
 				{
-					15.41899999999987, -- [1]
+					21.84000000000015, -- [1]
 					"Death's Head Acolyte", -- [2]
-					15785, -- [3]
+					8362, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Wolf", -- [5]
+					"Death's Head Acolyte", -- [5]
 				}, -- [1]
 			},
 		}, -- [43]
@@ -18070,49 +18070,14 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [14]
 			},
-			[115629] = {
+			[9232] = {
 				{
-					58.93700000000081, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
+					41.29700000000048, -- [1]
+					"High Inquisitor Whitemane", -- [2]
+					9232, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Esham", -- [5]
+					"Commander Durand", -- [5]
 				}, -- [1]
-				{
-					59.20600000000013, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Moncc", -- [5]
-				}, -- [2]
-				{
-					59.50400000000082, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [3]
-				{
-					59.77300000000014, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Landonorris", -- [5]
-				}, -- [4]
-				{
-					60.05500000000029, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Rankonewar", -- [5]
-				}, -- [5]
-				{
-					84.0010000000002, -- [1]
-					"Commander Durand", -- [2]
-					115629, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
 			},
 			[132466] = {
 				{
@@ -18213,6 +18178,36 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [14]
 			},
+			[111670] = {
+				{
+					11.05300000000079, -- [1]
+					"Scarlet Zealot", -- [2]
+					111670, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					81.60400000000027, -- [1]
+					"Scarlet Zealot", -- [2]
+					111670, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
+			},
+			[111107] = {
+				{
+					48.85699999999997, -- [1]
+					"Scarlet Judicator", -- [2]
+					111107, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Landonorris", -- [5]
+				}, -- [1]
+				{
+					69.44100000000071, -- [1]
+					"Scarlet Judicator", -- [2]
+					111107, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
+			},
 			[114848] = {
 				{
 					47.31800000000021, -- [1]
@@ -18243,44 +18238,49 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[111107] = {
+			[115629] = {
 				{
-					48.85699999999997, -- [1]
-					"Scarlet Judicator", -- [2]
-					111107, -- [3]
+					58.93700000000081, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Landonorris", -- [5]
+					"Esham", -- [5]
 				}, -- [1]
 				{
-					69.44100000000071, -- [1]
-					"Scarlet Judicator", -- [2]
-					111107, -- [3]
+					59.20600000000013, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Moncc", -- [5]
+				}, -- [2]
+				{
+					59.50400000000082, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
-				}, -- [2]
-			},
-			[111670] = {
+				}, -- [3]
 				{
-					11.05300000000079, -- [1]
-					"Scarlet Zealot", -- [2]
-					111670, -- [3]
+					59.77300000000014, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
+					"Landonorris", -- [5]
+				}, -- [4]
 				{
-					81.60400000000027, -- [1]
-					"Scarlet Zealot", -- [2]
-					111670, -- [3]
+					60.05500000000029, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-			},
-			[9232] = {
+					"Rankonewar", -- [5]
+				}, -- [5]
 				{
-					41.29700000000048, -- [1]
-					"High Inquisitor Whitemane", -- [2]
-					9232, -- [3]
+					84.0010000000002, -- [1]
+					"Commander Durand", -- [2]
+					115629, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Commander Durand", -- [5]
-				}, -- [1]
+					"Arkannalla", -- [5]
+				}, -- [6]
 			},
 		}, -- [45]
 		{
@@ -18963,13 +18963,13 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[115147] = {
+			[115297] = {
 				{
-					39.33899999999994, -- [1]
+					14.42599999999948, -- [1]
 					"Thalnos the Soulrender", -- [2]
-					115147, -- [3]
+					115297, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Thalnos the Soulrender", -- [5]
+					"Moncc", -- [5]
 				}, -- [1]
 			},
 			[132464] = {
@@ -19018,13 +19018,13 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [2]
 			},
-			[115297] = {
+			[115147] = {
 				{
-					14.42599999999948, -- [1]
+					39.33899999999994, -- [1]
 					"Thalnos the Soulrender", -- [2]
-					115297, -- [3]
+					115147, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Moncc", -- [5]
+					"Thalnos the Soulrender", -- [5]
 				}, -- [1]
 			},
 		}, -- [47]
@@ -19121,34 +19121,34 @@ DetailsTimeLineDB = {
 					"Scarlet Defender", -- [5]
 				}, -- [10]
 			},
-			[112955] = {
+			[132464] = {
 				{
-					52.51099999999951, -- [1]
+					80.79699999999957, -- [1]
 					"Scarlet Defender", -- [2]
-					112955, -- [3]
+					132464, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Armsmaster Harlan", -- [5]
+					"Papaditsa", -- [5]
 				}, -- [1]
 				{
-					52.51099999999951, -- [1]
+					83.17000000000007, -- [1]
 					"Scarlet Defender", -- [2]
-					112955, -- [3]
+					132464, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Armsmaster Harlan", -- [5]
+					"Moonx", -- [5]
 				}, -- [2]
 				{
-					52.51099999999951, -- [1]
+					84.01499999999942, -- [1]
 					"Scarlet Defender", -- [2]
-					112955, -- [3]
+					132464, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Armsmaster Harlan", -- [5]
+					"Moonx", -- [5]
 				}, -- [3]
 				{
-					52.51099999999951, -- [1]
+					84.84099999999944, -- [1]
 					"Scarlet Defender", -- [2]
-					112955, -- [3]
+					132464, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Armsmaster Harlan", -- [5]
+					"Moonx", -- [5]
 				}, -- [4]
 			},
 			[113959] = {
@@ -20120,35 +20120,13 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [5]
 			},
-			[132464] = {
+			[111218] = {
 				{
-					80.79699999999957, -- [1]
-					"Scarlet Defender", -- [2]
-					132464, -- [3]
+					39.35399999999936, -- [1]
+					"Armsmaster Harlan", -- [2]
+					111218, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Papaditsa", -- [5]
 				}, -- [1]
-				{
-					83.17000000000007, -- [1]
-					"Scarlet Defender", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Moonx", -- [5]
-				}, -- [2]
-				{
-					84.01499999999942, -- [1]
-					"Scarlet Defender", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Moonx", -- [5]
-				}, -- [3]
-				{
-					84.84099999999944, -- [1]
-					"Scarlet Defender", -- [2]
-					132464, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Moonx", -- [5]
-				}, -- [4]
 			},
 			[132466] = {
 				{
@@ -20365,13 +20343,35 @@ DetailsTimeLineDB = {
 					"Armsmaster Harlan", -- [5]
 				}, -- [1]
 			},
-			[111218] = {
+			[112955] = {
 				{
-					39.35399999999936, -- [1]
-					"Armsmaster Harlan", -- [2]
-					111218, -- [3]
+					52.51099999999951, -- [1]
+					"Scarlet Defender", -- [2]
+					112955, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
+					"Armsmaster Harlan", -- [5]
 				}, -- [1]
+				{
+					52.51099999999951, -- [1]
+					"Scarlet Defender", -- [2]
+					112955, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Armsmaster Harlan", -- [5]
+				}, -- [2]
+				{
+					52.51099999999951, -- [1]
+					"Scarlet Defender", -- [2]
+					112955, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Armsmaster Harlan", -- [5]
+				}, -- [3]
+				{
+					52.51099999999951, -- [1]
+					"Scarlet Defender", -- [2]
+					112955, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Armsmaster Harlan", -- [5]
+				}, -- [4]
 			},
 		}, -- [48]
 		{
@@ -20616,6 +20616,29 @@ DetailsTimeLineDB = {
 					"Houndmaster Braun", -- [5]
 				}, -- [1]
 			},
+			[114242] = {
+				{
+					13.30400000000009, -- [1]
+					"Houndmaster Braun", -- [2]
+					114242, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Houndmaster Braun", -- [5]
+				}, -- [1]
+				{
+					19.17900000000009, -- [1]
+					"Houndmaster Braun", -- [2]
+					114242, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Houndmaster Braun", -- [5]
+				}, -- [2]
+				{
+					25.33800000000019, -- [1]
+					"Houndmaster Braun", -- [2]
+					114242, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Houndmaster Braun", -- [5]
+				}, -- [3]
+			},
 			[114259] = {
 				{
 					7.136000000000422, -- [1]
@@ -20641,29 +20664,6 @@ DetailsTimeLineDB = {
 					114259, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [4]
-			},
-			[114242] = {
-				{
-					13.30400000000009, -- [1]
-					"Houndmaster Braun", -- [2]
-					114242, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Houndmaster Braun", -- [5]
-				}, -- [1]
-				{
-					19.17900000000009, -- [1]
-					"Houndmaster Braun", -- [2]
-					114242, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Houndmaster Braun", -- [5]
-				}, -- [2]
-				{
-					25.33800000000019, -- [1]
-					"Houndmaster Braun", -- [2]
-					114242, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Houndmaster Braun", -- [5]
-				}, -- [3]
 			},
 		}, -- [49]
 		{
@@ -21731,45 +21731,63 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[86814] = {
+			[15248] = {
 				{
-					15.38199999999961, -- [1]
-					"Riverpaw Basher", -- [2]
-					86814, -- [3]
+					7.689000000000306, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [1]
 				{
-					30.65699999999924, -- [1]
-					"Riverpaw Basher", -- [2]
-					86814, -- [3]
+					11.89099999999962, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [2]
 				{
-					45.91500000000087, -- [1]
-					"Riverpaw Basher", -- [2]
-					86814, -- [3]
+					16.08400000000074, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [3]
-			},
-			[86736] = {
 				{
-					47.8760000000002, -- [1]
-					"Hogger", -- [2]
-					86736, -- [3]
+					18.18399999999929, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-					"Hogger", -- [5]
-				}, -- [1]
-			},
-			[86620] = {
+					"Arkannalla", -- [5]
+				}, -- [4]
 				{
-					43.66899999999987, -- [1]
-					"Hogger", -- [2]
-					86620, -- [3]
+					28.82200000000012, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
+					"Arkannalla", -- [5]
+				}, -- [5]
+				{
+					33.02700000000004, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [6]
+				{
+					37.23400000000038, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [7]
+				{
+					39.33599999999933, -- [1]
+					"Riverpaw Looter", -- [2]
+					15248, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [8]
 			},
 			[14516] = {
 				{
@@ -21878,63 +21896,45 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [15]
 			},
-			[15248] = {
+			[86620] = {
 				{
-					7.689000000000306, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
+					43.66899999999987, -- [1]
+					"Hogger", -- [2]
+					86620, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+			},
+			[86736] = {
+				{
+					47.8760000000002, -- [1]
+					"Hogger", -- [2]
+					86736, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Hogger", -- [5]
+				}, -- [1]
+			},
+			[86814] = {
+				{
+					15.38199999999961, -- [1]
+					"Riverpaw Basher", -- [2]
+					86814, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [1]
 				{
-					11.89099999999962, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
+					30.65699999999924, -- [1]
+					"Riverpaw Basher", -- [2]
+					86814, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [2]
 				{
-					16.08400000000074, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
+					45.91500000000087, -- [1]
+					"Riverpaw Basher", -- [2]
+					86814, -- [3]
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [3]
-				{
-					18.18399999999929, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [4]
-				{
-					28.82200000000012, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [5]
-				{
-					33.02700000000004, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
-				{
-					37.23400000000038, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [7]
-				{
-					39.33599999999933, -- [1]
-					"Riverpaw Looter", -- [2]
-					15248, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [8]
 			},
 		}, -- [54]
 		{
@@ -22043,83 +22043,6 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [4]
 			},
-			[86814] = {
-				{
-					15.1239999999998, -- [1]
-					"Riverpaw Basher", -- [2]
-					86814, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-				{
-					30.9380000000001, -- [1]
-					"Riverpaw Basher", -- [2]
-					86814, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [2]
-			},
-			[86736] = {
-				{
-					75.17900000000009, -- [1]
-					"Hogger", -- [2]
-					86736, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Hogger", -- [5]
-				}, -- [1]
-			},
-			[86620] = {
-				{
-					41.72800000000007, -- [1]
-					"Hogger", -- [2]
-					86620, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-			},
-			[14516] = {
-				{
-					5.327000000000226, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
-				{
-					7.278000000000247, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [2]
-				{
-					13.57600000000002, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [3]
-				{
-					13.71799999999985, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [4]
-				{
-					22.11899999999969, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [5]
-				{
-					28.42299999999977, -- [1]
-					"Riverpaw Slayer", -- [2]
-					14516, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [6]
-			},
 			[15248] = {
 				{
 					6.725999999999658, -- [1]
@@ -22170,6 +22093,83 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [7]
+			},
+			[14516] = {
+				{
+					5.327000000000226, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					7.278000000000247, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
+				{
+					13.57600000000002, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [3]
+				{
+					13.71799999999985, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [4]
+				{
+					22.11899999999969, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [5]
+				{
+					28.42299999999977, -- [1]
+					"Riverpaw Slayer", -- [2]
+					14516, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [6]
+			},
+			[86620] = {
+				{
+					41.72800000000007, -- [1]
+					"Hogger", -- [2]
+					86620, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+			},
+			[86736] = {
+				{
+					75.17900000000009, -- [1]
+					"Hogger", -- [2]
+					86736, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Hogger", -- [5]
+				}, -- [1]
+			},
+			[86814] = {
+				{
+					15.1239999999998, -- [1]
+					"Riverpaw Basher", -- [2]
+					86814, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+				{
+					30.9380000000001, -- [1]
+					"Riverpaw Basher", -- [2]
+					86814, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [2]
 			},
 		}, -- [57]
 		{
@@ -22328,20 +22328,6 @@ DetailsTimeLineDB = {
 					"Arkannalla", -- [5]
 				}, -- [2]
 			},
-			[15744] = {
-				{
-					27.72499999999945, -- [1]
-					"Searing Destroyer", -- [2]
-					15744, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [1]
-				{
-					41.98799999999937, -- [1]
-					"Searing Destroyer", -- [2]
-					15744, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-				}, -- [2]
-			},
 			[56646] = {
 				{
 					14.42099999999937, -- [1]
@@ -22364,6 +22350,20 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Enraged Fire Elemental", -- [5]
 				}, -- [3]
+			},
+			[15744] = {
+				{
+					27.72499999999945, -- [1]
+					"Searing Destroyer", -- [2]
+					15744, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [1]
+				{
+					41.98799999999937, -- [1]
+					"Searing Destroyer", -- [2]
+					15744, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+				}, -- [2]
 			},
 			[86771] = {
 				{
@@ -23461,6 +23461,15 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 				}, -- [30]
 			},
+			[93914] = {
+				{
+					32.60099999999966, -- [1]
+					"Razorclaw the Butcher", -- [2]
+					93914, -- [3]
+					"SPELL_CAST_SUCCESS", -- [4]
+					"Arkannalla", -- [5]
+				}, -- [1]
+			},
 			[93928] = {
 				{
 					33.30699999999979, -- [1]
@@ -23483,15 +23492,6 @@ DetailsTimeLineDB = {
 					"SPELL_CAST_SUCCESS", -- [4]
 					"Arkannalla", -- [5]
 				}, -- [3]
-			},
-			[93914] = {
-				{
-					32.60099999999966, -- [1]
-					"Razorclaw the Butcher", -- [2]
-					93914, -- [3]
-					"SPELL_CAST_SUCCESS", -- [4]
-					"Arkannalla", -- [5]
-				}, -- [1]
 			},
 		}, -- [62]
 		{
@@ -24307,22 +24307,13 @@ DetailsTimeLineDB = {
 		}, -- [63]
 	},
 	["useicons"] = true,
-	["cooldowns_timeline"] = {
-		{
-		}, -- [1]
-		{
-		}, -- [2]
-		{
-		}, -- [3]
-		{
-		}, -- [4]
-	},
 	["backdrop_color"] = {
 		0, -- [1]
 		0, -- [2]
 		0, -- [3]
 		0.4, -- [4]
 	},
+	["window_scale"] = 1,
 	["deaths_data"] = {
 		{
 		}, -- [1]
@@ -24343,7 +24334,16 @@ DetailsTimeLineDB = {
 		{
 		}, -- [4]
 	},
-	["window_scale"] = 1,
+	["cooldowns_timeline"] = {
+		{
+		}, -- [1]
+		{
+		}, -- [2]
+		{
+		}, -- [3]
+		{
+		}, -- [4]
+	},
 	["BossSpellCast"] = {
 		{
 			["Gordok Brute"] = {
