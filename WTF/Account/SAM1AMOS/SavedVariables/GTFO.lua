@@ -7,9 +7,9 @@ GTFOData = {
 		1, -- [4]
 	},
 	["DataCode"] = "4",
-	["Active"] = 1,
+	["Volume"] = 3,
 	["IgnoreOptions"] = {
 	},
+	["Active"] = 1,
 	["TrivialDamagePercent"] = 2,
-	["Volume"] = 3,
 }

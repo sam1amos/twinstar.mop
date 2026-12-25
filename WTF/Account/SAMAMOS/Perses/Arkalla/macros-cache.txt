@@ -1,0 +1,72 @@
+VER 3 0100000000000005 "Avenger's Shield" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/startattack
+/cast Avenger's Shield
+END
+VER 3 010000000000000C "Blessing of Prot" "INV_MISC_QUESTIONMARK"
+#showtooltip Blessing of Protection
+/stopcasting
+/cancelaura Blessing of Protection
+/cast Blessing of Protection
+END
+VER 3 010000000000001E "Consecration" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/startattack
+/cast Consecration
+END
+VER 3 010000000000000B "Divine Shield" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/stopcasting
+/cast [mod:shift] Blessing of Protection; Divine Shield
+END
+VER 3 0100000000000012 "Divine Steed" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:alt] Blessing of Spellwarding; [mod:shift] Blessing of Freedom; Divine Steed
+END
+VER 3 0100000000000013 "Flash/Sacrifice" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:shift] Blessing of Sacrifice; Flash of Light
+END
+VER 3 0100000000000003 "Glory/Defend/Lay" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:alt] Lay on Hands; [mod:shift] Ardent Defender; Word of Glory
+/cast [mod:shift] Vexie's Pit Whistle
+END
+VER 3 0100000000000001 "Hammer Righteous" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/startattack
+/cast Hammer of the Righteous
+#/cast Blessed Hammer
+END
+VER 3 010000000000001D "HoJustice" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/startattack
+/cast Hammer of Justice
+END
+VER 3 010000000000000F "Interrupt" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:shift] Arcane Torrent; Rebuke
+END
+VER 3 0100000000000002 "Judgment/Hammer" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/startattack
+/cast [mod:alt]Holy Wrath;[mod:shift] Hammer of Wrath; Judgment
+#/cast [mod:shift]Holy Wrath;Judgment
+END
+VER 3 0100000000000020 "Seals" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:alt]Seal of Insight;[mod:shift]Seal of Truth;Blessing of Kings
+END
+VER 3 0100000000000015 "SoR" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast Shield of the Righteous
+END
+VER 3 0100000000000017 "Taunt" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast Reckoning
+END
+VER 3 0100000000000004 "Wrath / Kings" "INV_MISC_QUESTIONMARK"
+#showtooltip
+/cast [mod:shift] Guardian of Ancient Kings; Avenging Wrath
+/cast [mod:shift] Healthstone
+END

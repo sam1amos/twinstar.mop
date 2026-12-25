@@ -1,0 +1,9 @@
+VER 3 0000000000000002 "Decursive" "INV_MISC_QUESTIONMARK"
+/script DecursiveRootTable.Dcr:Println('No spell available')
+END
+VER 3 0000000000000001 "FishingBuddy" "INV_Fishingpole_02"
+#showtooltip Fishing
+/fb fishing start
+/stopcasting
+/cast Fishing
+END

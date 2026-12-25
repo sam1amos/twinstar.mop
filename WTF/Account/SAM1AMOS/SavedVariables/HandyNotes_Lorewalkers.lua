@@ -1,10 +1,10 @@
 
 HandyNotes_LorewalkersDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["profiles"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 		},
 	},
 }

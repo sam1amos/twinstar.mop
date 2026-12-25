@@ -12,12 +12,12 @@ FishingBuddy_Info = {
 	["FishingHoles"] = {
 	},
 	["Version"] = 10002,
-	["SubZones"] = {
-	},
+	["FishInfo2"] = 0,
 	["ZoneIndex"] = {
 	},
 	["ImppDBLoaded"] = 0,
 	["Fishies"] = {
 	},
-	["FishInfo2"] = 0,
+	["SubZones"] = {
+	},
 }

@@ -1,7 +1,7 @@
 
 MBFDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {

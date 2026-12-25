@@ -1,7 +1,7 @@
 
 TomTomDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {
@@ -11,10 +11,10 @@ TomTomDB = {
 TomTomWaypoints = nil
 TomTomWaypointsMF = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["profiles"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 		},
 	},
 }

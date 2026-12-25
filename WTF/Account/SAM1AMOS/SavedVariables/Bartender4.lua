@@ -6,25 +6,24 @@ Bartender4DB = {
 				["Default"] = {
 					["actionbars"] = {
 						{
-							["padding"] = 0,
 							["version"] = 3,
 							["position"] = {
 								["y"] = 38,
 								["x"] = -3.999996900558472,
 								["point"] = "BOTTOMLEFT",
 							},
+							["padding"] = 0,
 						}, -- [1]
 						{
-							["padding"] = 0,
 							["version"] = 3,
 							["position"] = {
 								["y"] = 76,
 								["x"] = -3.999996900558472,
 								["point"] = "BOTTOMLEFT",
 							},
+							["padding"] = 0,
 						}, -- [2]
 						{
-							["padding"] = 0,
 							["version"] = 3,
 							["position"] = {
 								["y"] = 64,
@@ -32,9 +31,9 @@ Bartender4DB = {
 								["point"] = "BOTTOM",
 								["scale"] = 1.25,
 							},
+							["padding"] = 0,
 						}, -- [3]
 						{
-							["padding"] = 0,
 							["rows"] = 12,
 							["version"] = 3,
 							["position"] = {
@@ -43,9 +42,9 @@ Bartender4DB = {
 								["point"] = "RIGHT",
 								["scale"] = 0.75,
 							},
+							["padding"] = 0,
 						}, -- [4]
 						{
-							["padding"] = 0,
 							["rows"] = 12,
 							["version"] = 3,
 							["position"] = {
@@ -54,9 +53,9 @@ Bartender4DB = {
 								["point"] = "TOPRIGHT",
 								["scale"] = 0.75,
 							},
+							["padding"] = 0,
 						}, -- [5]
 						{
-							["padding"] = 0,
 							["version"] = 3,
 							["position"] = {
 								["y"] = 4,
@@ -64,6 +63,7 @@ Bartender4DB = {
 								["point"] = "TOP",
 								["scale"] = 1.25,
 							},
+							["padding"] = 0,
 						}, -- [6]
 						{
 						}, -- [7]
@@ -145,18 +145,6 @@ Bartender4DB = {
 				},
 			},
 		},
-		["StanceBar"] = {
-			["profiles"] = {
-				["Default"] = {
-					["position"] = {
-						["y"] = 114.9045181274414,
-						["x"] = -29.24990844726563,
-						["point"] = "BOTTOM",
-					},
-					["version"] = 3,
-				},
-			},
-		},
 		["Vehicle"] = {
 			["profiles"] = {
 				["Default"] = {
@@ -166,6 +154,18 @@ Bartender4DB = {
 						["x"] = 99.5,
 						["point"] = "CENTER",
 					},
+				},
+			},
+		},
+		["StanceBar"] = {
+			["profiles"] = {
+				["Default"] = {
+					["position"] = {
+						["y"] = 114.9045181274414,
+						["x"] = -29.24990844726563,
+						["point"] = "BOTTOM",
+					},
+					["version"] = 3,
 				},
 			},
 		},
@@ -197,7 +197,7 @@ Bartender4DB = {
 		},
 	},
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {

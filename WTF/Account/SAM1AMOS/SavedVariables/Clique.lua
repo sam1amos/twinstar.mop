@@ -2,21 +2,21 @@
 CliqueDB = nil
 CliqueDB3 = {
 	["char"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 			["alerthidden"] = true,
 		},
 	},
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["profiles"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 			["bindings"] = {
 				{
-					["type"] = "target",
 					["sets"] = {
 						["default"] = true,
 					},
+					["type"] = "target",
 					["key"] = "BUTTON1",
 					["unit"] = "mouseover",
 				}, -- [1]

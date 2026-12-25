@@ -1,19 +1,19 @@
 
 HandyNotesDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["profiles"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 		},
 	},
 }
 HandyNotes_HandyNotesDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["profiles"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 		},
 	},
 }

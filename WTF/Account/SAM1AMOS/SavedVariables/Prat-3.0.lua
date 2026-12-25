@@ -22,9 +22,9 @@ Prat3DB = {
 				["Default"] = {
 					["colors"] = {
 						["crbb1"] = {
-							["r"] = 1,
-							["g"] = 0.7529412508010864,
 							["b"] = 0.7529412508010864,
+							["g"] = 0.7529412508010864,
+							["r"] = 1,
 						},
 					},
 				},
@@ -52,7 +52,7 @@ Prat3DB = {
 		},
 		["Prat_Alias"] = {
 		},
-		["Prat_ChannelNames"] = {
+		["Prat_UrlCopy"] = {
 		},
 		["Prat_Sounds"] = {
 		},
@@ -70,13 +70,13 @@ Prat3DB = {
 				},
 			},
 		},
-		["Prat_ChatLog"] = {
+		["Prat_Timestamps"] = {
 		},
 		["Prat_PopupMessage"] = {
 		},
 		["Prat_CopyChat"] = {
 		},
-		["Prat_Timestamps"] = {
+		["Prat_ChatLog"] = {
 		},
 		["Prat_Search"] = {
 		},
@@ -85,29 +85,29 @@ Prat3DB = {
 				["Default"] = {
 					["showBnet"] = false,
 					["showButtons"] = false,
-					["showminimize"] = false,
 					["showMenu"] = false,
+					["showminimize"] = false,
 				},
 			},
 		},
 		["Prat_ServerNames"] = {
 		},
-		["Prat_UrlCopy"] = {
+		["Prat_ChannelNames"] = {
 		},
 	},
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {
 			["modules"] = {
-				["Alias"] = 2,
+				["ChatLog"] = 2,
 				["AltNames"] = 2,
 				["Sounds"] = 2,
 				["Paragraph"] = 2,
 				["KeyBindings"] = 2,
 				["PopupMessage"] = 2,
-				["ChatLog"] = 2,
+				["Alias"] = 2,
 			},
 		},
 	},

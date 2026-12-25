@@ -1,8 +1,5 @@
 
 SexyMap2DB = {
-	["Arkannalla-Stormstout"] = "global",
-	["presets"] = {
-	},
 	["global"] = {
 		["ping"] = {
 			["showPing"] = true,
@@ -26,45 +23,45 @@ SexyMap2DB = {
 				["MinimapZoomIn"] = "never",
 				["MiniMapMailFrame"] = "always",
 				["QueueStatusMinimapButton"] = "always",
-				["TimeManagerClockButton"] = "always",
-				["MinimapZoneTextButton"] = "always",
-				["MinimapZoomOut"] = "never",
 				["MiniMapWorldMapButton"] = "never",
+				["MinimapZoomOut"] = "never",
+				["MinimapZoneTextButton"] = "always",
+				["TimeManagerClockButton"] = "always",
 			},
 			["dragPositions"] = {
 				["MiniMapTracking"] = 170,
 				["MiniMapMailFrame"] = 185,
-				["LibDBIcon10_MBF"] = 215,
 				["LibDBIcon10_Bartender4"] = 207,
+				["LibDBIcon10_MBF"] = 215,
 			},
 			["controlVisibility"] = true,
 		},
 		["hudmap"] = {
 			["scale"] = 1.4,
-			["textColor"] = {
-				["a"] = 1,
-				["b"] = 0.5,
-				["g"] = 1,
-				["r"] = 0.5,
+			["hudColor"] = {
 			},
 			["alpha"] = 0.7,
-			["hudColor"] = {
+			["textColor"] = {
+				["a"] = 1,
+				["r"] = 0.5,
+				["g"] = 1,
+				["b"] = 0.5,
 			},
 		},
 		["zonetext"] = {
 			["bgColor"] = {
 				["a"] = 1,
-				["b"] = 0,
-				["g"] = 0,
 				["r"] = 0,
+				["g"] = 0,
+				["b"] = 0,
 			},
 			["fontColor"] = {
 			},
 			["borderColor"] = {
 				["a"] = 1,
-				["b"] = 0,
-				["g"] = 0,
 				["r"] = 0,
+				["g"] = 0,
+				["b"] = 0,
 			},
 			["xOffset"] = 0,
 			["yOffset"] = 0,
@@ -72,17 +69,17 @@ SexyMap2DB = {
 		["clock"] = {
 			["bgColor"] = {
 				["a"] = 1,
-				["b"] = 0,
-				["g"] = 0,
 				["r"] = 0,
+				["g"] = 0,
+				["b"] = 0,
 			},
 			["fontColor"] = {
 			},
 			["borderColor"] = {
 				["a"] = 1,
-				["b"] = 0,
-				["g"] = 0,
 				["r"] = 0,
+				["g"] = 0,
+				["b"] = 0,
 			},
 			["xOffset"] = -47,
 			["yOffset"] = 1,
@@ -113,19 +110,6 @@ SexyMap2DB = {
 			},
 			["hideBlizzard"] = true,
 		},
-		["core"] = {
-			["clamp"] = true,
-			["point"] = "TOPRIGHT",
-			["scale"] = 1.4,
-			["autoZoom"] = 5,
-			["northTag"] = true,
-			["y"] = -21,
-			["x"] = -5,
-			["lock"] = true,
-			["relpoint"] = "TOPRIGHT",
-			["shape"] = "Interface\\BUTTONS\\WHITE8X8",
-			["rightClickToConfig"] = false,
-		},
 		["movers"] = {
 			["enabled"] = true,
 			["framePositions"] = {
@@ -144,5 +128,21 @@ SexyMap2DB = {
 			},
 			["lock"] = true,
 		},
+		["core"] = {
+			["clamp"] = true,
+			["point"] = "TOPRIGHT",
+			["scale"] = 1.4,
+			["autoZoom"] = 5,
+			["northTag"] = true,
+			["y"] = -21,
+			["x"] = -5,
+			["lock"] = true,
+			["relpoint"] = "TOPRIGHT",
+			["shape"] = "Interface\\BUTTONS\\WHITE8X8",
+			["rightClickToConfig"] = false,
+		},
+	},
+	["Arkannalla-Perses"] = "global",
+	["presets"] = {
 	},
 }

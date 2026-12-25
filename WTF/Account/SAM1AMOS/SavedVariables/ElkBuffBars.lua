@@ -1,35 +1,19 @@
 
 ElkBuffBarsDB = {
-	["account"] = {
-		["maxcharges"] = {
-			["TENCH"] = {
-			},
-			["DEBUFF"] = {
-			},
-			["BUFF"] = {
-			},
-		},
-		["maxtimes"] = {
-			["TENCH"] = {
-			},
-			["DEBUFF"] = {
-			},
-			["BUFF"] = {
-			},
-		},
-		["build"] = "18414",
-	},
 	["profiles"] = {
 		["Default"] = {
+			["detachedTooltip"] = {
+				["fontSizePercent"] = 1,
+			},
 			["bargroups"] = {
 				{
-					["anchorshown"] = false,
-					["anchortext"] = "BUFFS",
+					["sorting"] = "timeleft",
+					["id"] = 1,
 					["scale"] = 1,
 					["barspacing"] = 0,
 					["alpha"] = 1,
-					["configmode"] = false,
 					["y"] = 1074.5,
+					["anchortext"] = "BUFFS",
 					["x"] = 1430.000244140625,
 					["growup"] = false,
 					["filter"] = {
@@ -67,14 +51,41 @@ ElkBuffBarsDB = {
 						},
 						["textTLfont"] = "Friz Quadrata TT",
 						["iconcountfont"] = "Arial Narrow",
-						["timeformat"] = "CONDENSED",
+						["height"] = 20,
 						["textTRfontsize"] = 14,
 						["iconcountanchor"] = "CENTER",
-						["timelessfull"] = false,
 						["textBRcolor"] = {
 							1, -- [1]
 							1, -- [2]
 							1, -- [3]
+						},
+						["timelessfull"] = false,
+						["spark"] = false,
+						["barright"] = false,
+						["textTLfontsize"] = 14,
+						["bartexture"] = "Otravi",
+						["iconcountfontsize"] = 14,
+						["iconcountcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
+						["textBLfont"] = "Friz Quadrata TT",
+						["width"] = 250,
+						["debufftypecolor"] = true,
+						["textBLfontsize"] = 14,
+						["barbgcolor"] = {
+							0, -- [1]
+							0.5, -- [2]
+							1, -- [3]
+							0.3, -- [4]
+						},
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
 						},
 						["barcolor"] = {
 							0.3, -- [1]
@@ -82,44 +93,17 @@ ElkBuffBarsDB = {
 							1, -- [3]
 							0.8, -- [4]
 						},
-						["textTLfontsize"] = 14,
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["bartexture"] = "Otravi",
-						["barbgcolor"] = {
-							0, -- [1]
-							0.5, -- [2]
-							1, -- [3]
-							0.3, -- [4]
-						},
-						["iconcountcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["debufftypecolor"] = true,
-						["width"] = 250,
-						["textBLfont"] = "Friz Quadrata TT",
-						["textBLfontsize"] = 14,
-						["iconcountfontsize"] = 14,
-						["barright"] = false,
-						["spark"] = false,
 						["padding"] = 1,
 						["textBLalign"] = "LEFT",
-						["height"] = 20,
+						["timeformat"] = "CONDENSED",
 					},
-					["id"] = 1,
-					["sorting"] = "timeleft",
+					["configmode"] = false,
+					["anchorshown"] = false,
 				}, -- [1]
 				{
-					["anchorshown"] = false,
-					["scale"] = 1,
+					["sorting"] = "timeleft",
 					["id"] = 2,
+					["scale"] = 1,
 					["barspacing"] = 0,
 					["alpha"] = 1,
 					["stickto"] = 1,
@@ -161,14 +145,41 @@ ElkBuffBarsDB = {
 						},
 						["textTLfont"] = "Friz Quadrata TT",
 						["iconcountfont"] = "Arial Narrow",
-						["timeformat"] = "CONDENSED",
+						["height"] = 20,
 						["textTRfontsize"] = 14,
 						["iconcountanchor"] = "CENTER",
-						["timelessfull"] = false,
 						["textBRcolor"] = {
 							1, -- [1]
 							1, -- [2]
 							1, -- [3]
+						},
+						["timelessfull"] = false,
+						["spark"] = false,
+						["barright"] = false,
+						["textTLfontsize"] = 14,
+						["bartexture"] = "Otravi",
+						["iconcountfontsize"] = 14,
+						["iconcountcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
+						["textBLfont"] = "Friz Quadrata TT",
+						["width"] = 250,
+						["debufftypecolor"] = true,
+						["textBLfontsize"] = 14,
+						["barbgcolor"] = {
+							1, -- [1]
+							0, -- [2]
+							0, -- [3]
+							0.3, -- [4]
+						},
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
 						},
 						["barcolor"] = {
 							1, -- [1]
@@ -176,44 +187,17 @@ ElkBuffBarsDB = {
 							0, -- [3]
 							0.8, -- [4]
 						},
-						["textTLfontsize"] = 14,
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["bartexture"] = "Otravi",
-						["barbgcolor"] = {
-							1, -- [1]
-							0, -- [2]
-							0, -- [3]
-							0.3, -- [4]
-						},
-						["iconcountcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["debufftypecolor"] = true,
-						["width"] = 250,
-						["textBLfont"] = "Friz Quadrata TT",
-						["textBLfontsize"] = 14,
-						["iconcountfontsize"] = 14,
-						["barright"] = false,
-						["spark"] = false,
 						["padding"] = 1,
 						["textBLalign"] = "LEFT",
-						["height"] = 20,
+						["timeformat"] = "CONDENSED",
 					},
 					["stickside"] = "",
-					["sorting"] = "timeleft",
+					["anchorshown"] = false,
 				}, -- [2]
 				{
-					["anchorshown"] = false,
-					["scale"] = 1,
+					["sorting"] = "timeleft",
 					["id"] = 3,
+					["scale"] = 1,
 					["barspacing"] = 0,
 					["alpha"] = 1,
 					["stickto"] = 2,
@@ -255,14 +239,41 @@ ElkBuffBarsDB = {
 						},
 						["textTLfont"] = "Friz Quadrata TT",
 						["iconcountfont"] = "Arial Narrow",
-						["timeformat"] = "CONDENSED",
+						["height"] = 20,
 						["textTRfontsize"] = 14,
 						["iconcountanchor"] = "CENTER",
-						["timelessfull"] = false,
 						["textBRcolor"] = {
 							1, -- [1]
 							1, -- [2]
 							1, -- [3]
+						},
+						["timelessfull"] = false,
+						["spark"] = false,
+						["barright"] = false,
+						["textTLfontsize"] = 14,
+						["bartexture"] = "Otravi",
+						["iconcountfontsize"] = 14,
+						["iconcountcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
+						},
+						["textBLfont"] = "Friz Quadrata TT",
+						["width"] = 250,
+						["debufftypecolor"] = true,
+						["textBLfontsize"] = 14,
+						["barbgcolor"] = {
+							0.5, -- [1]
+							0, -- [2]
+							0.5, -- [3]
+							0.3, -- [4]
+						},
+						["textTRcolor"] = {
+							1, -- [1]
+							1, -- [2]
+							1, -- [3]
+							1, -- [4]
 						},
 						["barcolor"] = {
 							0.5, -- [1]
@@ -270,44 +281,33 @@ ElkBuffBarsDB = {
 							0.5, -- [3]
 							0.8, -- [4]
 						},
-						["textTLfontsize"] = 14,
-						["textTRcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["bartexture"] = "Otravi",
-						["barbgcolor"] = {
-							0.5, -- [1]
-							0, -- [2]
-							0.5, -- [3]
-							0.3, -- [4]
-						},
-						["iconcountcolor"] = {
-							1, -- [1]
-							1, -- [2]
-							1, -- [3]
-							1, -- [4]
-						},
-						["debufftypecolor"] = true,
-						["width"] = 250,
-						["textBLfont"] = "Friz Quadrata TT",
-						["textBLfontsize"] = 14,
-						["iconcountfontsize"] = 14,
-						["barright"] = false,
-						["spark"] = false,
 						["padding"] = 1,
 						["textBLalign"] = "LEFT",
-						["height"] = 20,
+						["timeformat"] = "CONDENSED",
 					},
 					["stickside"] = "",
-					["sorting"] = "timeleft",
+					["anchorshown"] = false,
 				}, -- [3]
 			},
-			["detachedTooltip"] = {
-				["fontSizePercent"] = 1,
+		},
+	},
+	["account"] = {
+		["maxcharges"] = {
+			["TENCH"] = {
+			},
+			["DEBUFF"] = {
+			},
+			["BUFF"] = {
 			},
 		},
+		["maxtimes"] = {
+			["TENCH"] = {
+			},
+			["DEBUFF"] = {
+			},
+			["BUFF"] = {
+			},
+		},
+		["build"] = "18414",
 	},
 }

@@ -9,16 +9,14 @@ XLootADB = {
 						["x"] = 1349.001098632813,
 					},
 					["roll_anchor"] = {
-						["y"] = 545.8333129882813,
 						["x"] = 972.5005493164063,
 						["scale"] = 1.2,
+						["y"] = 545.8333129882813,
 					},
 				},
 			},
 		},
 		["Frame"] = {
-		},
-		["Master"] = {
 		},
 		["Monitor"] = {
 			["profiles"] = {
@@ -30,9 +28,11 @@ XLootADB = {
 				},
 			},
 		},
+		["Master"] = {
+		},
 	},
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {

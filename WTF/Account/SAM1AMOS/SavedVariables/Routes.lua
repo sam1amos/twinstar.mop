@@ -1,7 +1,7 @@
 
 RoutesDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["global"] = {
 		["routes"] = {
@@ -244,8 +244,8 @@ RoutesDB = {
 					},
 					["selection"] = {
 						["Copper Vein"] = "Copper Vein",
-						["Tin Vein"] = "Tin Vein",
 						["Silver Vein"] = "Silver Vein",
+						["Tin Vein"] = "Tin Vein",
 					},
 					["length"] = 20840.64854811457,
 					["db_type"] = {

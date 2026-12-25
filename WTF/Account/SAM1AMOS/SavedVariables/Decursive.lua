@@ -1,7 +1,10 @@
 
 DecursiveDB = {
-	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+	["global"] = {
+		["LastVersionAnnounce"] = 1798172376,
+		["NewerVersionName"] = "2.7.3.2",
+		["NewerVersionAlert"] = 1798058475,
+		["NewerVersionDetected"] = 1402333347,
 	},
 	["class"] = {
 		["PALADIN"] = {
@@ -10,24 +13,21 @@ DecursiveDB = {
 				-15, -- [2]
 				nil, -- [3]
 				-14, -- [4]
-				[8] = 1,
-				[16] = 2,
+				[8] = -11,
+				[16] = -12,
 				[32] = -16,
 			},
 		},
 	},
-	["global"] = {
-		["NewerVersionAlert"] = 1798058475,
-		["NewerVersionDetected"] = 1402333347,
-		["LastVersionAnnounce"] = 1798172376,
-		["NewerVersionName"] = "2.7.3.2",
+	["profileKeys"] = {
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {
 			["DebuffsFrameContainer_y"] = 283,
-			["DebuffsFrameContainer_x"] = 430,
 			["MainBarX"] = 683,
 			["MainBarY"] = -96,
+			["DebuffsFrameContainer_x"] = 430,
 		},
 	},
 }

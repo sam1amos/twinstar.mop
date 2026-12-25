@@ -273,7 +273,7 @@ NxData = {
 		},
 	},
 	["Characters"] = {
-		["Stormstout.Arkannalla"] = {
+		["Perses.Arkannalla"] = {
 			["XPMax"] = 5400,
 			["QHAskedGet"] = true,
 			["NXLoggedOnNum"] = 1,
@@ -586,7 +586,7 @@ NxData = {
 	},
 	["NXSocial"] = {
 		["Version"] = 0.2,
-		["Stormstout"] = {
+		["Perses"] = {
 			["PkAct"] = {
 			},
 			["Pal"] = {
@@ -634,7 +634,7 @@ NxData = {
 	},
 	["NXWare"] = {
 		["Version"] = 0.15,
-		["Stormstout"] = {
+		["Perses"] = {
 			["MoP Progress"] = {
 			},
 		},

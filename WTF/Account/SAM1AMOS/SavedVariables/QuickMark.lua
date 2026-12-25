@@ -1,10 +1,10 @@
 
 QuickMarkDB = {
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Arkannalla - Stormstout",
+		["Arkannalla - Perses"] = "Arkannalla - Perses",
 	},
 	["char"] = {
-		["Arkannalla - Stormstout"] = {
+		["Arkannalla - Perses"] = {
 			["edge_file"] = "Interface\\Tooltips\\UI-Tooltip-Border",
 			["point"] = "BOTTOM",
 			["scale"] = 1,

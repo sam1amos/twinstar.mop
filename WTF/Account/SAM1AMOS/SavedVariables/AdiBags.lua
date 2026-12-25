@@ -19,23 +19,23 @@ AdiBagsDB = {
 		},
 		["AdiBags_TooltipInfo"] = {
 		},
-		["MoneyFrame"] = {
-		},
-		["TidyBags"] = {
-		},
-		["DataSource"] = {
-		},
-		["CurrencyFrame"] = {
-		},
-		["ItemSets"] = {
+		["Equipment"] = {
 		},
 		["Junk"] = {
 		},
-		["Equipment"] = {
+		["ItemSets"] = {
+		},
+		["CurrencyFrame"] = {
+		},
+		["DataSource"] = {
+		},
+		["TidyBags"] = {
+		},
+		["MoneyFrame"] = {
 		},
 	},
 	["profileKeys"] = {
-		["Arkannalla - Stormstout"] = "Default",
+		["Arkannalla - Perses"] = "Default",
 	},
 	["profiles"] = {
 		["Default"] = {

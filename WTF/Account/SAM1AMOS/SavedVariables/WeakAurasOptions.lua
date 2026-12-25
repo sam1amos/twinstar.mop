@@ -8146,7 +8146,7 @@ WeakAurasOptionsSaved = {
 		["Conjure Toasty Fire"] = {
 			["spells"] = "62823=Interface\\Icons\\Inv_Misc_SummerFest_BrazierOrange",
 		},
-		["Auntie Stormstout Cosmetic"] = {
+		["Auntie Perses Cosmetic"] = {
 			["spells"] = "115618=Interface\\Icons\\Spell_Arcane_PortalDarnassus",
 		},
 		["Elixir of Demonslaying"] = {
@@ -54829,7 +54829,7 @@ WeakAurasOptionsSaved = {
 		["Murkalot"] = {
 			["spells"] = "149792=Interface\\Icons\\inv_mace_1h_pandung_c_01",
 		},
-		["Stormstout Fu"] = {
+		["Perses Fu"] = {
 			["spells"] = "110653=Interface\\Icons\\pandarenracial_bouncy",
 		},
 		["Alterac Valley Victory"] = {
@@ -61433,7 +61433,7 @@ WeakAurasOptionsSaved = {
 		["Charged Arcane Shot"] = {
 			["spells"] = "36608=Interface\\Icons\\Ability_Hunter_AimedShot,38808=Interface\\Icons\\Ability_Hunter_AimedShot",
 		},
-		["Drink Stormstout Brew"] = {
+		["Drink Perses Brew"] = {
 			["spells"] = "148996=Interface\\Icons\\INV_DRINK_14",
 		},
 		["Zul'Farrak"] = {
@@ -64262,8 +64262,8 @@ WeakAurasOptionsSaved = {
 		["Gate of the Setting Sun Challenger"] = {
 			["achievements"] = "6894=Interface\\Icons\\achievement_challengemode_gateofthesettingsun_hourglass",
 		},
-		["Stormstout Brewery Challenger"] = {
-			["achievements"] = "6888=Interface\\Icons\\achievement_challengemode_stormstoutbrewery_hourglass",
+		["Perses Brewery Challenger"] = {
+			["achievements"] = "6888=Interface\\Icons\\achievement_challengemode_Persesbrewery_hourglass",
 		},
 		["Summon Lotus Completion Controller"] = {
 			["spells"] = "103659=Interface\\Icons\\INV_Misc_Bomb_05",
@@ -87542,7 +87542,7 @@ WeakAurasOptionsSaved = {
 		["Open Bag of Tiger Gourami"] = {
 			["spells"] = "127098=Interface\\Icons\\INV_Misc_Shell_02",
 		},
-		["Stormstout"] = {
+		["Perses"] = {
 			["spells"] = "5020=Interface\\Icons\\INV_Drink_13",
 		},
 		["Wrack Soul"] = {
@@ -99958,7 +99958,7 @@ WeakAurasOptionsSaved = {
 		["Adds State Visual"] = {
 			["spells"] = "74289=Interface\\Icons\\Spell_Frost_Wisp",
 		},
-		["Stormstout Brewery"] = {
+		["Perses Brewery"] = {
 			["achievements"] = "6457=Interface\\Icons\\achievement_brewery",
 		},
 		["Let's Do Lunch: Thunder Bluff"] = {

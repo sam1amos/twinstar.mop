@@ -1,0 +1,6 @@
+VER 3 0000000000000002 "Follow" "Ability_Kick"
+/follow
+END
+VER 3 0000000000000001 "Target" "Ability_Hunter_SniperShot"
+/tar Arkalla
+END
