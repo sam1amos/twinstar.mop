@@ -1,0 +1,39 @@
+@echo off
+
+@REM Create a Timestamp.
+SET HOUR=%TIME:~0,2%
+SET TIMESTAMP=%DATE:~0,4%-%DATE:~5,2%-%DATE:~8,2%_%HOUR: =0%.%TIME:~3,2%.%TIME:~6,2%
+
+@REM Set Paths.
+SET ZIP="D:\Program Files\7-Zip\7z.exe"
+
+@REM Set WOW Paths.
+@REM Set TWINSTAR.MOP Paths.
+SET TWINSTAR.MOP="C:\Program Files (x86)\TwinStar\World of Warcraft MoP"
+SET TWINSTAR.MOP_INTERFACE="Interface"
+SET TWINSTAR.MOP_WTF="WTF"
+SET TWINSTAR.MOP_ACCOUNT_SAM1AMOS="SAM1AMOS"
+SET TWINSTAR.MOP_ACCOUNT_SAMAMOS="SAMAMOS"
+SET TWINSTAR.MOP_FILE=Z:\backup\twinstar.mop\twinstar.mop.%TIMESTAMP%.7z
+
+@REM Push into the TWINSTAR.MOP folder.
+pushd %TWINSTAR.MOP%
+
+@REM Delete all .bak files.
+del /s /q *.bak
+
+@REM Compress the Interface and WTF folders excluding the .sync folders.
+%ZIP% a %TWINSTAR.MOP_FILE% ^
+  %TWINSTAR.MOP_INTERFACE% ^
+    -x!%TWINSTAR.MOP_INTERFACE%\.sync% ^
+  %TWINSTAR.MOP_WTF%\Account\%TWINSTAR.MOP_ACCOUNT_SAM1AMOS% ^
+    -x!%TWINSTAR.MOP_WTF%\Account\%TWINSTAR.MOP_ACCOUNT_SAM1AMOS%\.sync ^
+  %TWINSTAR.MOP_WTF%\Account\%TWINSTAR.MOP_ACCOUNT_SAMAMOS% ^
+    -x!%TWINSTAR.MOP_WTF%\Account\%TWINSTAR.MOP_ACCOUNT_SAMAMOS%\.sync
+
+@REM Pop out of the TWINSTAR.MOP folder.
+popd
+
+
+@REM Wait for key press.
+PAUSE

@@ -1,0 +1,7 @@
+XLoot_Options: enabled
+Details_TinyThreat: enabled
+WeakAurasCompanion: enabled
+WeakAurasArchive: enabled
+Mapster: enabled
+Details_Vanguard: disabled
+GatherMate2_Data: disabled
